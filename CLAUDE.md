@@ -70,6 +70,7 @@ priority in every step;** the gates are the floor.
   building, `max` for fact-checks and final reviews. Never do less to go faster.
 
 ## Owner and workflow
+- **Read the Opportunity Radar at the start of every session** (owner, 12 DEC 2026: grow every day against the competition and the real world): `scripts/radar.sh pull` shows the COMMON section (all projects) and this channel's section from Drive `My Drive/Radar/` (Gemini's daily Doc, Claude's `where_we_are.md`, the daily `scorecard.csv`). Act on what fits, add a dated line under this project's notes in `radar/where_we_are.md`, then `scripts/radar.sh push`. Never write personal details there.
 - The owner (Kishore) works **only from an Android phone** (GitHub app, Claude app, Termux, SSH to a VPS). Everything
   runs in cloud sessions, GitHub Actions or the VPS; results must open on a phone.
 - **Times in the session chat are in IST (owner, 2026-11-20).** Every time told to the owner in chat (next check-in, render or CI ETA, reminder, scheduled run, when something finished) is Indian Standard Time, written like "11:00 AM IST", never UTC alone: the owner reads it on a phone in India. Convert first (IST = UTC + 5:30; 05:00 UTC is 10:30 AM IST); add the UTC time in brackets only when it helps match a log. Chat only: the films, files, logs and code keep their own conventions.
