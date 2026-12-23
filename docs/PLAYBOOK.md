@@ -296,7 +296,9 @@ addresses. Replies use facts from `claims.csv`, give no advice, and never accuse
 ### 13.5 The package, every film
 Three thumbnails; title and description as click-to-copy blocks (what it covers, chapters, the main records with links, "not
 financial, legal or medical advice"); English subtitles from the script; pinned question; end screen; two or three Shorts, each
-one surprising line that works alone. Saved in `films/<slug>/youtube/`. Upload with `scripts/yt_upload.py` as private first;
+one surprising line that works alone, built upright (1080x1920) from the film's own 3D and never cropped from the wide cut. `films/<slug>/shorts.json`
+lists the sentences; `scripts/short_mix.py` cuts the sound from it; render with `remotion-render.yml` and its `frames` and `mix` inputs.
+Facts stay inside x 60-940, y 200-1550. Saved in `films/<slug>/youtube/`. Upload with `scripts/yt_upload.py` as private first;
 making it public is the owner's word.
 
 ## 14. Gates before the owner sees a cut

@@ -1,4 +1,4 @@
-# YouTube package: HOA fees (draft until the cut is approved)
+# YouTube package: HOA fees (chapter times checked against the voice, 23 DEC 2026)
 
 **Thumbnails:** `thumb_b_158_2500.jpg` leads. `thumb_c_20_percent.jpg` stays held until deeds show the developer still holds land.
 
@@ -58,6 +58,28 @@ The Itemized Bill: every charge, line by line.
 ## Pinned comment
 ```
 If you pay an HOA fee, a condo fee or a service charge: what is it each month, and does your document say who's exempt? (No names or addresses, please.)
+```
+
+## Shorts (one a day after the film is public; set the film as each one's related video)
+
+**1. `short1_same_total.mp4`, 0:32**
+```
+Same HOA total: $2,156 or $7,500 each?
+```
+```
+One HOA's first proposal, split over 80 lots and then over 23. The proposal was not adopted; the HOA voted for $2,500 instead. The split is our own arithmetic, using figures reported by Realtor.com in October 2026. The full film reads the rules behind it.
+
+General information, not financial or legal advice.
+```
+
+**2. `short2_empty_chair.mp4`, 0:23**
+```
+Skip the HOA meeting and you help the budget pass
+```
+```
+In a North Carolina planned community, the budget stands unless a majority of all the lot owners reject it, not just the people in the room: G.S. 47F-3-103(c). Other states differ, and so may your own documents. The meeting shown is an example.
+
+General information, not financial or legal advice.
 ```
 
 ## Before it goes public

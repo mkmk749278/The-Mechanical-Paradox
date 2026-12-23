@@ -1,0 +1,9 @@
+{
+ "note": "Vertical Shorts cut from the film's voice. cuts = [first sentence id, last sentence id] in vo/timing.json; tail = frames of picture after the last word.",
+ "lead": 4,
+ "gap": 22,
+ "shorts": {
+  "HoaShortSplit": {"file": "short1_same_total", "cuts": [[17, 19], [53, 58]], "tail": 170, "track": "Clockwork Mechanism", "offset": 60},
+  "HoaShortChair": {"file": "short2_empty_chair", "cuts": [[87, 92]], "tail": 170, "track": "Curious Pulse", "offset": 105}
+ }
+}

@@ -111,8 +111,8 @@ const Aim: React.FC<Shot> = ({from, to}) => {
 };
 
 /** The table top under one lamp. */
-export const Desk3D: React.FC<{shot: Shot; children: React.ReactNode}> = ({shot, children}) => (
-	<ThreeCanvas width={1920} height={1080} shadows camera={{fov: 34, near: 0.1, far: 80, position: [0, 8, 6]}} gl={{antialias: true, toneMapping: THREE.NoToneMapping}}>
+export const Desk3D: React.FC<{shot: Shot; width?: number; height?: number; children: React.ReactNode}> = ({shot, width = 1920, height = 1080, children}) => (
+	<ThreeCanvas width={width} height={height} shadows camera={{fov: 34, near: 0.1, far: 80, position: [0, 8, 6]}} gl={{antialias: true, toneMapping: THREE.NoToneMapping}}>
 		<Aim {...shot} />
 		<hemisphereLight args={['#FFFFFF', '#1F5B45', 1.7]} />
 		<directionalLight position={[-5, 9, 1]} intensity={1.9} castShadow shadow-mapSize={[2048, 2048]} shadow-camera-left={-7} shadow-camera-right={7} shadow-camera-top={7} shadow-camera-bottom={-7} shadow-radius={7} shadow-normalBias={0.03} />

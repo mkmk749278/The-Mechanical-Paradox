@@ -106,14 +106,17 @@ const House: React.FC<{p: Placed; roof: THREE.BufferGeometry} & Look> = ({p, roo
 
 /** The whole neighbourhood stays in frame, right of the count column; the camera swings slowly round it. */
 export type View = {yaw: number; dist: number; tilt: number; x?: number; z?: number; shiftX?: number; shiftY?: number};
-const Camera: React.FC<View> = ({yaw, dist: d, tilt, x = 0, z = 0, shiftX = -285, shiftY = 24}) => {
+/** Frame size in px: the film's wide frame, or a Short's tall one. */
+export type Frame = {w: number; h: number};
+const WIDE: Frame = {w: 1920, h: 1080};
+const Camera: React.FC<View & {frame: Frame}> = ({frame, yaw, dist: d, tilt, x = 0, z = 0, shiftX = -285, shiftY = 24}) => {
 	const camera = useThree((s) => s.camera);
 	useLayoutEffect(() => {
 		if (!(camera instanceof THREE.PerspectiveCamera)) return;
 		camera.position.set(x + Math.sin(yaw) * Math.cos(tilt) * d, Math.sin(tilt) * d, z + Math.cos(yaw) * Math.cos(tilt) * d);
 		camera.lookAt(x, 0, z);
-		camera.setViewOffset(1920, 1080, shiftX, shiftY, 1920, 1080);
-	}, [camera, yaw, d, tilt, x, z, shiftX, shiftY]);
+		camera.setViewOffset(frame.w, frame.h, shiftX, shiftY, frame.w, frame.h);
+	}, [camera, frame, yaw, d, tilt, x, z, shiftX, shiftY]);
 	return null;
 };
 
@@ -144,9 +147,9 @@ const groundGeometry = (k: number): THREE.BufferGeometry => {
 	return g;
 };
 
-type NeighborhoodProps = {view: View; look: (p: Placed) => Look; /** 0-1 brightness of the photo. */ photo?: number; /** 0-1 daylight on the model. */ day?: number; /** Hide the model and show the photo alone. */ model?: boolean};
+type NeighborhoodProps = {view: View; look: (p: Placed) => Look; /** 0-1 brightness of the photo. */ photo?: number; /** 0-1 daylight on the model. */ day?: number; /** Hide the model and show the photo alone. */ model?: boolean; frame?: Frame};
 
-export const Neighborhood: React.FC<NeighborhoodProps> = ({view, look, photo = 0, day = 1, model = true}) => {
+export const Neighborhood: React.FC<NeighborhoodProps> = ({view, look, photo = 0, day = 1, model = true, frame = WIDE}) => {
 	const placed = useMemo(() => LOTS.map(place), []);
 	const roof = useMemo(roofGeometry, []);
 	const near = useMemo(() => groundGeometry(1), []);
@@ -158,8 +161,8 @@ export const Neighborhood: React.FC<NeighborhoodProps> = ({view, look, photo = 0
 	// captured (23 DEC 2026: one still in eight had no photo).
 	if (!nearTex || !wideTex) return null;
 	return (
-		<ThreeCanvas width={1920} height={1080} shadows camera={{fov: 34, near: 0.5, far: 160, position: [0, 38, 27]}} gl={{antialias: true, toneMapping: THREE.NoToneMapping}}>
-			<Camera {...view} />
+		<ThreeCanvas width={frame.w} height={frame.h} shadows camera={{fov: 34, near: 0.5, far: 160, position: [0, 38, 27]}} gl={{antialias: true, toneMapping: THREE.NoToneMapping}}>
+			<Camera frame={frame} {...view} />
 			<hemisphereLight args={['#CFE8DD', '#0B1C17', 0.8 + 0.35 * day]} />
 			<directionalLight position={[-14, 20, 9]} intensity={1.4 + 0.7 * day} castShadow shadow-mapSize={[2048, 2048]} shadow-camera-left={-22} shadow-camera-right={22} shadow-camera-top={22} shadow-camera-bottom={-22} shadow-camera-far={60} shadow-radius={5} shadow-normalBias={0.04} />
 			{photo > 0.002 ? (
