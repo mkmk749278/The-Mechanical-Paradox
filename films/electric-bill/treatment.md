@@ -32,3 +32,9 @@ open at the supply line. No logo. **Challengers:** "Electric Bills From $156 to 
 - New order: the "where do you live" sort (auction area, Georgia, Great Britain) comes right after the fire station. Virginia, Ohio and Florida are cut.
 - On screen, not spoken: Baltimore's own 2025/26 price ($466), 16,313 MW short, docket EL27-21.
 - **Release day:** recheck docket EL27-21 and the new law's rules.
+
+## Locked script (23 DEC 2026, draft 6)
+- Thumbnail: +$27 sits beside the bill totals; the torn supply line shows a question mark; label "state estimates" readable at phone size.
+- On screen, not spoken: 27,604 MW in the forecast, 10,782 MW in July; $53.60 and $269.92; reserve 8.0% against 20.4%.
+- A map places Ohio, Georgia, Arizona and the auction area.
+- **Release-day rechecks:** docket EL27-21; Arizona's reopening vote and final home increase; PJM's 2027 forecast (due mid-January, it updates the 2029 figure); any watchdog report on the December auction.
