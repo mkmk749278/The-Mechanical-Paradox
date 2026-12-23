@@ -11,6 +11,7 @@ import {useFontsReady} from '../../hoa-fees/remotion/Paper3D';
 import {HangingBill} from './Bills3D';
 import {cues} from './cues';
 import {centreOf, States} from './Map3D';
+import {Photo} from './Photo';
 import {type Cam, project} from './project';
 import {PylonLabels, PylonRow, xOf} from './PylonRow';
 import {DataCenter, House, Stage, Station, Town, Wire} from './Set3D';
@@ -357,10 +358,14 @@ const Covered: React.FC = () => {
 	);
 };
 
+const WASHINGTON = {from: L0, to: cues.within('new federal law', L0, L1).start - 10};
 export const Rules: React.FC = () => (
 	<AbsoluteFill style={{backgroundColor: colors.bg}}>
 		<Sequence durationInFrames={L0 - B1}><Arizona /></Sequence>
 		<Sequence from={L0 - B1} durationInFrames={L2 - L0}><Law /></Sequence>
+		<Sequence from={WASHINGTON.from - B1} durationInFrames={WASHINGTON.to - WASHINGTON.from}>
+			<Photo file="ph_capitol.jpg" w={3840} h={2560} from={{x: 0.48, y: 0.62, zoom: 1.02}} to={{x: 0.48, y: 0.44, zoom: 1.16}} length={WASHINGTON.to - WASHINGTON.from} place="U.S. Capitol" credit="Mark Direen, Pexels (file photo)" />
+		</Sequence>
 		<Sequence from={L2 - B1} durationInFrames={Y0 - L2}><Covered /></Sequence>
 	</AbsoluteFill>
 );

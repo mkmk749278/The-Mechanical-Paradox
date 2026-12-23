@@ -9,6 +9,7 @@ import {useFontsReady} from '../../hoa-fees/remotion/Paper3D';
 import {HangingBill} from './Bills3D';
 import {cues} from './cues';
 import {AUCTION, Britain, centreOf, States} from './Map3D';
+import {Photo} from './Photo';
 import {type Cam, project} from './project';
 import {hOf, PylonLabels, PylonRow, xOf} from './PylonRow';
 import {DataCenter, mix, Stage, Station, Town, type V3} from './Set3D';
@@ -312,9 +313,14 @@ const Cap: React.FC = () => {
 	);
 };
 
+/** The real place, on its own words. */
+const ASHBURN = {from: cues.within('Data centers', P2, M1).start - 8, to: cues.within('twenty-nine billion', P2, M1).start - 64};
 export const WhoMovedIn: React.FC = () => (
 	<AbsoluteFill style={{backgroundColor: colors.bg}}>
 		<Sequence durationInFrames={M1 - P2}><Billions /></Sequence>
+		<Sequence from={ASHBURN.from - P2} durationInFrames={ASHBURN.to - ASHBURN.from}>
+			<Photo file="ph_ashburn.jpg" w={1920} h={1225} from={{x: 0.36, y: 0.72, zoom: 1.12}} to={{x: 0.44, y: 0.56, zoom: 1.34}} length={ASHBURN.to - ASHBURN.from} place="Ashburn, Virginia" note="Data centers among other buildings, NOV 2025" credit="Theodore Christopher, CC0" />
+		</Sequence>
 		<Sequence from={M1 - P2} durationInFrames={M2 - M1}><Cap /></Sequence>
 	</AbsoluteFill>
 );
