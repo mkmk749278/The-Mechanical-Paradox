@@ -75,7 +75,7 @@ General information, not financial or legal advice.
 
 **2. `short2_empty_chair.mp4`, 0:23**
 ```
-Skip the HOA meeting and you help the budget pass
+In North Carolina, skipping the HOA meeting helps the budget pass
 ```
 ```
 In a North Carolina planned community, the budget stands unless a majority of all the lot owners reject it, not just the people in the room: G.S. 47F-3-103(c). Other states differ, and so may your own documents. The meeting shown is an example.
