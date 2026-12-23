@@ -18,6 +18,8 @@ import {DataCenter, House, Stage, Station, Town, Wire} from './Set3D';
 // From the forecast to the sign-off.
 
 const start = (s: string): number => cues.sentence(s).from;
+/** Dark foot under the lower labels, so they never sit on a bright object. */
+const Scrim: React.FC = () => <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 440, background: `linear-gradient(0deg, ${colors.bg} 50%, transparent)`}} />;
 const useFilm = (from: number): number => useCurrentFrame() + from;
 const span = (from: number, to: number) => (s: string): number => cues.within(s, from, to).start;
 
@@ -32,6 +34,7 @@ const Field: React.FC = () => {
 	const f = useFilm(F0);
 	const at = span(F0, F2);
 	const lots = at('a lot of data centers');
+	const year = at('twenty twenty-nine');
 	const was = at('How much of that');
 	const four = at('four parts');
 	const six = at('other six');
@@ -43,7 +46,7 @@ const Field: React.FC = () => {
 	const ruling = at('no ruling');
 	const d = tween(f, F0, F2, 0, 1, ease.drift);
 	const down = tween(f, lots, four, 0, 1, ease.camera);
-	const cam: Cam = {from: [-12 + 17 * d, 9 + 5 * down, 24 + 3 * down], to: [0, 0.6, -1.4], fov: 38};
+	const cam: Cam = {from: [-12 + 17 * d, 9 + 5 * down, 24 + 3 * down], to: [0, -0.6 * down, -1.4 + 2 * down], fov: 38};
 	const without = tween(f, again, again + 50, 0, 1, ease.camera) * (1 - tween(f, no, no + 20, 0, 1));
 	return (
 		<>
@@ -52,13 +55,15 @@ const Field: React.FC = () => {
 					const x = ((i % 5) - 2) * 6.6;
 					const z = i < 5 ? 3 : -5;
 					const there = i < 4;
-					const rise = tween(f, lots - 20 + i * 7, lots + 20 + i * 7, 0, 1, ease.arrive);
+					const rise = tween(f, F0 + 6 + i * 9, F0 + 60 + i * 9, 0.02, 1, ease.arrive);
+					const full = tween(f, lots - 10 + i * 5, lots + 24 + i * 5, 0, 1);
 					const only = there ? 0 : tween(f, was + 10 + i * 5, was + 50 + i * 5, 0, 1);
 					const pulse = there ? 0 : 0.25 * on(f, six) * (0.5 + 0.5 * Math.sin(f * 0.07));
-					return <DataCenter key={i} p={[x, 0, z]} size={[5.2, 2.3, 4]} rise={rise} built={1 - only} ghost={only * (0.75 + pulse) * (1 - 0.85 * without)} />;
+					return <DataCenter key={i} p={[x, 0, z]} size={[5.2, 2.3, 4]} rise={rise} built={full * (1 - only)} ghost={Math.max(1 - full, only * (0.75 + pulse) * (1 - 0.85 * without))} />;
 				})}
 			</Stage>
 			<Tag x={96} y={64}>ILLUSTRATION</Tag>
+			<Label x={1824} y={56} size={120} font="display" weight={900} align="right" color={colors.marker} opacity={on(f, year) * off(f, lots)}>2029</Label>
 			<Label x={1824} y={56} size={84} font="display" weight={900} align="right" color={colors.taker} opacity={on(f, lots + 20)}>27,604 MW</Label>
 			<Label x={1824} y={156} size={38} align="right" color={colors.text} opacity={on(f, lots + 30)}>of data centers in the 2029 forecast</Label>
 			<Label x={96} y={836} size={110} font="display" weight={900} color={colors.marker} opacity={on(f, four) * off(f, pjm - 20)}>4 in 10 already there</Label>
@@ -111,7 +116,7 @@ const Shared: React.FC = () => {
 	const paid = at('paid for');
 	const d = tween(f, F2, A1, 0, 1, ease.drift);
 	const posts = [-12, -6, 0, 6, 12];
-	const cam: Cam = {from: [-7 + 11 * d, 5.4, 17.5], to: [1.5, 1.8, 0], fov: 38};
+	const cam: Cam = {from: [-7 + 11 * d, 5.4, 17.5], to: [1.5, 0.7, 0], fov: 38};
 	const arrive = tween(f, one - 30, one + 20, 0, 1, ease.arrive);
 	return (
 		<>
@@ -144,21 +149,22 @@ const Half: React.FC = () => {
 	const supply = at('not enough supply');
 	const rules = at('changes to the rules');
 	const d = tween(f, A1, A2, 0, 1, ease.drift);
-	const cam: Cam = {from: [xOf(4) - 6 + 3 * d, 3.6, 13 - 1.2 * d], to: [xOf(4) + 3, 3.3, 0], fov: 38};
-	const low = project(cam, [xOf(4) + 1.1, 1.7, 0]);
-	const high = project(cam, [xOf(4) + 0.7, 5.6, 0]);
+	const cam: Cam = {from: [xOf(4) - 5 + 3 * d, 4, 16.5 - 1.2 * d], to: [xOf(4) + 3, 3.9, 0], fov: 38};
+	const low = project(cam, [xOf(4) + 1.1, 2.6, 0]);
+	const high = project(cam, [xOf(4) + 1, 6.2, 0]);
 	return (
 		<>
 			<Stage {...cam} fog={[45, 120]}>
 				<PylonRow show={(i) => (i === 3 || i === 4 ? 1 : 0)} color={(i) => (i === 4 ? '#FF8A80' : '#C9D8D0')} half={tween(f, half - 10, half + 26, 0, 1, ease.arrive)} />
 			</Stage>
 			<PylonLabels cam={cam} size={72} o={(i) => (i === 3 || i === 4 ? 1 : 0)} />
-			<Label x={low.x + 30} y={low.y - 40} size={60} font="display" weight={900} color={colors.taker} opacity={on(f, half + 8)}>About half: data centers</Label>
+			<Label x={low.x + 30} y={low.y - 40} size={60} font="display" weight={900} color={colors.taker} opacity={on(f, half + 8)}>About half of the jump:</Label>
+			<Label x={low.x + 30} y={low.y + 34} size={60} font="display" weight={900} color={colors.taker} opacity={on(f, half + 14)}>data centers</Label>
 			<Label x={high.x + 60} y={high.y - 50} size={46} weight={700} color={colors.text} opacity={on(f, other)}>The other half:</Label>
 			<Label x={high.x + 60} y={high.y + 16} size={42} color={colors.text} opacity={on(f, old)}>old plants closing</Label>
 			<Label x={high.x + 60} y={high.y + 72} size={42} color={colors.text} opacity={on(f, supply)}>not enough supply</Label>
 			<Label x={high.x + 60} y={high.y + 128} size={42} color={colors.text} opacity={on(f, rules)}>changes to the rules</Label>
-			<Label x={1824} y={984} size={32} align="right" color={colors.sub}>The industry&rsquo;s own summary; shaded part not a measured price</Label>
+			<Label x={1824} y={64} size={32} align="right" color={colors.sub}>The industry&rsquo;s own summary (E3 for the Data Center Coalition)</Label>
 		</>
 	);
 };
@@ -193,7 +199,7 @@ const Fleet: React.FC<{lamps: number; fresh: number}> = ({lamps, fresh}) => {
 				const [x, z] = cell(i);
 				mesh.setMatrixAt(i, m.makeTranslation(x + dx, dy, z + dz));
 				const isNew = i === NEW;
-				const c = ref === door ? new THREE.Color('#0E211B').lerp(new THREE.Color('#FFD98A'), lamps) : new THREE.Color('#7E3D30');
+				const c = ref === door ? new THREE.Color('#0E211B').lerp(new THREE.Color('#FFD98A'), lamps) : new THREE.Color('#A34E3D');
 				mesh.setColorAt(i, isNew ? c.lerp(new THREE.Color(ref === door ? '#FFFFFF' : colors.keep), fresh) : c);
 			}
 			mesh.instanceMatrix.needsUpdate = true;
@@ -241,6 +247,7 @@ export const Money: React.FC = () => {
 				})}
 			</Stage>
 			<Tag x={96} y={64}>ILLUSTRATION</Tag>
+			<Scrim />
 			<Label x={96} y={850} size={72} font="display" weight={900} color={colors.marker} opacity={on(f, ready) * off(f, fresh - 24)}>Paid for the promise to be ready</Label>
 			<Label x={p.x} y={p.y - 80} size={56} font="display" weight={900} align="center" color={colors.keep} opacity={on(f, fresh + 10) * off(f, twice - 40)}>New</Label>
 			<Label x={96} y={830} size={90} font="display" weight={900} color={colors.keep} opacity={on(f, less) * off(f, twice - 30)}>Under 1% new</Label>
@@ -309,7 +316,7 @@ const Law: React.FC = () => {
 			dir="electric-bill"
 			page={{file: 'page_law.jpg', w: 1824, h: 2736}}
 			stops={[{at: 0, x: 912, y: 1720, zoom: 1.05}, {at: said, x: 925, y: 1830, zoom: 1.75}]}
-			says={[{at: said + 20, over: 60, boxes: [[1126, 1787, 177, 24], [548, 1813, 551, 24]]}, {at: pass, over: 50, boxes: [[717, 1839, 586, 24], [548, 1864, 124, 24]]}]}
+			says={[{at: said + 20, over: 60, boxes: [[1090, 1787, 213, 24], [548, 1813, 755, 24]]}, {at: pass, over: 50, boxes: [[548, 1839, 755, 24], [548, 1864, 468, 24]]}]}
 			length={L2 - L0}
 			source="H.R. 2347, enrolled bill, section 229(b), page 106"
 		>
@@ -326,7 +333,7 @@ const Covered: React.FC = () => {
 	const deals = at('already approved');
 	const nothing = at('found nothing');
 	const d = tween(f, L2, Y0, 0, 1, ease.drift);
-	const cam: Cam = {from: [-3 + 5 * d, 13.6 - d, 10.6], to: [0.3, 0, 0.9], fov: 38};
+	const cam: Cam = {from: [-3 + 5 * d, 13.6 - d, 12.2], to: [1.1, 0, 2.4], fov: 38};
 	return (
 		<>
 			<Stage {...cam}>
@@ -342,6 +349,7 @@ const Covered: React.FC = () => {
 				const p = project(cam, [x + (c === 'New Jersey' ? 0.4 : 0), 0.8, y]);
 				return <Label key={c} x={p.x} y={p.y - 22} size={40} weight={700} align={c === 'New Jersey' ? 'left' : 'center'} color={c === 'New Jersey' ? colors.keep : colors.ink} opacity={on(f, at(c) + 6)}>{c}</Label>;
 			})}
+			<Scrim />
 			<Label x={96} y={800} size={50} weight={700} color={colors.marker} opacity={on(f, onlyNew)}>Only new data centers</Label>
 			<Label x={96} y={868} size={50} weight={700} color={colors.marker} opacity={on(f, deals)}>Deals a state already approved can stand</Label>
 			<Label x={96} y={936} size={50} weight={700} color={colors.marker} opacity={on(f, nothing)}>Nothing we found changes the auction</Label>
@@ -378,7 +386,7 @@ const Compare: React.FC = () => {
 	if (!ready) return null;
 	return (
 		<>
-			<Stage from={[-2 + 3 * d - 2.6 * aside, 0.3, 11.6 - 1.1 * d]} to={[-2.6 * aside + 2.4 * (1 - second), 0.1, 0]} fov={38} ground={false}>
+			<Stage from={[-2 + 3 * d - 2.4 * aside, 0.3, 11.6 - 1.1 * d + 2.6 * aside]} to={[-2.4 * aside + 2.4 * (1 - second), 0.1, 0]} fov={38} ground={false}>
 				<HangingBill p={[-2.4 - 8 * (1 - second), 3, 0]} turn={0.1} swing={0.03 * Math.sin(f * 0.021)} look={{total: '$100', month: 'Same month, last year', supply: 0, torn: 0, ask: 0, kwh: '500 kWh', rate: '20¢', rateLit: on(f, last + 10), kwhLit: on(f, same)}} />
 				<HangingBill p={[2.4, 3, 0]} turn={-0.1} swing={0.03 * Math.sin(f * 0.019 + 1)} look={{total: '$115', month: 'This month', supply: 0, torn: 0, ask: 0, kwh: '500 kWh', rate: '23¢', rateLit: on(f, find), kwhLit: on(f, same), rateUp: on(f, up)}} />
 				<pointLight position={[0, 5, 6]} intensity={60} distance={24} color="#FFE8BF" />
@@ -403,9 +411,10 @@ const Jersey: React.FC = () => {
 	const third = physical(f, fps, less - 40, {damping: 14, stiffness: 120});
 	if (!ready) return null;
 	const flat = {supply: 0, torn: 0, ask: 0};
+	const wide = tween(f, less - 80, less - 10, 0, 1, ease.camera);
 	return (
 		<>
-			<Stage from={[-2.5 + 4 * d, 0.2, 16.2]} to={[0, -0.6, 0]} fov={38} ground={false}>
+			<Stage from={[-2.5 + 4 * d, 0.2, 13.4 + 1.4 * wide]} to={[-2.3 * (1 - wide), -0.75, 0]} fov={38} ground={false}>
 				<HangingBill p={[-4.7, 3, 0]} turn={0.16} swing={0.03 * Math.sin(f * 0.02)} look={{total: '$156', month: 'Before June 1, 2025', ...flat}} />
 				<HangingBill p={[0, 3, 0]} swing={0.03 * Math.sin(f * 0.02 + 1)} look={{total: '$183', month: 'From June 1, 2025', ...flat}} />
 				<HangingBill p={[4.7, 3 + 9 * (1 - third), 0]} turn={-0.16} swing={0.03 * Math.sin(f * 0.02 + 2)} look={{total: '$180', month: 'From June 1, 2026', ...flat}} />
@@ -456,7 +465,7 @@ const Roof: React.FC = () => {
 	const box = (h: 'left' | 'right', v: 'top' | 'bottom'): React.CSSProperties => ({position: 'absolute', [h]: 610 - e, [v]: 190 - e, width: 90, height: 90, [`border${h === 'left' ? 'Left' : 'Right'}`]: `6px solid ${colors.text}`, [`border${v === 'top' ? 'Top' : 'Bottom'}`]: `6px solid ${colors.text}`});
 	return (
 		<>
-			<Stage from={[-9.5 + 3 * (1 - down), 22 - 9.5 * down, 1.7 + 6 * (1 - down)]} to={[-9.5, 0, 1.5]} fov={34} day={0.75}>
+			<Stage from={[-9.5 + 3 * (1 - down), 22 - 12.5 * down, 1.7 + 6 * (1 - down)]} to={[-9.5, 0, 1.5]} fov={34} day={0.75}>
 				<Town day={0.75} />
 			</Stage>
 			<div style={{opacity: on(f, photo - 30)}}>

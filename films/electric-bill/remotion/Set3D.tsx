@@ -8,7 +8,7 @@ import {colors} from '../../../lib/remotion/brand';
 // `day` runs from night (0) to a hot afternoon (1); every lamp and window follows it.
 
 export type V3 = readonly [number, number, number];
-const NIGHT = {sky: new THREE.Color('#0B1C17'), ground: new THREE.Color('#14342A')};
+const NIGHT = {sky: new THREE.Color('#0B1C17'), ground: new THREE.Color('#1D4A3B')};
 const DAY = {sky: new THREE.Color('#F2B766'), ground: new THREE.Color('#A58A4B')};
 export const mix = (a: THREE.Color | string, b: THREE.Color | string, t: number): THREE.Color => new THREE.Color(a).lerp(new THREE.Color(b), t);
 
@@ -33,8 +33,8 @@ export const Stage: React.FC<{from: V3; to: V3; fov?: number; day?: number; fog?
 			<Aim from={from} to={to} fov={fov} />
 			<color attach="background" args={[sky]} />
 			<fog attach="fog" args={[sky, fog[0], fog[1]]} />
-			<hemisphereLight args={[mix('#8FC7B2', '#FFE9C2', day), mix('#0B1C17', '#6B5A2E', day), 0.75 + 0.9 * day]} />
-			<directionalLight position={[-16, 22, 12]} color={mix('#A9D8C8', '#FFE2AE', day)} intensity={0.85 + 1.5 * day} castShadow shadow-mapSize={[2048, 2048]} shadow-camera-left={-26} shadow-camera-right={26} shadow-camera-top={26} shadow-camera-bottom={-26} shadow-camera-far={80} shadow-radius={5} shadow-normalBias={0.04} />
+			<hemisphereLight args={[mix('#C4DDD3', '#FFE9C2', day), mix('#1A3A2F', '#6B5A2E', day), 1.15 + 0.5 * day]} />
+			<directionalLight position={[-16, 22, 12]} color={mix('#E4EFEA', '#FFE2AE', day)} intensity={1.35 + 1 * day} castShadow shadow-mapSize={[2048, 2048]} shadow-camera-left={-26} shadow-camera-right={26} shadow-camera-top={26} shadow-camera-bottom={-26} shadow-camera-far={80} shadow-radius={5} shadow-normalBias={0.04} />
 			{ground ? <Ground day={day} /> : null}
 			{children}
 		</ThreeCanvas>
@@ -177,7 +177,7 @@ export const DataCenter: React.FC<{p: V3; size?: V3; built?: number; rise?: numb
 				<>
 					<mesh position={[0, h / 2, 0]} castShadow receiveShadow>
 						<boxGeometry args={[w, h, d]} />
-						<meshStandardMaterial color={mix('#28453D', '#C9CCC2', day)} roughness={0.7} transparent={built < 0.99} opacity={built} />
+						<meshStandardMaterial color={mix('#3B6156', '#C9CCC2', day)} roughness={0.7} transparent={built < 0.99} opacity={built} />
 					</mesh>
 					{Array.from({length: slots}, (_, i) => (
 						<mesh key={i} position={[-w / 2 + (w / slots) * (i + 0.5), h * 0.62, d / 2 + 0.012]}>
@@ -191,9 +191,15 @@ export const DataCenter: React.FC<{p: V3; size?: V3; built?: number; rise?: numb
 				</>
 			) : null}
 			{ghost > 0.01 ? (
-				<lineSegments geometry={edges} position={[0, h / 2, 0]}>
-					<lineBasicMaterial color={colors.taker} transparent opacity={ghost} />
-				</lineSegments>
+				<>
+					<mesh position={[0, h / 2, 0]}>
+						<boxGeometry args={[w, h, d]} />
+						<meshBasicMaterial color={colors.taker} transparent opacity={0.1 * ghost} depthWrite={false} />
+					</mesh>
+					<lineSegments geometry={edges} position={[0, h / 2, 0]}>
+						<lineBasicMaterial color={colors.taker} transparent opacity={ghost} />
+					</lineSegments>
+				</>
 			) : null}
 		</group>
 	);

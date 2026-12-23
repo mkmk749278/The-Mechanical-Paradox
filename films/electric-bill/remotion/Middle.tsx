@@ -1,5 +1,6 @@
-import React from 'react';
+import React, {useLayoutEffect, useRef} from 'react';
 import {AbsoluteFill, Sequence, useCurrentFrame, useVideoConfig} from 'remotion';
+import * as THREE from 'three';
 import {colors} from '../../../lib/remotion/brand';
 import {Label, off, on, Tag} from '../../../lib/remotion/kit';
 import {ease, physical, tween} from '../../../lib/remotion/motion';
@@ -10,7 +11,7 @@ import {cues} from './cues';
 import {AUCTION, Britain, centreOf, States} from './Map3D';
 import {type Cam, project} from './project';
 import {hOf, PylonLabels, PylonRow, xOf} from './PylonRow';
-import {DataCenter, Stage, Station, Town, type V3} from './Set3D';
+import {DataCenter, mix, Stage, Station, Town, type V3} from './Set3D';
 
 // From "where is it on your bill" to the twenty-nine billion. Frames in this file are film frames: `useFilm` adds the start back.
 
@@ -35,7 +36,7 @@ const SupplyLine: React.FC = () => {
 	const d = tween(f, W0, W1, 0, 1, ease.drift);
 	if (!ready) return null;
 	return (
-		<Stage from={[-1.6 + 1.2 * d, 0.2, 9.6 - 4.3 * k - 0.7 * d]} to={[-1.35 * k, 0.75 * k - 0.1, 0]} fov={36} ground={false}>
+		<Stage from={[-1.6 + 1.2 * d, 0.2, 9.6 - 3.3 * k - 0.7 * d]} to={[-0.75 * k, 0.75 * k - 0.1, 0]} fov={36} ground={false}>
 			<HangingBill p={[0, 3, 0]} turn={-0.16 + 0.24 * d} swing={0.05 * Math.sin(f * 0.02)} look={{total: '$183', month: 'Your bill', supply: tween(f, look + 20, look + 50, 0, 1, ease.draw), torn: 0, ask: 0, inside: tween(f, inside, inside + 24, 0, 1)}} />
 			<pointLight position={[0, 5, 6]} intensity={60} distance={24} color="#FFE8BF" />
 		</Stage>
@@ -51,8 +52,8 @@ const Guide: React.FC = () => {
 		<PageShot
 			dir="electric-bill"
 			page={{file: 'page_guide.jpg', w: 1823, h: 2785}}
-			stops={[{at: 0, x: 900, y: 420, zoom: 0.95}, {at: says, x: 560, y: 300, zoom: 1.55}]}
-			says={[{at: says, over: 40, boxes: [[115, 283, 278, 32]]}]}
+			stops={[{at: 0, x: 900, y: 420, zoom: 0.95}, {at: says, x: 640, y: 290, zoom: 1.42}]}
+			says={[{at: says, over: 40, boxes: [[115, 283, 278, 32]]}, {at: says + 46, over: 40, boxes: [[412, 283, 372, 32]]}]}
 			length={W2 - W1}
 			source="PSE&G, Understanding Your Bill, August 2026, page 3"
 		>
@@ -73,26 +74,25 @@ const Elsewhere: React.FC = () => {
 	const go = tween(f, W2, georgia + 40, 0, 1, ease.camera);
 	const over = tween(f, gb - 60, gb + 20, 0, 1, ease.camera);
 	const d = tween(f, W2, W3, 0, 1, ease.drift);
-	const bx = 24;
+	const bx = 24; // far east of the country, clear of it
 	const cam: Cam = {
-		from: [(GX - 1.6) * go + (bx - GX + 0.2) * over - 1 + 1.6 * d, 13 - 6.2 * go - 0.6 * over, 9 + 0.2 * go - 1.5 * over],
-		to: [(GX - 1.6) * go + (bx - GX + 0.2) * over, 0.2, GY * go * (1 - over)],
+		from: [(GX - 1.6) * go + (bx - GX) * over - 1 + 1.6 * d, 13 - 6.2 * go - 0.6 * over, 9 + 0.2 * go - 1.5 * over],
+		to: [(GX - 1.6) * go + (bx - GX) * over, 0.2, GY * go * (1 - over)],
 		fov: 38,
 	};
-	const g = project(cam, [GX, 0.9, GY]);
-	const b = project(cam, [bx, 0.9, 0]);
-	const rise = tween(f, georgia - 6, georgia + 30, 0, 1, ease.arrive);
+	const g = project(cam, [GX - 0.12, 0.9, GY]);
+		const rise = tween(f, georgia - 6, georgia + 30, 0, 1, ease.arrive);
 	return (
 		<>
 			<Stage {...cam}>
 				<States look={(n) => (n === 'Georgia' ? {lift: rise, tone: rise, color: colors.marker} : undefined)} />
 				<Britain at={[bx, 0, 0]} look={{lift: tween(f, gb - 6, gb + 30, 0, 1, ease.arrive), tone: tween(f, gb - 6, gb + 30, 0, 1), color: colors.taker}} />
 			</Stage>
-			<Label x={g.x} y={g.y - 30} size={56} font="display" weight={900} align="center" color={colors.ink} opacity={rise * off(f, gb - 70)}>Georgia</Label>
+			<Label x={g.x} y={g.y - 26} size={46} font="display" weight={900} align="center" color={colors.ink} opacity={rise * off(f, gb - 70)}>Georgia</Label>
 			<Label x={96} y={760} size={130} font="display" weight={900} color={colors.marker} opacity={on(f, nine) * off(f, gb - 60)}>+$8.95 a month</Label>
 			<Label x={100} y={916} size={40} color={colors.text} opacity={on(f, nine + 14) * off(f, gb - 60)}>typical home, last big share of two reactors, projected in 2023</Label>
-			<Label x={b.x + 190} y={b.y - 60} size={64} font="display" weight={900} color={colors.taker} opacity={on(f, gb + 6)}>Great Britain</Label>
-			<Label x={b.x + 190} y={b.y + 24} size={42} color={colors.text} opacity={on(f, cap)}>inside the energy price cap</Label>
+			<Label x={96} y={470} size={84} font="display" weight={900} color={colors.taker} opacity={on(f, gb + 6)}>Great Britain</Label>
+			<Label x={100} y={580} size={42} color={colors.text} opacity={on(f, cap)}>inside the energy price cap</Label>
 		</>
 	);
 };
@@ -174,10 +174,34 @@ const AuctionMap: React.FC = () => {
 	);
 };
 
+/** Two hundred small homes behind the pylon, in two instanced meshes. */
+const Homes: React.FC<{up: number; lit: number}> = ({up, lit}) => {
+	const walls = useRef<THREE.InstancedMesh>(null);
+	const lamps = useRef<THREE.InstancedMesh>(null);
+	useLayoutEffect(() => {
+		const m = new THREE.Matrix4();
+		for (let i = 0; i < 200; i++) {
+			const x = ((i % 20) - 9.5) * 0.95 + xOf(3);
+			const z = -2.4 - Math.floor(i / 20) * 1.15;
+			const s = Math.max(0.001, Math.min(1, up * 3 - (i % 20) * 0.05 - Math.floor(i / 20) * 0.15));
+			walls.current?.setMatrixAt(i, m.makeScale(1, s, 1).setPosition(x, 0.2 * s, z));
+			lamps.current?.setMatrixAt(i, m.makeScale(1, s, 1).setPosition(x, 0.2 * s, z + 0.32));
+		}
+		for (const r of [walls, lamps]) if (r.current) r.current.instanceMatrix.needsUpdate = true;
+	}, [up]);
+	return (
+		<>
+			<instancedMesh ref={walls} args={[undefined, undefined, 200]} castShadow frustumCulled={false}><boxGeometry args={[0.5, 0.4, 0.6]} /><meshStandardMaterial color="#6E8C7F" roughness={0.9} /></instancedMesh>
+			<instancedMesh ref={lamps} args={[undefined, undefined, 200]} frustumCulled={false}><planeGeometry args={[0.26, 0.17]} /><meshBasicMaterial color={mix('#12261F', '#FFD98A', lit)} /></instancedMesh>
+		</>
+	);
+};
+
 const Pylons: React.FC = () => {
 	const f = useFilm(P1);
 	const at = span(P1, P2);
 	const {fps} = useVideoConfig();
+	const homes = at('hundreds of homes');
 	const fifty = at('fifty-four');
 	const two = at('two hundred and seventy');
 	const five = at('Five times');
@@ -194,14 +218,15 @@ const Pylons: React.FC = () => {
 	const near = tween(f, fifty, two + 20, 0, 1, ease.camera);
 	const cx = xOf(3) + 1.2 * near;
 	const cam: Cam = {
-		from: [cx - 3.4 * (1 - wide) + 1.5 * d - cx * wide, 2.6 + 1.9 * wide, 11 + 4 * near + 13.6 * wide],
-		to: [cx * (1 - wide), 1.9 + 1.7 * near + 0.1 * wide, 0],
+		from: [cx - 3.4 * (1 - wide) + 1.5 * d - cx * wide, 3.4 + 1.1 * wide, 11 + 6.5 * near + 11.1 * wide],
+		to: [cx * (1 - wide), 1.7 + 2.5 * near - 0.2 * wide, 0],
 		fov: 38,
 	};
 	const tint = (i: number): string => (i === 3 ? '#E9F3EE' : i >= 4 ? colors.charge : '#A9C2B8');
 	return (
 		<>
 			<Stage {...cam} fog={[45, 120]}>
+				{wide < 0.99 ? <Homes up={tween(f, P1, homes, 0, 1) * (1 - wide)} lit={tween(f, homes - 20, homes + 20, 0, 1)} /> : null}
 				<PylonRow show={show} color={(i) => (i >= 4 ? '#FF8A80' : '#C9D8D0')} />
 			</Stage>
 			<PylonLabels cam={cam} size={Math.round(96 - 40 * wide)} color={tint} o={(i) => (i === 3 ? on(f, fifty) : i === 4 ? on(f, two + 6) : i < 3 ? on(f, jumped + 16) : on(f, since + 20 + (i - 5) * 16))} />
@@ -238,7 +263,7 @@ const Billions: React.FC = () => {
 	const share = at('spread across');
 	const d = tween(f, P2, M1, 0, 1, ease.drift);
 	const low = tween(f, dc, sum, 0, 1, ease.camera);
-	const cam: Cam = {from: [-13 + 20 * d, 11 - 2.5 * low, 22 + 3 * low], to: [0, 1.2, -5 + 9 * low], fov: 38};
+	const cam: Cam = {from: [-13 + 20 * d, 11 - 2.5 * low, 22 + 3 * low], to: [0, 1.2 + 2.6 * low, -5 + 9 * low], fov: 38};
 	const out = tween(f, gone, gone + 40, 0, 1, ease.camera);
 	return (
 		<>
@@ -273,7 +298,7 @@ const Cap: React.FC = () => {
 	const allow = at('as high as');
 	const fourth = at('fourth time');
 	const d = tween(f, M1, M2, 0, 1, ease.drift);
-	const cam: Cam = {from: [13 - 3 * d, 5.2, 21 - 3 * d], to: [7.4, 4.1, 0], fov: 38};
+	const cam: Cam = {from: [13 - 3 * d, 5.2, 24 - 3 * d], to: [7.4, 5.1, 0], fov: 38};
 	const cap = (i: number): number => (i < 5 ? 0 : i === 8 ? tween(f, allow, allow + 20, 0, 1, ease.arrive) : tween(f, fourth - 24 + (7 - i) * 9, fourth - 6 + (7 - i) * 9, 0, 1, ease.arrive));
 	return (
 		<>
