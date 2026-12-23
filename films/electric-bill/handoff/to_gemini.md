@@ -8,21 +8,18 @@ return_path: electric-bill/handoff/from_gemini.md
 
 # Request for Gemini: research, electric-bill
 
-The film (about 8 minutes, US viewers first, then UK): **"My use didn't change. Why did my electric bill?"** We follow one line, the capacity charge, from one
-household's bill up to the auction that set it. We already hold PJM's 2027/2028 auction report (17 DEC 2025) and the market monitor's Part G analysis of the
-2025/2026 auction. Don't repeat those; build on them. Answer these, each with the exact sentence from a page you opened:
+The film (about 8 minutes, US viewers first, then UK): **"My use didn't change. Why did my electric bill?"** We follow one charge, capacity, from a
+household's bill up to the auction that set it. **We already hold, so skip:** every PJM auction report up to 22 DEC 2026; the market monitor's analyses up to 30 OCT 2026; Berkeley
+Lab's March 2026 price study; Virginia's GS-5 order; ComEd's page and a BGE sample bill. **Open questions only**, each with the exact sentence from a page you opened:
 
-A. **Is it on the bill?** Which utilities inside PJM print capacity as its own line on a home bill, and which hide it in the supply price? Link a sample bill
-or "how to read your bill" page for at least four (for example in Ohio, New Jersey, Maryland, Pennsylvania, Illinois, Virginia).
-B. **How much a month?** Official figures (state commission, consumer advocate, utility filing) for what the capacity price added to a typical home bill: the
-place, the date, the monthly use assumed.
-C. **Auctions since December 2025:** any later auction, price cap, federal order or White House or governors' action, up to this week. Final prices, not forecasts.
-D. **The data center share:** the market monitor's newest statement with its dollar figure, and the best answer from PJM, utilities and the data center industry.
-E. **The other causes:** official shares for fuel, wires, storms and retired plants. Which of them is bigger than capacity, and where?
-F. **Who pays for the new wires and plants?** States that passed or approved a separate large-user rate (for example Ohio, Virginia), with docket and date.
-G. **Outside PJM:** what the same viewer in Texas, Florida, California, Arizona and Georgia should look for on the bill.
-H. **UK:** the matching line on a UK bill (standing charge, capacity market), from Ofgem or the government.
-I. **One household** already reported by a major outlet, use flat and bill up, with the outlet's link. No private details beyond the report.
+A. Sample bills or "read your bill" pages for homes in Ohio, New Jersey, Pennsylvania and Virginia: is capacity its own line, or inside supply? Link each page.
+B. Official dollars a month added by **capacity alone** for a typical home (commission, consumer advocate or filing): place, date, monthly use assumed.
+C. What happened after yesterday's auction (22 DEC 2026): statements by governors, the White House, FERC, the market monitor, consumer advocates and the Data Center Coalition.
+D. The data center industry's best answer on household bills, in its own words, with the study it relies on.
+E. What a viewer in Texas, Florida, California, Arizona and Georgia should look for instead.
+F. UK: the matching line (standing charge, capacity market) from Ofgem or the government, with the current figure.
+G. One household already reported by a major outlet: use flat, bill up. Only what the report says.
+H. The five strongest videos: what their viewers still ask.
 
 1. **Use the Deep Research mode, not a general search or an answer from memory** (owner, 23 DEC 2026). Say in the reply that it ran, and how many pages it opened. Open every page you cite. 2. Primary records first: statutes, dockets, regulators, official statistics.
 Give the URL, date, place and the **exact sentence**. 3. The other side's best answer, in its own words. 4. The latest status, this
