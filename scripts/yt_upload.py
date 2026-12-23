@@ -7,7 +7,7 @@ Usage: python3 scripts/yt_upload.py --video FILE --meta films/<slug>/youtube/upl
        python3 scripts/yt_upload.py --id VIDEO_ID --srt SRT            (captions only)
        python3 scripts/yt_upload.py --id VIDEO_ID --privacy public     (change visibility)
 upload.json: {"title", "description", "tags": [...], "categoryId": "28", "defaultLanguage": "en",
-              "defaultAudioLanguage": "en", "privacyStatus", "containsSyntheticMedia": bool}
+              "defaultAudioLanguage": "en", "privacyStatus", "containsSyntheticMedia": bool, "publishAt": "2027-01-01T22:00:00Z" (optional)}
 Prints the video id. Resumes from the server's offset after a dropped connection (up to 8 retries per chunk).
 """
 import argparse
@@ -32,6 +32,8 @@ def start_session(tok: str, meta: dict, size: int) -> str:
                    "embeddable": True, "license": "youtube",
                    "containsSyntheticMedia": bool(meta.get("containsSyntheticMedia", False))},
     }
+    if meta.get("publishAt"):  # YouTube makes it public at this time (UTC); it must start as private
+        body["status"].update(privacyStatus="private", publishAt=meta["publishAt"])
     req = urllib.request.Request(
         "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
         "&notifySubscribers=true", data=json.dumps(body).encode(), method="POST",
