@@ -1,30 +1,34 @@
 ---
 repo: The-Mechanical-Paradox
 slug: electric-bill
-task_type: research
-created_ist: 2026-12-23 20:44 IST
+task_type: package-pick
+created_ist: 2026-12-23 22:07 IST
 return_path: electric-bill/handoff/from_gemini.md
 ---
 
-# Request for Gemini: research, electric-bill
+# Request for Gemini: package-pick, electric-bill
 
-The film (about 8 minutes, US viewers first, then UK): **"My use didn't change. Why did my electric bill?"** We follow one charge, capacity, from a
-household's bill up to the auction that set it. **We already hold, so skip:** every PJM auction report up to 22 DEC 2026; the market monitor's analyses up to 30 OCT 2026; Berkeley
-Lab's March 2026 price study; Virginia's GS-5 order; ComEd's page and a BGE sample bill. **Open questions only**, each with the exact sentence from a page you opened:
+You choose the title and thumbnail for the channel's second film: about 8 minutes, US viewers first, then UK, on phones and TVs. The channel is one day old: its first film
+was "HOA Fees From $158 to $2,500", so a stranger must understand this in two seconds.
 
-A. Sample bills or "read your bill" pages for homes in Ohio, New Jersey, Pennsylvania and Virginia: is capacity its own line, or inside supply? Link each page.
-B. Official dollars a month added by **capacity alone** for a typical home (commission, consumer advocate or filing): place, date, monthly use assumed.
-C. What happened after yesterday's auction (22 DEC 2026): statements by governors, the White House, FERC, the market monitor, consumer advocates and the Data Center Coalition.
-D. The data center industry's best answer on household bills, in its own words, with the study it relies on.
-E. What a viewer in Texas, Florida, California, Arizona and Georgia should look for instead.
-F. UK: the matching line (standing charge, capacity market) from Ofgem or the government, with the current figure.
-G. One household already reported by a major outlet: use flat, bill up. Only what the report says.
-H. The five strongest videos: what their viewers still ask.
+**Promise:** the same 650 kWh cost a New Jersey home about $27 a month more; the film finds the charge behind it, which the bill doesn't show.
+Facts that hold: $155.84 to $182.71 is New Jersey's own figure (PSE&G, 650 kWh, from JUN 2025); the state calls the auction the "main driver", not the only cause.
 
-1. **Use the Deep Research mode, not a general search or an answer from memory** (owner, 23 DEC 2026). Say in the reply that it ran, and how many pages it opened. Open every page you cite. 2. Primary records first: statutes, dockets, regulators, official statistics.
-Give the URL, date, place and the **exact sentence**. 3. The other side's best answer, in its own words. 4. The latest status, this
-week. 5. The strongest five videos on it: what they say, what viewers still ask, what they got wrong. 6. What nobody has shown.
-Mark anything you could not open. No script.
+Titles: 1. Same Electricity, $27 More: The Charge Your Bill Doesn't Show · 2. Your Electric Bill Has a Hidden Charge. Here's Who It's For · 3. Why Your Electric Bill
+Went Up When You Didn't Use More · 4. The Electric Bill Charge You Can't See · 5. I Didn't Use More Power. My Bill Went Up $27
+
+Thumbnails: A. two bills side by side, both "650 kWh", $156 and $183, the second torn open at one line · B. one bill with a line blacked out, a data center's
+light showing through the gap · C. a home meter with a long cable running to a giant windowless building, tag "+$27"
+
+**Do this:**
+1. Search YouTube for the words people type about a high electric bill. Give the views and dates of the closest five films, and what their titles and thumbnails share.
+2. Score every title and thumbnail from 1 to 10 for a US stranger's click, and for how fully the film can keep the promise. You may write up to five better titles and two better
+   thumbnail ideas, using only the facts above.
+3. Pick **one lead pair and two challengers** for YouTube's Test & Compare. The challengers change words and picture, never the promise.
+4. Say what could make a viewer feel tricked. "Hidden" here means the charge is inside the supply price and not printed as its own line: is that word fair, and what is better?
+5. Which opening fits the lead pair: the two bills, the meter, or yesterday's auction?
+
+**Limits:** never say data centers are the only cause, that they "don't exist", or that all US homes pay this. No company logo on a thumbnail, no question bait.
 
 ## How to answer (every task)
 Save the answer as `from_gemini.md`, or a Google Doc named `from_gemini`, at the `return_path` above. Start with:
@@ -32,7 +36,7 @@ Save the answer as `from_gemini.md`, or a Google Doc named `from_gemini`, at the
 ---
 repo: The-Mechanical-Paradox
 slug: electric-bill
-task_type: research
+task_type: package-pick
 completed_ist: YYYY-MM-DD HH:MM IST
 verdict: APPROVED | FIXES_REQUIRED | DO_NOT_PROCEED | QUESTION | PROPOSAL
 ---
