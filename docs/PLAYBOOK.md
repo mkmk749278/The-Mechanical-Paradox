@@ -329,6 +329,8 @@ dispatcher wakes a free Gemini within about 10 minutes (`status <slug>` shows a 
 one check-in after 45 minutes in case it doesn't. `pull <slug>` → `review/gemini_<task>_check.md`: for a task it leads, record the decision
 and any overrule with its reason; otherwise CONFIRMED / PARTLY / NOT CONFIRMED. No answer in 90 minutes: decide without it and say so.
 Keep `GEMINI.md` and its Drive copy in step.
+**Gemini opens Drive files under 10 MB only** (23 DEC 2026: it couldn't open a 262 MB cut, and a round was lost). Send a cut as pieces of about 75 s,
+720p30 at about 720 kb/s, split where the film cuts, with each piece's start time; audio as MP3.
 
 ## 15. Tools
 `claims_check.py` facts and fairness · `spoken_english_check.py` script · `eleven_tts.py`, `vo_review.py`, `vo_timing.py`, `vo_sync.py`
