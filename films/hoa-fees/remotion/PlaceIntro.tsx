@@ -35,7 +35,7 @@ export const PlaceIntro: React.FC = () => {
 			<Neighborhood model={false} photo={0.95 - 0.35 * dim} look={() => ({rise: 0, light: 0, pay: 0})} view={{yaw: 0.12 - 0.3 * t, dist: 43 - 14 * t, tilt: 1.42 - 0.5 * t, z: -2, shiftX: 0, shiftY: 0}} />
 			<div style={{position: 'absolute', inset: 0, background: `linear-gradient(90deg, rgba(11,28,23,${0.9 * dim}) 0%, rgba(11,28,23,${0.62 * dim}) 45%, transparent 75%)`}} />
 			<div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 170, background: `linear-gradient(0deg, ${colors.bg}D9, transparent)`}} />
-			<div style={{position: 'absolute', left: 0, right: 0, top: 0, height: 260, background: `linear-gradient(180deg, ${colors.bg}D9, transparent)`}} />
+			<div style={{position: 'absolute', left: 0, right: 0, top: 0, height: 380, background: `linear-gradient(180deg, ${colors.bg}F2 45%, transparent)`}} />
 			<Label x={96} y={84} size={64} color={colors.text} weight={800} font="display" opacity={on(f, CUE.place)}>MAGNOLIA COVE</Label>
 			<Label x={98} y={162} size={36} color={colors.text} opacity={on(f, CUE.place + 14)}>Catawba County, North Carolina</Label>
 			<Column x={170} value={1250} text="THIS H.O.A." sub="a month, summer 2026" color={colors.marker} t={tween(f, CUE.fee, CUE.fee + 44, 0, 1, ease.arrive)} h={1250 * scale} />
