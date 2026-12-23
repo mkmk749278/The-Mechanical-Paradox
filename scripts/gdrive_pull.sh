@@ -33,6 +33,8 @@ except ValueError:
 EOF
 )
 export RCLONE_CONFIG_GD_TYPE=drive RCLONE_CONFIG_GD_SCOPE=drive RCLONE_CONFIG_GD_TOKEN="$TOKEN"
+# A token made with the owner's own Google app only refreshes with that app's id and secret.
+if [[ -n ${GDRIVE_CLIENT_ID:-} ]]; then export RCLONE_CONFIG_GD_CLIENT_ID="$GDRIVE_CLIENT_ID" RCLONE_CONFIG_GD_CLIENT_SECRET="${GDRIVE_CLIENT_SECRET:-}"; fi
 export RCLONE_CONFIG_GD_ROOT_FOLDER_ID="$FOLDER_ID" RCLONE_CONFIG=/dev/null
 mkdir -p "$DST"
 "$RCLONE" copy --retries 4 --stats-one-line --stats 30s "gd:$SRC" "$DST"
