@@ -241,8 +241,8 @@ ten cuts missed it because every check read the same wrong clock. Check against 
 - **Modal, never GitHub's runners** (owner, 22 NOV 2026): GitHub removed another repo over video rendering.
 - **`scripts/modal_render.py`** (built 23 DEC 2026; its first real run is still to come): many machines render 5-second shards, one joins them
   under the mix, the film comes back to the session and goes to Drive with `upload_gdrive.sh`. Run `--test` first: it renders one shard and
-  prints the most the whole film can cost. It needs `MODAL_TOKEN_ID` and `MODAL_TOKEN_SECRET` in the environment (the owner adds them) and
-  `pip install "modal[proxy]==1.7.1"`: without `[proxy]` it can't get out of the session.
+  prints the most the whole film can cost. The Modal keys are repo secrets, so `.github/workflows/modal-render.yml`
+  starts it (no frame is rendered on GitHub). Media goes to Drive `<slug>/render-media/` and the mix to `<slug>/mix/mix.wav` first.
 - **Time a few frames of every kind of 3D shot before a full render.** Stacked full-screen layers are the cost under software GL: 45 pages in a
   pile took 1.9 seconds a frame, eight pages and a block 0.8 (HOA film).
 - `--scale 2/3` as a fraction; a decimal gives a non-integer frame and fails. 3D uses `swangle`. Mount a 3D canvas only with its textures loaded, and only while it

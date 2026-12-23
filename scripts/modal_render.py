@@ -1,6 +1,7 @@
-"""Render a film on Modal (PLAYBOOK §10.5): the picture in shards on many machines, joined there, saved here.
+"""Render a film on Modal (PLAYBOOK §10.5): the picture in shards on many machines, joined there, brought back here.
 
-The code and public/ go up from this session, so Modal holds no Drive or YouTube key. Shards stay in a Modal volume, so a
+Started by .github/workflows/modal-render.yml, which only launches it and collects the film: no frame is rendered on GitHub.
+The code and public/ go up with the call, so Modal holds no Drive or YouTube key. Shards stay in a Modal volume, so a
 second run of the same --name renders only what is missing.
 
 Needs MODAL_TOKEN_ID and MODAL_TOKEN_SECRET in the environment, and `pip install "modal[proxy]==1.7.1"`.
@@ -88,18 +89,19 @@ def join(comp: str, name: str, sound: bytes, o: dict) -> str:
     return f"{name}/film.mp4"
 
 
+@app.function(image=image, cpu=CORES, memory=GIB * 1024, timeout=900)
 def length(comp: str) -> tuple[int, int]:
     r = subprocess.run(["node", "--input-type=module", "-e", f"""
 import {{bundle}} from '@remotion/bundler';
 import {{selectComposition}} from '@remotion/renderer';
-const serveUrl = await bundle({{entryPoint: '{ROOT}/src/index.ts', publicDir: '{ROOT}/public'}});
+const serveUrl = await bundle({{entryPoint: '/app/src/index.ts', publicDir: '/app/public'}});
 const c = await selectComposition({{serveUrl, id: '{comp}', chromiumOptions: {{gl: 'swangle'}}}});
 console.log('LENGTH', c.durationInFrames, c.fps);
 process.exit(0);
-"""], cwd=ROOT, capture_output=True, text=True, check=True)
+"""], cwd="/app", capture_output=True, text=True, check=True)
     m = re.search(r"LENGTH (\d+) (\d+)", r.stdout)
     if not m:
-        sys.exit(f"cannot read the length of {comp}")
+        raise RuntimeError(f"cannot read the length of {comp}")
     return int(m[1]), int(m[2])
 
 
@@ -122,14 +124,13 @@ def main() -> None:
         sys.exit(f"{' and '.join(missing)} not set in the environment")
     sound = Path(a.audio).read_bytes()
     o = {"seconds": a.seconds, "scale": a.scale, "crf": a.crf}
-    total, fps = length(a.comp)
-    per = a.seconds * fps
-    starts = list(range(0, total, per))
-    n = 1 if a.test else min(a.machines, len(starts))
-    blocks = [starts[:1]] if a.test else [starts[k::n] for k in range(n)]  # dealt round, so heavy scenes are shared out
     price = CORES * CORE_SEC + GIB * GIB_SEC
-    print(f"{a.comp}: {total} frames, {len(starts)} shards, {n} machines, scale {a.scale}", flush=True)
     with modal.enable_output(), app.run():
+        total, fps = length.remote(a.comp)
+        starts = list(range(0, total, a.seconds * fps))
+        n = 1 if a.test else min(a.machines, len(starts))
+        blocks = [starts[:1]] if a.test else [starts[k::n] for k in range(n)]  # dealt round, so heavy scenes are shared out
+        print(f"{a.comp}: {total} frames, {len(starts)} shards, {n} machines, scale {a.scale}", flush=True)
         used = 0.0
         for s in render.map([a.comp] * n, [a.name] * n, blocks, [o] * n, order_outputs=False):
             used += s
