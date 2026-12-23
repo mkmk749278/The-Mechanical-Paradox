@@ -3,7 +3,7 @@
 # The library is the channel's own Lyria 3.5 music (config/music_library.csv, PLAYBOOK §12.1).
 #
 # Usage: scripts/music_pull.sh DEST [ID ...]
-#   scripts/music_pull.sh films/train-wheels/assets/music bp01_curious_pulse bp03_low_tension
+#   scripts/music_pull.sh films/hoa-fees/assets/music bp01_curious_pulse bp03_low_tension
 #   With no IDs the whole palette is copied. Files already in DEST are skipped. Every track is a 48 kHz stereo WAV
 #   with a JSON sidecar (prompt, listening check, loudness); config/music_library.csv lists what each one is for.
 # To add a track: add it to config/music_library.json, run scripts/lyria_library.py generate, check it, then

@@ -1,13 +1,11 @@
 import React from 'react';
-import {AbsoluteFill, interpolate} from 'remotion';
-import {Atmosphere, Blueprint} from './Blueprint';
+import {interpolate} from 'remotion';
 import {colors} from './brand';
 import {fontStacks} from './fonts';
 import {ease, tween} from './motion';
 
-// The shared drawing kit (promoted from film 1's kit, 2026-11-07): type, honesty tags, callouts, dimension lines and
-// force arrows, all on the §6.4a legibility floors (≥ 36 px for what the narration points to, ≥ 26 px for every other fact; muted never
-// carries a label).
+// The shared drawing kit type, honesty tags, callouts, measures and arrows,
+// all on the §6.4a legibility floors (≥ 36 px for what the narration points to, ≥ 26 px for every other fact).
 
 export const W = 1920;
 export const H = 1080;
@@ -49,7 +47,7 @@ export const Label: React.FC<LabelProps> = ({x, y, size, color, align = 'left', 
 	</div>
 );
 
-/** An honesty label (NOT TO SCALE, ILLUSTRATION, MODEL…): 36 px, ink, with a hairline box. */
+/** An honesty label (ILLUSTRATION, EXAMPLE FIGURES, ALLEGATION…): 36 px, white, with a hairline box. */
 export const Tag: React.FC<{x: number; y: number; children: React.ReactNode; opacity?: number; align?: 'left' | 'right'}> = ({x, y, children, opacity = 1, align = 'left'}) => (
 	<div
 		style={{
@@ -60,33 +58,16 @@ export const Tag: React.FC<{x: number; y: number; children: React.ReactNode; opa
 			fontFamily: fontStacks.mono,
 			fontSize: 36,
 			letterSpacing: 2.2,
-			color: colors.ink,
+			color: colors.text,
 			opacity,
 			padding: '6px 14px 5px',
 			border: `1.5px solid ${colors.sub}`,
-			background: 'rgba(7,10,15,0.6)',
+			background: 'rgba(11,28,23,0.72)',
 			whiteSpace: 'nowrap',
 		}}
 	>
 		{children}
 	</div>
-);
-
-/** The standard stage: blueprint canvas, the scene, then atmosphere over everything except the overlay (HUD). */
-export const Stage: React.FC<{dur: number; light?: {x: number; y: number}; children: React.ReactNode; overlay?: React.ReactNode; grid?: number}> = ({
-	dur,
-	light,
-	children,
-	overlay,
-	grid,
-}) => (
-	<AbsoluteFill>
-		<Blueprint duration={dur} light={light} gridOpacity={grid}>
-			{children}
-		</Blueprint>
-		<Atmosphere />
-		{overlay}
-	</AbsoluteFill>
 );
 
 /** A full-frame SVG layer. */
@@ -102,7 +83,7 @@ export const head = (x: number, y: number, a: number, size = 18): string => {
 	return `${p(a, 0)} ${p(a + Math.PI - 0.42, size)} ${p(a + Math.PI + 0.42, size)}`;
 };
 
-/** A force or motion arrow from (x1,y1) to (x2,y2); `grow` 0–1 draws it from the tail. */
+/** An arrow (money moving) from (x1,y1) to (x2,y2); `grow` 0–1 draws it from the tail. */
 export const Arrow: React.FC<{x1: number; y1: number; x2: number; y2: number; color: string; width?: number; grow?: number; glow?: boolean; dashed?: boolean}> = ({
 	x1,
 	y1,
@@ -135,7 +116,7 @@ export const Dim: React.FC<{x1: number; y1: number; x2: number; y2: number; colo
 	y1,
 	x2,
 	y2,
-	color = colors.line,
+	color = colors.text,
 	draw = 1,
 	tick = 14,
 }) => {
@@ -173,9 +154,9 @@ export const Callout: React.FC<{
 	t: number;
 	size?: number;
 	sub?: React.ReactNode;
-	/** The sub-line's size, px (default 26, the §6.4a floor; film 2 uses 30 after its viewer review). */
+	/** The sub-line's size, px (default 30). */
 	subSize?: number;
-}> = ({x, y, lx, ly, text, color = colors.line, t, size = 36, sub, subSize = 26}) => {
+}> = ({x, y, lx, ly, text, color = colors.text, t, size = 36, sub, subSize = 30}) => {
 	if (t <= 0.001) return null;
 	const line = tween(t, 0, 0.6, 0, 1, ease.draw);
 	const txt = tween(t, 0.45, 1, 0, 1, ease.arrive);
@@ -194,7 +175,7 @@ export const Callout: React.FC<{
 					strokeDasharray={`${line} 1`}
 				/>
 			</Svg>
-			<Label x={right ? lx + 14 : lx - 14} y={ly - size * 0.62} size={size} color={color === colors.muted ? colors.sub : color} align={right ? 'left' : 'right'} opacity={txt} weight={600}>
+			<Label x={right ? lx + 14 : lx - 14} y={ly - size * 0.62} size={size} color={color} align={right ? 'left' : 'right'} opacity={txt} weight={600}>
 				{text}
 			</Label>
 			{sub ? (

@@ -1,6 +1,7 @@
 """YouTube Data API v3 for this channel (owner, 2026-11-13: "YouTube Studio API connected, why can't you change").
 Uses YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REFRESH_TOKEN_THEMECHANICALPARADOX (scope youtube.force-ssl): titles,
-descriptions and thumbnails of our own uploads. Never the sister channels' tokens (also in the environment).
+descriptions and thumbnails of our own uploads. Never another channel's token. The secret keeps its old
+name because renaming it would only break the environment; the channel id behind it is the same.
 Usage from Python: sys.path.insert(0, 'scripts'); from yt_api import token, api
 """
 import json, os, sys, urllib.request, urllib.parse

@@ -1,8 +1,8 @@
 import {Easing, interpolate, spring} from 'remotion';
 import {physicalSpring} from './brand';
 
-// Shared motion vocabulary (PLAYBOOK §6.4; owner's blueprint §2.3 rules 1–2). Physical bodies never move linearly:
-// they ride a spring with real mass, damping and stiffness. Camera and type use eased curves.
+// Shared motion vocabulary (PLAYBOOK §6.4). Paper, coins and stamps never move linearly:
+// they ride a spring with mass, damping and stiffness. Camera and type use eased curves.
 
 export const ease = {
 	/** Slow, cinematic in-out: camera pushes, pans. */
@@ -29,15 +29,15 @@ export const tween = (
 export const envelope = (frame: number, start: number, end: number, fadeIn = 12, fadeOut = 12): number =>
 	Math.min(tween(frame, start, start + fadeIn, 0, 1, ease.arrive), tween(frame, end - fadeOut, end, 1, 0, ease.leave));
 
-/** The channel's physical spring (mass 1.2, damping 24, stiffness 180), starting at `start`. */
+/** The channel's paper spring (config/brand.yaml), starting at `start`. */
 export const physical = (frame: number, fps: number, start: number, config: Partial<{mass: number; damping: number; stiffness: number}> = {}): number =>
 	spring({frame: frame - start, fps, config: {...physicalSpring, ...config}});
 
-/** The mathematical Ken Burns (blueprint §2.3 rule 1): a slow 1.02 → 1.05 push across a shot. Never static. */
+/** A slow 1.02 → 1.05 push across a shot. Never static. */
 export const microPush = (frame: number, duration: number, from = 1.02, to = 1.05): number =>
 	tween(frame, 0, duration, from, to, ease.camera);
 
-/** Damped oscillation after an impulse at `start`: the elastic shudder of a jammed or struck part. */
+/** Damped oscillation after an impulse at `start`: a stamped or struck thing settling. */
 export const shudder = (frame: number, fps: number, start: number, amplitude: number, hz = 7, decay = 5.5): number => {
 	const t = (frame - start) / fps;
 	if (t < 0) return 0;

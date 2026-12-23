@@ -1,0 +1,11 @@
+# The channel's voice (owner, 23 DEC 2026). scripts/eleven_tts.py carries the same id and settings.
+name: "Dave - Coach, American Male"
+voice_id: wr2qZHfwPirr2yn3vP9O
+source: ElevenLabs Voice Library (professional voice, conversational, Northeast US)
+model: eleven_v4            # or the newest eleven_vN after it
+settings: {stability: 0.50, similarity_boost: 0.80, style: 0.0, speed: 1.0, use_speaker_boost: true}
+pace_wpm: [145, 165]        # over the film, after edit breaths
+notice_period_days: 730     # the voice's removal notice, read 23 DEC 2026
+# Measured on the owner's two test takes: 133-139 Hz median pitch, 12.2-12.6 semitones of range. The longer take ran at
+# 157 wpm (on target), the shorter at 193 (too fast): block 1 of every film is measured before the rest is made.
+# Final narration comes from the owner's paid account: the key in the cloud sessions is on the free tier.

@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
-# Pull a folder from the owner's Google Drive "The-Mechanical-Paradox" folder into the cloud session (ported from Creator, 2026-10-25;
-# counterpart of the phone fetch script, which puts clips in The-Mechanical-Paradox/<slug>/footage/).
+# Pull a folder from the owner's Google Drive "The-Itemized-Bill" folder into the cloud session;
+# counterpart of the phone fetch script, which puts clips in The-Itemized-Bill/<slug>/footage/).
 #
-# Usage: scripts/gdrive_pull.sh tata-history/assets films/tata-history/assets/media
+# Usage: scripts/gdrive_pull.sh hoa-fees/footage films/hoa-fees/assets/footage
 # Needs GDRIVE_RCLONE_TOKEN, exactly like scripts/upload_gdrive.sh (PLAYBOOK §1); reuses its pinned rclone.
 set -euo pipefail
-SRC="${1:?Drive path under The-Mechanical-Paradox/, e.g. <slug>/footage}"; DST="${2:?local folder}"
+SRC="${1:?Drive path under The-Itemized-Bill/, e.g. <slug>/footage}"; DST="${2:?local folder}"
 RCLONE_VER=v1.71.1
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
 CACHE="$ROOT/.cache/rclone"

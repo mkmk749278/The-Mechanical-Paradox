@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# The Opportunity Radar (owner, 12 DEC 2026): one place on Drive, My Drive/Radar/ (outside Creator), shared by every
+# The Opportunity Radar (owner, 12 DEC 2026): one place on Drive, My Drive/Radar/ , shared by every
 # project's repo. Self-contained: the same file is in every repo; only DEFAULT_PROJECT differs.
 #   radar.md         Gemini's Google Doc, updated every morning, in sections marked by lines
 #                    "=== COMMON ===" (every repo reads it) and "=== PROJECT: <name> ===" (one per project)
@@ -13,7 +13,7 @@
 # Never upload a file named radar.md (it would sit beside Gemini's Doc under the same name). Never write personal
 # details there. Needs GDRIVE_RCLONE_TOKEN (and optionally GDRIVE_CLIENT_ID / GDRIVE_CLIENT_SECRET).
 set -euo pipefail
-DEFAULT_PROJECT="The Mechanical Paradox"
+DEFAULT_PROJECT="${RADAR_PROJECT:-The Mechanical Paradox}"  # the section name in the shared Drive files; change it when they change
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
 cmd=${1:?usage: radar.sh pull [project] | push}; PROJECT=${2:-$DEFAULT_PROJECT}
 D="${RADAR_DIR:-$ROOT/projects/radar}"; [[ -d $ROOT/projects ]] || D="${RADAR_DIR:-$ROOT/radar}"; mkdir -p "$D"

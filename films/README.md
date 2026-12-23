@@ -1,34 +1,24 @@
 # films/
 
-One folder per film, `films/<slug>/` (PLAYBOOK §5.3): `brief.md` (package first), `research/`, `treatment.md`,
-`claims.csv`, `script/` (`screenplay.md` with the Q column, `vo.txt`, `terms.txt`), `vo/` (`timing.json`), `scenes/`
-(handoff docs), `remotion/` (the film's components, registered in `src/Root.tsx` inside its own `<Folder>`),
-`media_manifest.csv`, `review/`, `youtube/`. Large media in `assets/` (gitignored) and Drive
-`The-Mechanical-Paradox/<slug>/`.
+One folder per film, `films/<slug>/`: `brief.md` (gate score and package), `research/`, `claims.csv`, `treatment.md`,
+`script/` (`screenplay.md`, `vo.txt`, `terms.txt`, `blocks_performance.md`), `vo/timing.json`, `remotion/` (registered in
+`src/Root.tsx` in its own `<Folder>`), `sound/`, `media_manifest.csv`, `review/`, `youtube/`. Large media lives in
+`assets/` (gitignored) and in the channel's Drive folder under `<slug>/`.
 
-## `STATUS.md`: the resume point (PLAYBOOK §3a.2)
-Every film starts its `STATUS.md` from this template at step 1 and updates it in every PR. A session that starts or
-restarts reads it first and continues from the first open step.
+`claims.csv` header: `id,claim,place,as_of,on_screen,timecode,status,source_url,source_quote,note`
 
+## `STATUS.md`: the resume point
 ```markdown
-# Film N: <title> · status
-
+# <title>: status
 **Now:** step K, <what>. **Next action:** <one line a fresh session can act on>.
-**Running:** <workflow run ids, review session ids, or "nothing">. **Drive:** `The-Mechanical-Paradox/<slug>/`.
+**Running:** <job and review ids, or "nothing">. **Waiting for the owner:** <question, or "nothing">.
 
-- [ ] 1 Topic picked (gate score, brief.md)                  PR #
-- [ ] 2 Research, claims, treatment, script                  PR #
-- [ ] 3 Story review (panel round N)                         PR #
-- [ ] 4 Story and script fixed; bar met                      PR #
-- [ ] 5 Narration review; fixes in                           PR #
-- [ ] 6 Voice: block 1 measured, all blocks measured          PR #
-- [ ] 7 Film built (scenes, plates, music, mix)              PR #s
-- [ ] 8 720p cut v1, picture gate, viewer panel              PR #
-- [ ] 9 Fixes, cut vN, fresh panel; no must-fix              PR #
-- [ ] 10 4K master gated, on Drive                           PR #
-- [ ] 11 Package: titles, thumbnails, click test, description, tags, SRT   PR #
-- [ ] 12 Shorts; ready to upload                             PR #
+- [ ] 1 Topic gate                       - [ ] 6 Fact, fairness and audience reviews
+- [ ] 2 Package (OWNER)                  - [ ] 7 Voice
+- [ ] 3 Research and claims              - [ ] 8 Build
+- [ ] 4 Treatment                        - [ ] 9 720p cut and panel (OWNER)
+- [ ] 5 Script                           - [ ] 10 Master, package, release, reads
 
 ## Log
-<newest first: what each step made, what passed, numbers that matter>
+<newest first: what was made, what passed, the numbers that matter>
 ```

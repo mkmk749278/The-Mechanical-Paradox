@@ -6,7 +6,7 @@ No transcription: the locked script is the truth, so only timings are needed.
    (a `## ` line in vo.txt), inside a take or between takes, gets CHAPTER_GAP of silence instead.
    Every other sentence boundary gets an edit breath (BREATH: full stop, question, paragraph) on top of the read's
    own pause, which sets the pace (Eleven v4 ignores its speed setting).
-2. Sentences are placed with Creator's silence-to-script aligner (`align_script.align`: pauses snap the boundaries,
+2. Sentences are placed with the silence-to-script aligner (`align_script.align`: pauses snap the boundaries,
    each sentence's speech time follows its share of the text).
 3. Inside a sentence, each clause boundary (comma, pause tag, dash) snaps to a pause in the audio near its expected
    place, if there is one; words are spread over their clause by spoken length.

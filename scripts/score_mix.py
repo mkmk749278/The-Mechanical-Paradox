@@ -232,7 +232,7 @@ def synth(name: str, seed: int, dur: float = 0) -> np.ndarray:
         bolt = synth("impact_low", seed + 3)[: int(0.6 * SR)] * 0.5
         out[int(0.85 * SR):int(0.85 * SR) + len(bolt)] += bolt[: n - int(0.85 * SR)]
         return out
-    # ---- The Mechanical Paradox foley (PLAYBOOK §12; names = lib/remotion/sfx.ts SfxName) ----
+    # ---- the shared foley (PLAYBOOK §12; names = lib/remotion/sfx.ts SfxName) ----
     if name == "relay_click":  # two contacts closing 9 ms apart, a small coil thunk under them
         n = int(0.25 * SR)
         out = np.zeros(n)

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Ported from mkmk749278/Creator (2026-10-25) unchanged; used as a module by scripts/vo_timing.py.
+# Used as a module by scripts/vo_timing.py.
 """Deterministic silence-to-script alignment: time every script line on the voiceover without Whisper (PLAYBOOK §7).
 
 The script is the source of truth and is already in spoken order, so there is nothing to transcribe or translate:

@@ -1,6 +1,6 @@
 """Upload a finished film to this channel through the YouTube Data API (owner, 2026-11-17: "upload to YouTube").
 Resumable upload of the master, then the thumbnail and our English SRT. Uses scripts/yt_api.py's token (this
-channel's refresh token only, never the sister channels').
+channel's refresh token only, never another channel's).
 
 Usage: python3 scripts/yt_upload.py --video FILE --meta films/<slug>/youtube/upload.json [--thumb JPG] [--srt SRT]
        python3 scripts/yt_upload.py --id VIDEO_ID --thumb JPG          (thumbnail only)

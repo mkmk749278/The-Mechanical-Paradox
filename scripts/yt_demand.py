@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Measure YouTube demand and supply for candidate topics, for topic choice and packaging (PLAYBOOK §4.3, §13.1).
-Ported from Built-on-Bharat (2026-10-31); the region is now a setting: GL=US (default), GB, IN … in the environment.
+The region is a setting: GL=US (default), GB, IN … in the environment.
 
 For each topic: YouTube autocomplete phrases (gl=$GL, hl=en) for its seed queries (demand: what people type), and the
 top 20 search results for its main query (supply: what exists, with views, age, length, channel).

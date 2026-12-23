@@ -6,7 +6,7 @@
 // Usage: node scripts/render_shards.mjs . COMP OUT_DIR [--seconds 30] [--scale 1] [--crf 18]
 //          [--concurrency 4] [--audio MIX.wav] [--maxrate 16M] [--out FILM.mp4] [--frames A-B | A,B,C] [--render-only] [--join-only]
 // Shards are encoded with a capped bitrate (--maxrate), so the join never re-encodes: concat + audio in one copy pass.
-// The render farm (.github/workflows/remotion-render.yml) gives each runner --frames A-B --render-only, then one job
+// The render farm (Modal, PLAYBOOK §10.5) gives each worker --frames A-B --render-only, then one job
 // runs --join-only on all the shards.
 // Start long renders detached: setsid nohup node scripts/render_shards.mjs … > log 2>&1 < /dev/null & disown
 import {createRequire} from 'node:module';
@@ -44,7 +44,7 @@ const {bundle} = req('@remotion/bundler');
 const {selectComposition, renderMedia} = req('@remotion/renderer');
 
 fs.mkdirSync(out, {recursive: true});
-// One workspace (The Mechanical Paradox): lib/ sits inside the project, so it resolves from the root node_modules.
+// One workspace: lib/ sits inside the project, so it resolves from the root node_modules.
 const webpackOverride = (config) => ({...config, resolve: {...config.resolve, modules: [path.resolve(project, 'node_modules'), 'node_modules']}});
 const serveUrl = await bundle({entryPoint: path.resolve(project, 'src/index.ts'), publicDir: path.resolve(project, 'public'), webpackOverride});
 const chromiumOptions = {gl: 'swangle'};
