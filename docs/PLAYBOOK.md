@@ -14,7 +14,7 @@ are referenced from the scripts, so keep them.
 - **Drive:** `scripts/upload_gdrive.sh --sub <slug> FILE…` and `scripts/gdrive_pull.sh <slug>/<folder> DEST` (needs
   `GDRIVE_RCLONE_TOKEN`). They address the channel folder by id. Channel art is in `_Channel/`.
 - **Git:** one branch a session, small PRs, merged the same day. *Why:* unmerged branches have hidden finished work before.
-- **Once the owner approves a cut it is not edited again,** except to correct a fact.
+- **Once the channel admin approves a cut it is not edited again,** except to correct a fact.
 
 ## 3a. The pipeline
 Ten steps. Each ends with a merged PR and one or two lines in the chat. The channel admin (Claude) decides each gate with Gemini (§14.2); the owner is told, not asked.
@@ -362,6 +362,9 @@ Earlier and still standing: renders on Modal only; no fixed length; polished onl
 - **After three films:** compare impressions, click-through and minutes watched, then keep, adjust or stop.
 
 ### 17.3 The first three films
+**Order now (23 DEC 2026, admin decision with Gemini):** 1. HOA fees. 2. Electric bills and data centers. 3. Home insurance dropped after a
+roof photo. The other two below stay on the list. *Why:* checked view counts, `films/next-films/review/gemini_topic-pick_check.md`.
+
 Everything here is a **lead**. Open the record before using any of it. Demand is from `yt_demand.py`, US, 23 DEC 2026.
 
 **1. HOA fees.** (Current brief: `films/hoa-fees/brief.md`; it replaces the case lead below.) Demand: 580K views in 7 months, 542K in 2 weeks, 437K in 10 days for the strongest recent long videos.
