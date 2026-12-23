@@ -30,30 +30,23 @@ const Statement: React.FC = () => {
 		start: at("didn't start that fight"),
 		jury: at('none of their claims'),
 		dropped: at('They were dropped'),
-		claims: at('Then two board members'),
-		verdict: at('and a jury, it says'),
-		trial: at('Another trial is set'),
 	};
 	const line = (boxes: Parameters<typeof centre>[0], when: number, zoom = 0.93) => ({at: when, x: 912, y: centre(boxes).y + 60, zoom});
 	return (
 		<PageShot
 			page={PAGES.statement}
-			length={MONEY - START}
+			length={CLAIMS - START}
 			source="Statement: magnoliacovehoa.com, read 23 DEC 2026"
-			stops={[{at: 0, x: 912, y: 420, zoom: 0.76}, line(b.sued, c.sued), line(b.dropped, c.jury), line(b.trial, c.trial - 60)]}
+			stops={[{at: 0, x: 912, y: 420, zoom: 0.76}, line(b.sued, c.sued), line(b.dropped, c.jury)]}
 			says={[
 				{at: at('The board has explained'), boxes: b.head, quiet: c.sued},
 				{at: c.sued, boxes: b.sued, quiet: c.jury},
 				{at: c.start, boxes: b.notStart, quiet: c.jury},
 				{at: c.jury, boxes: b.noJury},
-				{at: c.dropped, over: 80, boxes: b.dropped, quiet: c.claims},
-				{at: c.claims, over: 60, boxes: b.claims, quiet: c.verdict},
-				{at: c.verdict, over: 150, boxes: b.verdict, quiet: c.trial},
-				{at: c.trial, over: 160, boxes: b.trial},
+				{at: c.dropped, over: 80, boxes: b.dropped, },
 			]}
 		>
-			<Under main="THE ASSOCIATION'S ACCOUNT" sub="Its own public statement" o={on(f, c.sued) * (1 - on(f, c.trial - 16))} color={colors.text} />
-			<Under main="THE ASSOCIATION'S ACCOUNT" sub="A second trial, only about some of the damages" o={on(f, c.trial)} color={colors.text} />
+			<Under main="THE ASSOCIATION'S ACCOUNT" sub="Its own public statement" o={on(f, c.sued)} color={colors.text} />
 		</PageShot>
 	);
 };
@@ -63,6 +56,23 @@ const NO_JURY = cues.sentence('The association says none').from;
 const DROPPED = cues.sentence('They were dropped').from;
 const CLAIMS = cues.sentence('Then two board members').from;
 const TRIAL = cues.sentence('Another trial is set').from;
+
+/** Back to the page for the trial still to come: the counterclaims and the verdict stay marked above it. */
+const Trial: React.FC = () => {
+	const b = PAGES.statement.box;
+	const y = centre(b.trial).y;
+	return (
+		<PageShot
+			page={PAGES.statement}
+			length={MONEY - TRIAL}
+			source="Statement: magnoliacovehoa.com, read 23 DEC 2026"
+			stops={[{at: 0, x: 912, y: y + 10, zoom: 0.9}, {at: 40, x: 912, y: y + 60, zoom: 0.95}]}
+			says={[{at: -60, over: 1, boxes: b.claims, quiet: -30}, {at: -60, over: 1, boxes: b.verdict, quiet: -30}, {at: 8, over: 160, boxes: b.trial}]}
+		>
+			<Under main="THE ASSOCIATION'S ACCOUNT" sub="A second trial, only about some of the damages" o={1} color={colors.text} />
+		</PageShot>
+	);
+};
 
 /** Why the owners say they went to court, over their own homes. */
 const Reports: React.FC = () => {
@@ -223,10 +233,10 @@ const Owners: React.FC = () => {
 
 export const WhyBig: React.FC = () => (
 	<>
-		<Sequence durationInFrames={MONEY - START}>
+		<Sequence durationInFrames={CLAIMS - START}>
 			<Statement />
 		</Sequence>
-		{([[REPORTS, NO_JURY, Reports], [NO_JURY, DROPPED, NoJury], [CLAIMS, TRIAL, Verdict]] as const).map(([from, to, Part]) => (
+		{([[REPORTS, NO_JURY, Reports], [NO_JURY, DROPPED, NoJury], [CLAIMS, TRIAL, Verdict], [TRIAL, MONEY, Trial]] as const).map(([from, to, Part]) => (
 			<Sequence key={from} from={from - START} durationInFrames={to - from}>
 				<Part />
 			</Sequence>

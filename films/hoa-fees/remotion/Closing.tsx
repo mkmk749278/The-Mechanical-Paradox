@@ -60,7 +60,7 @@ const Search: React.FC = () => {
 	return (
 		<Table light={{x: 0.5, y: 0.45}}>
 			<div style={{position: 'absolute', inset: 0, perspective: 1600}}>
-				<div style={{position: 'absolute', left: 960, top: 480, width: 0, height: 0, filter: blur > 0.05 ? `blur(${blur}px)` : undefined, transform: `rotateX(${9 - 5 * drift}deg) rotateZ(${-1.6 + 1.8 * drift}deg) scale(${cam.zoom * (1 + 0.24 * drift)})`}}>
+				<div style={{position: 'absolute', left: 960, top: 480, width: 0, height: 0, filter: blur > 0.05 ? `blur(${blur}px)` : undefined, transform: `rotateX(${9 - 5 * drift}deg) rotateZ(${-1.6 + 1.8 * drift}deg) scale(${cam.zoom * (1 + 0.2 * drift + 0.12 * tween(f, w2.at, UK, 0, 1))})`}}>
 					{PAGES.map((p) => (
 						<div key={p} style={{position: 'absolute', left: -cam.x, top: top(p) - cam.y, width: 1700, height: 2200, background: '#FFFFFF', boxShadow: '0 40px 90px rgba(0,0,0,0.5)'}}>
 							<Img src={staticFile(`films/hoa-fees/decl_${p}.jpg`)} style={{width: 1700, height: 2200}} />
