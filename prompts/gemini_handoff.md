@@ -6,7 +6,8 @@ Fill every `<fill: …>`. Each request stands alone: the Gemini that answers may
 **You lead this one.** Your pick stands unless the record fails it.
 1. Use Google Search, Trends and YouTube (watch the videos, read their top comments) for the US first, then the UK, Canada, Australia.
 2. Find ten household bills or money questions people are searching for and arguing about **now**. For each: the phrase typed;
-   three recent long videos with link, views, upload date and channel size; what the comments fight about; what no video answered.
+   the three most-watched long videos of the last 12 months with link, views and upload date (a topic whose best video has under
+   100,000 views has no proven demand: say so and score it lower); what the comments fight about; what no video answered.
 3. Score each 1–10 on: on my bill, didn't know that, something to follow, packable, showable (brief, §Topic gate). One line of reason each.
 4. Pick the top three in order. For the first: the one-sentence promise, the primary records that should prove it (with links), and
    what could sink it.
