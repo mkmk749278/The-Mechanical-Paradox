@@ -11,6 +11,10 @@ import {Split, SPLIT_FRAMES} from '../films/hoa-fees/remotion/Split';
 import {FEE_SUM_FRAMES, FeeSum} from '../films/hoa-fees/remotion/FeeSum';
 import {Limit, LIMIT_FRAMES} from '../films/hoa-fees/remotion/Limit';
 import {SECOND_LINE_FRAMES, SecondLine} from '../films/hoa-fees/remotion/SecondLine';
+import {Film, FILM_FRAMES} from '../films/hoa-fees/remotion/Film';
+import {Closing, CLOSING_FRAMES} from '../films/hoa-fees/remotion/Closing';
+import {States, STATES_FRAMES} from '../films/hoa-fees/remotion/States';
+import {WHY_BIG_FRAMES, WhyBig} from '../films/hoa-fees/remotion/WhyBig';
 import {LOT_COUNT_FRAMES, LotCount} from '../films/hoa-fees/remotion/LotCount';
 import {ThumbCap, ThumbHouse, ThumbJump} from '../films/hoa-fees/remotion/Thumbs';
 
@@ -33,7 +37,11 @@ export const Root: React.FC = () => (
 			<Composition id="HoaExempt" component={ExemptPage} durationInFrames={EXEMPT_FRAMES} {...size} />
 			<Composition id="HoaSecondLine" component={SecondLine} durationInFrames={SECOND_LINE_FRAMES} {...size} />
 			<Composition id="HoaSplit" component={Split} durationInFrames={SPLIT_FRAMES} {...size} />
+			<Composition id="HoaWhyBig" component={WhyBig} durationInFrames={WHY_BIG_FRAMES} {...size} />
 			<Composition id="HoaLimit" component={Limit} durationInFrames={LIMIT_FRAMES} {...size} />
+			<Composition id="HoaStates" component={States} durationInFrames={STATES_FRAMES} {...size} />
+			<Composition id="HoaFilm" component={Film} durationInFrames={FILM_FRAMES} {...size} />
+			<Composition id="HoaClosing" component={Closing} durationInFrames={CLOSING_FRAMES} {...size} />
 			<Still id="HoaThumbHouse" component={ThumbHouse} width={1920} height={1080} />
 			<Still id="HoaThumbCap" component={ThumbCap} width={1920} height={1080} />
 			<Still id="HoaThumbJump" component={ThumbJump} width={1920} height={1080} />
