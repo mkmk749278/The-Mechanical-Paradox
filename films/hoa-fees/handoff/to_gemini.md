@@ -1,25 +1,25 @@
 ---
 repo: The-Mechanical-Paradox
 slug: hoa-fees
-task_type: second-opinion
-created_ist: 2026-12-23 14:19 IST
+task_type: script-review
+created_ist: 2026-12-23 14:31 IST
 return_path: hoa-fees/handoff/from_gemini.md
 ---
 
-# Request for Gemini: second-opinion, hoa-fees
+# Request for Gemini: script-review, hoa-fees
 
-Files: treatment https://drive.google.com/file/d/1hAgiFpOfoOiwdMFDLymsSdYQJtXr1EUY/view , claims https://drive.google.com/file/d/1lZ5YHIsZGokGQ3TAov1ChHL7aQx32QPh/view , brief https://drive.google.com/file/d/1_c2IhJafxFtcaqZYqDArSwO-LaQTI2Zy/view
-Questions, most important first:
-1. **Has anyone shown the split?** Public county records list 80 house lots here: 56 the developer's, one the association's, 23 everyone else's. The rules
-   exempt developer lots, and the board's first budget ($2,070,000 at $90,000 a lot) divides into exactly 23. Watch the four biggest videos on
-   this case again: does any say the bill falls on about 23 homes, or that the developer's lots don't pay? Quote and time it.
-2. **Attack the arithmetic.** What else could explain 23? Which record would prove or break it?
-3. **The opening.** As Denise, Marcus and Alan: where would each leave? Rewrite any weak line with the same facts, in Dave's voice.
-4. **The reveal is at 6:00 of 10 minutes.** Too late, or right? What must happen at 2:00 and 4:00 so people stay for it?
-5. **Records to find, with the exact sentence and link:** the budget packet residents were sent (WSOC links it); the Census figure for the
-   median HOA or condo fee and how many households pay one; one more state that limits yearly fee increases; a source on how common
-   developer exemptions from HOA fees are.
-6. The other side: is it as strong as its own lawyer would make it? What is missing?
+Narration (plain text, about 7.5 minutes): https://drive.google.com/file/d/1dt4cPqPC-1wSJgQAbGIGb2D7v8V6Y3mR/view
+Claims, so you know what is proven: https://drive.google.com/file/d/1lZ5YHIsZGokGQ3TAov1ChHL7aQx32QPh/view
+. Title: HOA Fees From $158 to $2,500: The Clause Behind the Bill. Thumbnail: $158 struck out, $2,500* on a yellow bar.
+Read it aloud as a sharp, dry American friend would, then as our five viewers (brief). Where does each stop? Quote the line. What sounds
+like a lecture, a news reader, a robot or hype? Which line would they repeat, and what would each write in the comments? Then rewrite the
+ten weakest lines with the same facts. Any new fact is marked NEW with its source.
+
+Also:
+- The voice is ElevenLabs "Dave", an American male, dry and friendly. Which lines will trip it or sound flat? Give the spoken fix.
+- Is the wait before "Twenty-three" and "Exempt" earned? What would you cut to reach it sooner?
+- Which one line would start the biggest argument in the comments, fairly? Suggest the pinned comment.
+- Several people in this case have sued over words. Flag any sentence that hints at a motive or blames anyone.
 
 ## How to answer (every task)
 Save the answer as `from_gemini.md`, or a Google Doc named `from_gemini`, at the `return_path` above. Start with:
@@ -27,7 +27,7 @@ Save the answer as `from_gemini.md`, or a Google Doc named `from_gemini`, at the
 ---
 repo: The-Mechanical-Paradox
 slug: hoa-fees
-task_type: second-opinion
+task_type: script-review
 completed_ist: YYYY-MM-DD HH:MM IST
 verdict: APPROVED | FIXES_REQUIRED | DO_NOT_PROCEED | QUESTION | PROPOSAL
 ---

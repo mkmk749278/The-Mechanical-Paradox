@@ -74,4 +74,4 @@ homes is it split between?"**, and any viewer can ask that about their own HOA.
 
 **Limits:** we have not seen deeds showing what the developer still holds, whether other amendments are recorded, or how the budget
 vote ran. We say what the document says, never that anyone broke it.
-**Case number:** Catawba County 24CVS000633 (from the association's statement). The court file is still to be opened.
+**Case number:** Catawba County 24CVS000633 (from the association's statement). The court file is still to be opened, so the verdict (old row C07) is **not in the film** and has no claims row.
