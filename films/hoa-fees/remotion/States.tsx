@@ -19,6 +19,7 @@ const LAW = cues.sentence("Under this state's law").from;
 const ROOM = cues.sentence('Not just the people in the room').from;
 const NEW = cues.sentence('So is that exemption always').from;
 const FL = cues.sentence('Florida has it written').from;
+const FL_IF = cues.sentence('There, a developer can skip').from;
 const HERE = cues.sentence('Here, the rules say').from;
 const CA = cues.sentence('And in California').from;
 const CA_PAYS = cues.sentence('With a few exceptions').from;
@@ -29,7 +30,7 @@ const END = cues.sentence('So before you sign for a house').from;
 export const STATES_FRAMES = END - START;
 const within = (phrase: string): number => cues.within(phrase, START, END).start;
 
-const Chair: React.FC<{x: number; z: number; paddle: number; ghost: number; turn: number; sign: string}> = ({x, z, paddle, ghost, turn, sign}) => {
+export const Chair: React.FC<{x: number; z: number; paddle: number; ghost: number; turn: number; sign: string}> = ({x, z, paddle, ghost, turn, sign}) => {
 	const c = paddle > 0.01 ? '#C9A27A' : ghost > 0.01 ? colors.marker : '#7E6A55';
 	const mat = <meshStandardMaterial color={c} roughness={0.7} />;
 	return (
@@ -111,7 +112,7 @@ const NcLaw: React.FC = () => {
 	const pass = at('It passes unless');
 	const y = centre(b.ratified).y;
 	return (
-		<PageShot page={PAGES.nc} length={ROOM - LAW} source="N.C. Gen. Stat. 47F-3-103(c), ncleg.gov" stops={[{at: 0, x: 840, y: 480, zoom: 0.9}, {at: at("a budget doesn't need"), x: 840, y: y + 20, zoom: 1.06}]} says={[{at: 10, boxes: b.number, quiet: pass}, {at: pass, over: 130, boxes: b.ratified}, {at: at('reject it'), over: 24, boxes: b.rejects}]}>
+		<PageShot page={PAGES.nc} length={ROOM - LAW} source="N.C. Gen. Stat. 47F-3-103(c), ncleg.gov" stops={[{at: 0, x: 840, y: 480, zoom: 0.9}, {at: at("a budget doesn't need"), x: 840, y: y + 20, zoom: 0.98}]} says={[{at: 10, boxes: b.number, quiet: pass}, {at: pass, over: 130, boxes: b.ratified}, {at: at('reject it'), over: 24, boxes: b.rejects}]}>
 			<Under main="NO 'YES' NEEDED" sub="North Carolina, planned communities" o={on(f, at("doesn't need a yes"))} />
 		</PageShot>
 	);
@@ -143,13 +144,38 @@ const Florida: React.FC = () => {
 	const at = (p: string): number => within(p) - FL;
 	const b = PAGES.fl.box;
 	const mid = {x: 912, y: centre([...b.excused, ...b.obligated]).y + 30};
-	const skip = at('skip its share');
-	const promise = at('it has promised to cover');
+	const string = at('look at the string');
 	return (
-		<PageShot page={PAGES.fl} length={HERE - FL} source="Florida Statutes 720.308 (2026), flsenate.gov" stops={[{at: 0, ...mid, zoom: 0.86}, {at: skip, ...mid, zoom: 1}]} says={[{at: skip, over: 50, boxes: b.excused, quiet: promise}, {at: promise, over: 70, boxes: b.obligated}]}>
-			<Under main="FLORIDA" sub="A developer can skip its share" o={on(f, 8) * (1 - on(f, promise - 14))} color={colors.text} />
-			<Under main="FLORIDA: ONLY IF IT PROMISES" sub="to cover whatever the budget comes up short" o={on(f, promise)} />
+		<PageShot page={PAGES.fl} length={FL_IF - FL} source="Florida Statutes 720.308 (2026), flsenate.gov" stops={[{at: 0, ...mid, zoom: 0.82}, {at: 40, ...mid, zoom: 0.98}]} says={[{at: at('written into state law'), over: 50, boxes: b.excused, quiet: string}, {at: string, over: 80, boxes: b.obligated}]}>
+			<Under main="FLORIDA" sub="A developer can skip its share" o={on(f, 8)} color={colors.text} />
 		</PageShot>
+	);
+};
+
+/** The trade in Florida's law on the same model: the developer's lots go dark, then light up once it promises to cover the gap. */
+const FloridaPromise: React.FC = () => {
+	const f = useCurrentFrame() + FL_IF;
+	const skip = within('skip its share');
+	const promise = within('it has promised to cover');
+	const t = tween(f, FL_IF, HERE, 0, 1);
+	return (
+		<Table>
+			<Neighborhood
+				view={{yaw: 0.1 - 0.5 * t, dist: 42 - 8 * t, tilt: 0.66, shiftX: 0, shiftY: 60}}
+				photo={0}
+				day={0.6}
+				look={(p) => {
+					const dev = p.lot.g === 'd';
+					const covers = on(f, promise + p.order * 60);
+					return {rise: dev ? 0 : 1, light: dev ? 1 - on(f, skip + p.order * 30) * (1 - covers) : 1, pay: dev ? 0 : 0.9};
+				}}
+			/>
+			<div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 380, background: `linear-gradient(0deg, ${colors.bg} 40%, transparent)`}} />
+			<Under main="FLORIDA" sub="A developer can skip its share" o={1 - on(f, promise - 14)} color={colors.text} />
+			<Under main="FLORIDA: ONLY IF IT PROMISES" sub="to cover whatever the budget comes up short" o={on(f, promise)} />
+			<Tag x={1824} y={760} align="right">ILLUSTRATION</Tag>
+			<Label x={1824} y={984} size={28} color={colors.sub} align="right" spacing={0}>Florida Statutes 720.308 (2026), flsenate.gov</Label>
+		</Table>
 	);
 };
 
@@ -222,7 +248,7 @@ const Arizona: React.FC = () => {
 	const yes = at('An actual yes');
 	const y = centre(b.twenty).y + 90;
 	return (
-		<PageShot page={PAGES.az} length={CA_CAP - AZ} source="A.R.S. 33-1803(A), azleg.gov" stops={[{at: 0, x: 840, y: 420, zoom: 0.88}, {at: at('going up more than'), x: 840, y, zoom: 1.08}]} says={[{at: 24, boxes: b.number, quiet: at('going up more than')}, {at: at('going up more than'), over: 60, boxes: b.twenty}, {at: at('takes a yes'), over: 70, boxes: b.approval}]}>
+		<PageShot page={PAGES.az} length={CA_CAP - AZ} source="A.R.S. 33-1803(A), azleg.gov" stops={[{at: 0, x: 840, y: 420, zoom: 0.88}, {at: at('going up more than'), x: 840, y, zoom: 0.98}]} says={[{at: 24, boxes: b.number, quiet: at('going up more than')}, {at: at('going up more than'), over: 60, boxes: b.twenty}, {at: at('takes a yes'), over: 70, boxes: b.approval}]}>
 			<Under main="ARIZONA: OVER 20% NEEDS A YES" sub="Most of the members, planned communities" o={on(f, at('going up more than')) * (1 - on(f, yes - 12))} color={colors.text} />
 			<Under main="ARIZONA: AN ACTUAL YES" sub="Most of the members, planned communities" o={on(f, yes)} />
 		</PageShot>
@@ -235,13 +261,13 @@ const LastWord: React.FC = () => {
 	const b = PAGES.statement.box;
 	const when = at('When the court cases');
 	return (
-		<PageShot page={PAGES.statement} length={END - LAST} source="Statement: magnoliacovehoa.com, read 23 DEC 2026" stops={[{at: 0, x: 912, y: 1780, zoom: 0.86}, {at: when, x: 912, y: centre(b.down).y - 20, zoom: 1.02}]} says={[{at: when, over: Math.max(60, at('it says the fee can come down') - when + 60), boxes: b.down}]}>
+		<PageShot page={PAGES.statement} length={END - LAST} source="Statement: magnoliacovehoa.com, read 23 DEC 2026" stops={[{at: 0, x: 912, y: 1780, zoom: 0.86}, {at: when, x: 912, y: centre(b.down).y - 20, zoom: 0.95}]} says={[{at: when, over: Math.max(60, at('it says the fee can come down') - when + 60), boxes: b.down}]}>
 			<Under main="THE ASSOCIATION: NOT FOREVER" sub="The fee can come down, it says" o={on(f, 10)} color={colors.keep} />
 		</PageShot>
 	);
 };
 
-const PARTS: ReadonlyArray<readonly [number, React.FC]> = [[START, Vote], [LAW, NcLaw], [ROOM, Empty], [NEW, Built], [FL, Florida], [HERE, Here], [CA, California], [CA_PAYS, CaliforniaPays], [AZ, Arizona], [CA_CAP, CaliforniaCap], [LAST, LastWord]];
+const PARTS: ReadonlyArray<readonly [number, React.FC]> = [[START, Vote], [LAW, NcLaw], [ROOM, Empty], [NEW, Built], [FL, Florida], [FL_IF, FloridaPromise], [HERE, Here], [CA, California], [CA_PAYS, CaliforniaPays], [AZ, Arizona], [CA_CAP, CaliforniaCap], [LAST, LastWord]];
 export const States: React.FC = () => (
 	<>
 		{PARTS.map(([from, Part], i) => (

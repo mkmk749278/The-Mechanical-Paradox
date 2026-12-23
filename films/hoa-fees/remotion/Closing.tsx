@@ -41,9 +41,9 @@ const Search: React.FC = () => {
 	const spot = (w: (typeof words)[number]): {x: number; y: number} => ({x: w.box[0] + w.box[2] / 2, y: top(w.page) + w.box[1]});
 	// The camera: down through the pages while the document is "long", then from hit to hit.
 	const stops = [
-		{at: w0.at - 34, over: 46, ...spot(w0), zoom: 1.5},
-		{at: w1.at - 34, over: 46, ...spot(w1), zoom: 1.5},
-		{at: w2.at - 34, over: 46, ...spot(w2), zoom: 1.5},
+		{at: w0.at - 34, over: 46, ...spot(w0), zoom: 1.34},
+		{at: w1.at - 34, over: 46, ...spot(w1), zoom: 1.34},
+		{at: w2.at - 34, over: 46, ...spot(w2), zoom: 1.34},
 	];
 	const cam = stops.reduce(
 		(c, p) => {
@@ -60,7 +60,7 @@ const Search: React.FC = () => {
 	return (
 		<Table light={{x: 0.5, y: 0.45}}>
 			<div style={{position: 'absolute', inset: 0, perspective: 1600}}>
-				<div style={{position: 'absolute', left: 960, top: 480, width: 0, height: 0, filter: blur > 0.05 ? `blur(${blur}px)` : undefined, transform: `rotateX(${9 - 5 * drift}deg) rotateZ(${-1.6 + 1.8 * drift}deg) scale(${cam.zoom * (1 + 0.06 * drift)})`}}>
+				<div style={{position: 'absolute', left: 960, top: 480, width: 0, height: 0, filter: blur > 0.05 ? `blur(${blur}px)` : undefined, transform: `rotateX(${9 - 5 * drift}deg) rotateZ(${-1.6 + 1.8 * drift}deg) scale(${cam.zoom * (1 + 0.24 * drift)})`}}>
 					{PAGES.map((p) => (
 						<div key={p} style={{position: 'absolute', left: -cam.x, top: top(p) - cam.y, width: 1700, height: 2200, background: '#FFFFFF', boxShadow: '0 40px 90px rgba(0,0,0,0.5)'}}>
 							<Img src={staticFile(`films/hoa-fees/decl_${p}.jpg`)} style={{width: 1700, height: 2200}} />
@@ -128,7 +128,7 @@ const HomesSum: React.FC = () => {
 		<Table light={{x: 0.5, y: 0.7}}>
 			<div style={{position: 'absolute', inset: 0, opacity: dim}}>
 				<Neighborhood
-					view={{yaw: -0.5 + 0.7 * t, dist: 47 - 5 * t - 3 * close, tilt: 0.5, shiftX: 0, shiftY: -230 + 20 * close}}
+					view={{yaw: -0.5 + 0.7 * t, dist: 47 - 5 * t - 3 * close - 5 * tween(f, both, NEXT, 0, 1), tilt: 0.5, shiftX: 0, shiftY: -230 + 20 * close}}
 					photo={0}
 					day={0.55}
 					look={(p) => {
@@ -195,7 +195,7 @@ const Outro: React.FC = () => {
 	const t = tween(f, 0, 600, 0, 1);
 	return (
 		<Table light={{x: 0.3 + 0.15 * t, y: 0.45}}>
-			<div style={{position: 'absolute', left: 110, top: 90, transform: `scale(${1 + 0.05 * t})`}}>
+			<div style={{position: 'absolute', left: 110, top: 90, transform: `scale(${1 + 0.12 * t})`, transformOrigin: '10% 40%'}}>
 				<Mark size={600} print={physical(f, fps, 4)} pull={physical(f, fps, 46)} />
 			</div>
 			<Label x={130} y={690} size={84} color={colors.text} weight={900} font="display" spacing={-1} opacity={on(f, 40)}>{channel.name}</Label>

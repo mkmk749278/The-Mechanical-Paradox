@@ -12,6 +12,7 @@ import {RecordPage} from './RecordPage';
 // and no budget seen. The caveat sits straight after the exemption (treatment, fairness lines).
 
 const START = cues.sentence("There's a second line, too").from;
+const SOME = cues.sentence('So some of those lots').from;
 const HOLD = cues.sentence('And hold on').from;
 const END = cues.sentence('So what would that do to your bill').from;
 export const SECOND_LINE_FRAMES = END - START;
@@ -20,12 +21,11 @@ const within = (phrase: string): number => cues.within(phrase, START, END).start
 const Rule: React.FC = () => {
 	const f = useCurrentFrame();
 	const first = within('until somebody first') - START;
-	const some = within('So some of those lots') - START;
 	return (
 		<RecordPage
 			page="19"
 			book="355"
-			length={HOLD - START}
+			length={SOME - START}
 			path={[
 				{at: 0, x: 850, y: 1700, zoom: 0.8},
 				{at: 40, x: 860, y: 1860, zoom: 1.24},
@@ -37,8 +37,28 @@ const Rule: React.FC = () => {
 			]}
 		>
 			<Label x={96} y={852} size={56} color={colors.marker} weight={700} spacing={-0.5} opacity={on(f, first)}>NOBODY HAS LIVED THERE YET = NO FEE YET</Label>
-			<Label x={96} y={924} size={40} color={colors.text} opacity={on(f, some)}>May cover some of the same lots</Label>
 		</RecordPage>
+	);
+};
+
+/** Street level among houses nobody has lived in yet. Which lots those are is not public, so none is singled out. */
+const Unlived: React.FC = () => {
+	const f = useCurrentFrame();
+	const t = tween(f, 0, HOLD - SOME, 0, 1);
+	return (
+		<Table>
+			<Neighborhood
+				view={{yaw: 0.75 - 0.3 * t, dist: 17 - 3 * t, tilt: 0.32, x: 2 - 2 * t, z: 2, shiftX: 0, shiftY: 120}}
+				photo={0.14}
+				day={0}
+				look={() => ({rise: 1, light: 0.1, pay: 0})}
+			/>
+			<div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 420, background: `linear-gradient(0deg, ${colors.bg} 45%, transparent)`}} />
+			<Label x={96} y={800} size={56} color={colors.marker} weight={700} spacing={-0.5}>NOBODY HAS LIVED THERE YET = NO FEE YET</Label>
+			<Label x={96} y={876} size={40} color={colors.text} opacity={on(f, 14)}>May cover some of the same lots</Label>
+			<Tag x={96} y={960}>ILLUSTRATION</Tag>
+			<Label x={1824} y={984} size={28} color={colors.sub} align="right" spacing={0}>Declaration, Book 3617, Page 355</Label>
+		</Table>
 	);
 };
 
@@ -58,7 +78,7 @@ const Caveat: React.FC = () => {
 	return (
 		<Table>
 			<Neighborhood
-				view={{yaw: 0.28 - 0.4 * t, dist: 40 - 5 * t, tilt: 0.78, shiftX: 330, shiftY: 10}}
+				view={{yaw: 0.45 - 1.0 * t, dist: 42 - 11 * t, tilt: 0.78, shiftX: 330, shiftY: 10}}
 				photo={0.26}
 				day={0.3}
 				look={(p) => ({rise: 1, light: p.lot.g === 'o' ? 1 : 0.12 + 0.3 * on(f, paid, 60) * (p.lot.g === 'd' ? 1 : 0), pay: p.lot.g === 'o' ? 0.9 : 0})}
@@ -88,8 +108,11 @@ const Caveat: React.FC = () => {
 
 export const SecondLine: React.FC = () => (
 	<>
-		<Sequence durationInFrames={HOLD - START}>
+		<Sequence durationInFrames={SOME - START}>
 			<Rule />
+		</Sequence>
+		<Sequence from={SOME - START} durationInFrames={HOLD - SOME}>
+			<Unlived />
 		</Sequence>
 		<Sequence from={HOLD - START}>
 			<Caveat />

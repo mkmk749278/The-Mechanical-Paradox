@@ -8,6 +8,8 @@ import {cues} from './cues';
 import {Neighborhood} from './Neighborhood';
 import {PAGES} from './pages';
 import {centre, PageShot, Under} from './PageShot';
+import {Desk3D} from './Paper3D';
+import {Chair} from './States';
 
 // The other side in full, on its own page (C26, C29, C39), then where the first budget went (C34, C27), then what the owners
 // say (C32). Every line carries its speaker. No person is named, and no lot is singled out as behind on its fees.
@@ -26,37 +28,114 @@ const Statement: React.FC = () => {
 	const c = {
 		sued: at('more than twenty owners sued'),
 		start: at("didn't start that fight"),
-		reports: at('Reports say the owners sued'),
 		jury: at('none of their claims'),
 		dropped: at('They were dropped'),
 		claims: at('Then two board members'),
 		verdict: at('and a jury, it says'),
 		trial: at('Another trial is set'),
 	};
-	const line = (boxes: Parameters<typeof centre>[0], when: number, zoom = 0.98) => ({at: when, x: 912, y: centre(boxes).y + 60, zoom});
-	const out = on(f, c.jury - 16);
+	const line = (boxes: Parameters<typeof centre>[0], when: number, zoom = 0.93) => ({at: when, x: 912, y: centre(boxes).y + 60, zoom});
 	return (
 		<PageShot
 			page={PAGES.statement}
 			length={MONEY - START}
 			source="Statement: magnoliacovehoa.com, read 23 DEC 2026"
-			stops={[{at: 0, x: 912, y: 420, zoom: 0.8}, line(b.sued, c.sued), line(b.noJury, c.jury), line(b.verdict, c.claims), line(b.trial, c.trial)]}
+			stops={[{at: 0, x: 912, y: 420, zoom: 0.76}, line(b.sued, c.sued), line(b.dropped, c.jury), line(b.trial, c.trial - 60)]}
 			says={[
 				{at: at('The board has explained'), boxes: b.head, quiet: c.sued},
 				{at: c.sued, boxes: b.sued, quiet: c.jury},
 				{at: c.start, boxes: b.notStart, quiet: c.jury},
-				{at: c.jury, boxes: b.noJury, quiet: c.claims},
+				{at: c.jury, boxes: b.noJury},
 				{at: c.dropped, over: 80, boxes: b.dropped, quiet: c.claims},
 				{at: c.claims, over: 60, boxes: b.claims, quiet: c.verdict},
 				{at: c.verdict, over: 150, boxes: b.verdict, quiet: c.trial},
 				{at: c.trial, over: 160, boxes: b.trial},
 			]}
 		>
-			<Under main="THE ASSOCIATION'S ACCOUNT" sub="Its own public statement" o={on(f, c.sued) * (1 - on(f, c.reports - 16))} color={colors.text} />
-			<Under main="WHY OWNERS SUED, REPORTS SAY" sub="Promises not kept · not told enough about the money (Realtor.com)" o={on(f, c.reports) * (1 - out)} />
-			<Under main="THE ASSOCIATION'S ACCOUNT" sub="Two board members brought the defamation claims (Realtor.com)" o={on(f, c.claims) * (1 - on(f, c.trial - 16))} color={colors.text} />
+			<Under main="THE ASSOCIATION'S ACCOUNT" sub="Its own public statement" o={on(f, c.sued) * (1 - on(f, c.trial - 16))} color={colors.text} />
 			<Under main="THE ASSOCIATION'S ACCOUNT" sub="A second trial, only about some of the damages" o={on(f, c.trial)} color={colors.text} />
 		</PageShot>
+	);
+};
+
+const REPORTS = cues.sentence('Reports say the owners sued').from;
+const NO_JURY = cues.sentence('The association says none').from;
+const DROPPED = cues.sentence('They were dropped').from;
+const CLAIMS = cues.sentence('Then two board members').from;
+const TRIAL = cues.sentence('Another trial is set').from;
+
+/** Why the owners say they went to court, over their own homes. */
+const Reports: React.FC = () => {
+	const f = useCurrentFrame() + REPORTS;
+	const t = tween(f, REPORTS, NO_JURY, 0, 1);
+	return (
+		<Table>
+			<Neighborhood
+				view={{yaw: 0.9 - 0.4 * t, dist: 27 - 6 * t, tilt: 0.4, x: 4, z: -5, shiftX: 0, shiftY: 130}}
+				photo={0.16}
+				day={0.1}
+				look={(p) => ({rise: 1, light: p.lot.g === 'o' ? on(f, REPORTS + p.order * 60) : 0.06, pay: 0})}
+			/>
+			<div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 440, background: `linear-gradient(0deg, ${colors.bg} 48%, transparent)`}} />
+			<Label x={96} y={724} size={40} color={colors.sub}>WHY OWNERS SUED, REPORTS SAY</Label>
+			<Label x={96} y={784} size={56} color={colors.marker} weight={700} spacing={-0.5} opacity={on(f, within('over promises'))}>Promises not kept</Label>
+			<Label x={96} y={858} size={56} color={colors.marker} weight={700} spacing={-0.5} opacity={on(f, within('and not being told'))}>Not told enough about the money</Label>
+			<Tag x={96} y={960}>ILLUSTRATION</Tag>
+			<Label x={1824} y={984} size={28} color={colors.sub} align="right" spacing={0}>Source: Realtor.com, OCT 2026</Label>
+		</Table>
+	);
+};
+
+/** Twelve seats: empty for the claims that never got there, filled for the ones that did. No person is shown. */
+const Jury: React.FC<{from: number; to: number; filled: boolean; children: React.ReactNode}> = ({from, to, filled, children}) => {
+	const f = useCurrentFrame() + from;
+	const t = tween(f, from, to, 0, 1);
+	const sit = filled ? within('and a jury, it says') : Infinity;
+	return (
+		<Table light={{x: 0.5, y: 0.4}}>
+			<Desk3D shot={{from: [(filled ? -3.4 : 3.2) * (1 - 0.7 * t), 2.9 - 0.4 * t, 7.4 - 1.3 * t], to: [0, 0.35, 0]}}>
+				{Array.from({length: 12}, (_, i) => {
+					const back = i > 5;
+					return (
+						<group key={i} position={[0, back ? 0.45 : 0, 0]}>
+							<Chair sign={colors.keep} x={((i % 6) - 2.5) * 0.86} z={back ? -0.75 : 0.45} turn={Math.PI} paddle={0} ghost={f >= sit + i * 4 ? 1 : 0} />
+						</group>
+					);
+				})}
+				<mesh position={[0, 0.2, -0.75]} receiveShadow castShadow>
+					<boxGeometry args={[5.6, 0.45, 1.1]} />
+					<meshStandardMaterial color="#4A3B2E" roughness={0.8} />
+				</mesh>
+				<mesh position={[0, 0.3, 1.25]} castShadow receiveShadow>
+					<boxGeometry args={[5.8, 0.62, 0.12]} />
+					<meshStandardMaterial color="#6B533E" roughness={0.7} />
+				</mesh>
+			</Desk3D>
+			<div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 380, background: `linear-gradient(0deg, ${colors.bg} 50%, transparent)`}} />
+			{children}
+			<Tag x={1824} y={900} align="right">ILLUSTRATION</Tag>
+			<Label x={1824} y={984} size={28} color={colors.sub} align="right" spacing={0}>{filled ? "Association's statement · Realtor.com, OCT 2026" : "Association's statement, read 23 DEC 2026"}</Label>
+		</Table>
+	);
+};
+
+const NoJury: React.FC = () => {
+	const f = useCurrentFrame() + NO_JURY;
+	return (
+		<Jury from={NO_JURY} to={DROPPED} filled={false}>
+			<Under main="THE ASSOCIATION'S ACCOUNT" sub="None of the owners' claims reached a jury" o={on(f, within('none of their claims'))} color={colors.text} />
+		</Jury>
+	);
+};
+
+const Verdict: React.FC = () => {
+	const f = useCurrentFrame() + CLAIMS;
+	const jury = within('and a jury, it says');
+	return (
+		<Jury from={CLAIMS} to={TRIAL} filled>
+			<Under main="TWO BOARD MEMBERS FILED CLAIMS" sub="For defamation, Realtor.com reported" o={on(f, CLAIMS + 6) * (1 - on(f, jury - 14))} color={colors.text} />
+			<Under main="THE ASSOCIATION'S ACCOUNT" sub="A jury found against some of those owners, for defamation" o={on(f, jury)} color={colors.text} />
+		</Jury>
 	);
 };
 
@@ -78,7 +157,7 @@ const Money: React.FC = () => {
 	const cut = tween(f, law, law + 40, 0, 1, ease.camera);
 	const cut2 = tween(f, grass, grass + 30, 0, 1, ease.camera);
 	const slow = tween(f, MONEY, OWNERS, 0, 1);
-	const W = 1660;
+	const W = 1560;
 	const px = (usd: number): number => (usd / TOTAL) * W;
 	const x0 = 110;
 	const later = on(f, behind - 10);
@@ -86,7 +165,7 @@ const Money: React.FC = () => {
 		<Table light={{x: 0.36 + 0.35 * cut2, y: 0.42}}>
 			<Label x={x0} y={96} size={40} color={colors.sub}>THE FIRST BUDGET</Label>
 			<Label x={x0} y={142} size={104} color={colors.text} weight={700} spacing={-3}>$2,070,000</Label>
-			<div style={{position: 'absolute', left: 0, top: 0, right: 0, bottom: 0, transform: `scale(${1 + 0.035 * slow})`, transformOrigin: '30% 45%'}}>
+			<div style={{position: 'absolute', left: 0, top: 0, right: 0, bottom: 0, transform: `scale(${1 + 0.1 * slow})`, transformOrigin: '8% 45%'}}>
 				{PARTS.map((p, i) => {
 					const before = PARTS.slice(0, i).reduce((s, q) => s + q.usd, 0);
 					const gap = i === 0 ? -14 * cut : i === 2 ? 22 * cut2 + 14 * cut : 14 * cut;
@@ -123,12 +202,12 @@ const Owners: React.FC = () => {
 	return (
 		<Table>
 			<Neighborhood
-				view={{yaw: -0.5 + 0.35 * t, dist: 25 - 4 * t, tilt: 0.42, x: 4, z: -6, shiftX: -260, shiftY: -40}}
+				view={{yaw: -0.5 + 0.35 * t, dist: 25 - 4 * t, tilt: 0.42, x: 4, z: -6, shiftX: -430, shiftY: -40}}
 				photo={0.16}
 				day={0.05}
 				look={(p) => ({rise: 1, light: p.lot.g === 'o' ? 1 : 0.06, pay: 0})}
 			/>
-			<div style={{position: 'absolute', inset: 0, background: `linear-gradient(90deg, ${colors.bg} 0%, ${colors.bg}D9 34%, ${colors.bg}00 66%)`}} />
+			<div style={{position: 'absolute', inset: 0, background: `linear-gradient(90deg, ${colors.bg} 0%, ${colors.bg}F2 44%, ${colors.bg}00 74%)`}} />
 			<Label x={96} y={200} size={40} color={colors.sub} opacity={on(f, OWNERS + 6)}>SOME OWNERS TOLD WSOC-TV</Label>
 			{lines.map((l, i) => (
 				<div key={l.text} style={{position: 'absolute', left: 0, top: 0, width: '100%', transform: `translateX(${(1 - on(f, l.at, 24)) * -60}px)`}}>
@@ -147,6 +226,11 @@ export const WhyBig: React.FC = () => (
 		<Sequence durationInFrames={MONEY - START}>
 			<Statement />
 		</Sequence>
+		{([[REPORTS, NO_JURY, Reports], [NO_JURY, DROPPED, NoJury], [CLAIMS, TRIAL, Verdict]] as const).map(([from, to, Part]) => (
+			<Sequence key={from} from={from - START} durationInFrames={to - from}>
+				<Part />
+			</Sequence>
+		))}
 		<Sequence from={MONEY - START} durationInFrames={OWNERS - MONEY}>
 			<Money />
 		</Sequence>

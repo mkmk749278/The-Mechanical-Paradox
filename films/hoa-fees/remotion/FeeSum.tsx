@@ -30,8 +30,8 @@ const Ladder: React.FC = () => {
 	const top = tween(f, big, big + 80, 1500, 8000, ease.camera);
 	const px = (usd: number): number => (usd / top) * 600;
 	const cols = [
-		{x: 150, usd: 158, name: 'ABOUT 2021', note: 'one resident says', grow: 1, color: colors.sub, hollow: 0, o: 1},
-		{x: 560, usd: 1250, name: '2026', note: 'the fee this year', grow: 1, color: colors.sub, hollow: 0, o: 1},
+		{x: 150, usd: 158, name: 'ABOUT 2021', note: 'one resident says', grow: 1, color: colors.sub, hollow: 0, o: 1 - back},
+		{x: 560, usd: 1250, name: '2026', note: 'the fee this year', grow: 1, color: colors.sub, hollow: 0, o: 1 - 0.6 * back},
 		{x: 970, usd: 7500, name: 'PROPOSED', note: 'October 2026, not adopted', grow: tween(f, big, big + 80, 0, 1, ease.camera), color: colors.charge, hollow: tween(f, gone, gone + 24, 0, 1) * (1 - back), o: on(f, big, 10)},
 		{x: 1420, usd: 2500, name: 'VOTED', note: 'from January 2027', grow: tween(f, voted, voted + 50, 0, 1, ease.arrive), color: colors.marker, hollow: 0, o: on(f, voted, 10) * (1 - 0.6 * back)},
 	];
@@ -39,6 +39,8 @@ const Ladder: React.FC = () => {
 		<Table>
 			<Neighborhood model={false} photo={0.24} look={() => ({rise: 0, light: 0, pay: 0})} view={{yaw: -0.18 + 0.5 * t, dist: 30 + 8 * t, tilt: 0.9, shiftX: 0, shiftY: 0}} />
 			<div style={{position: 'absolute', inset: 0, background: `${colors.bg}8C`}} />
+			{/* On "the first one", the view goes in to the column being explained. */}
+			<div style={{position: 'absolute', inset: 0, transform: `scale(${1 + 0.16 * tween(f, first, SUM, 0, 1)})`, transformOrigin: '1085px 880px'}}>
 			{cols.map((c) => (
 				<div key={c.name} style={{opacity: c.o}}>
 					<div style={{position: 'absolute', left: c.x, bottom: 250, width: 230, height: px(c.usd) * c.grow, background: c.color, opacity: 1 - 0.88 * c.hollow, boxShadow: '0 20px 40px rgba(0,0,0,0.5)'}} />
@@ -48,6 +50,7 @@ const Ladder: React.FC = () => {
 					<Label x={c.x + 115} y={896} size={28} color={colors.text} align="center" spacing={0}>{c.note}</Label>
 				</div>
 			))}
+			</div>
 			<Label x={96} y={64} size={40} color={colors.text}>THE FEE, PER MONTH</Label>
 			<Label x={1535} y={440} size={36} color={colors.marker} align="center" opacity={on(f, unseen) * (1 - back)}>we haven&apos;t seen the math</Label>
 			<Label x={96} y={984} size={28} color={colors.sub} spacing={0}>Sources: WSOC-TV, Realtor.com, the association&apos;s statement · Photo: NC OneMap</Label>

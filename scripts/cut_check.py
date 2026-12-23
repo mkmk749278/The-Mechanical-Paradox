@@ -2,8 +2,8 @@
 """Measure a rendered cut before anyone watches it (PLAYBOOK §14): flashes, black frames, holds, lengths, loudness.
 
 Usage: scripts/cut_check.py CUT.mp4 [--sheets DIR]
-Flash: one frame far brighter or darker than both the frame before and the frame after. Jump: a hard change between two
-frames (a cut; listed so an unplanned one shows). Hold: more than 2 s in which nothing visible moves.
+Flash: one frame far brighter or darker than both the frame before and the frame after. Cuts are listed so an
+unplanned one shows; a fast move is a third of a second or more of near-total change. Hold: more than 2 s in which nothing visible moves.
 --sheets writes contact sheets, two frames a second with the time on each, to read beside the audio.
 """
 import argparse
@@ -39,7 +39,9 @@ def picture(cut: str, fps: float) -> list[str]:
     out += [f"black at {tc(a / fps)}, {(b - a) / fps:.2f} s" for a, b in runs(mean < 4, 2)]
     up, down = mean[1:-1] - mean[:-2], mean[1:-1] - mean[2:]
     out += [f"flash at {tc((i + 1) / fps)} ({up[i]:+.0f})" for i in np.flatnonzero((np.abs(up) > 6) & (np.abs(down) > 6) & (up * down > 0))]
-    out += [f"jump at {tc((i + 1) / fps)} ({diff[i]:.0f})" for i in np.flatnonzero(diff > 14)]
+    fast = runs(diff > 14, 1)
+    out.append("cuts at " + " ".join(tc((a + 1) / fps) for a, b in fast if b - a == 1 and diff[a] > 22))
+    out += [f"fast move at {tc(a / fps)}, {(b - a) / fps:.2f} s" for a, b in fast if b - a >= 20]
     # A hold: against the frame half a second later, nothing changes anywhere by more than grain.
     half = int(fps / 2)
     still = np.array([(np.abs(f[i + half].astype(np.int16) - f[i]) > 6).mean() < 0.001 for i in range(len(f) - half)])

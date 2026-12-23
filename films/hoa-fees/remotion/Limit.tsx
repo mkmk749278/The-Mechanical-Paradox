@@ -33,8 +33,9 @@ const Cap: React.FC = () => {
 	const burst = tween(f, where, where + 50, 0, 1, ease.camera);
 	return (
 		<Table>
-			<Neighborhood model={false} photo={0.24} look={() => ({rise: 0, light: 0, pay: 0})} view={{yaw: 0.2 - 0.4 * t, dist: 34 - 6 * t, tilt: 1, shiftX: 0, shiftY: 0}} />
-			<div style={{position: 'absolute', inset: 0, background: `${colors.bg}A6`}} />
+			<Neighborhood model={false} photo={0.3} look={() => ({rise: 0, light: 0, pay: 0})} view={{yaw: 0.2 - 0.4 * t, dist: 38 - 14 * t, tilt: 1, shiftX: 0, shiftY: 0}} />
+			<div style={{position: 'absolute', inset: 0, background: colors.bg, opacity: 0.25 + 0.4 * on(f, twenty - 20, 30)}} />
+			<Label x={960} y={400} size={200} color={colors.text} weight={700} align="center" spacing={-6} opacity={on(f, START + 12) * (1 - on(f, twenty - 14))}>A LIMIT?</Label>
 			<Label x={96} y={150} size={240} color={colors.text} weight={700} spacing={-8} opacity={on(f, twenty)}>20%</Label>
 			<Label x={104} y={430} size={48} color={colors.text} opacity={on(f, twenty + 16)}>THE MOST IT CAN</Label>
 			<Label x={104} y={490} size={48} color={colors.text} opacity={on(f, twenty + 16)}>RISE IN A YEAR</Label>
@@ -47,7 +48,7 @@ const Cap: React.FC = () => {
 			<Label x={1816} y={base - 1500 * px + 14} size={36} color={colors.text} align="right" opacity={cap}>LIMIT</Label>
 			<Label x={1520} y={base - (1500 + 1000 * burst) * px - 96} size={72} color={colors.text} weight={700} align="center" spacing={-2} opacity={cap}>{`$${Math.round(1500 + 1000 * burst).toLocaleString('en-US')}`}</Label>
 			<Label x={1520} y={870} size={36} color={colors.text} align="center" opacity={cap}>{burst < 0.5 ? '20% MORE' : 'VOTED'}</Label>
-			<Tag x={96} y={890}>OUR ARITHMETIC</Tag>
+			<Tag x={96} y={890} opacity={on(f, on1250)}>OUR ARITHMETIC</Tag>
 			<Label x={1824} y={984} size={28} color={colors.sub} align="right" spacing={0}>Limit: Declaration, Book 3617, Page 354 · Fees: WSOC-TV</Label>
 		</Table>
 	);

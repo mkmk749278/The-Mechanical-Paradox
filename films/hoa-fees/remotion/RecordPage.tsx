@@ -26,7 +26,7 @@ export const RecordPage: React.FC<{page: '03' | '18' | '19' | '22' | '23'; book:
 	return (
 		<Table light={{x: 0.5, y: 0.45}}>
 			<div style={{position: 'absolute', inset: 0, perspective: 1600}}>
-				<div style={{position: 'absolute', left: 960, top: 430, width: 0, height: 0, transform: `rotateX(${8 - 4 * drift}deg) rotateZ(${-1.4 + 1.1 * drift}deg) scale(${at.zoom * (1 + 0.05 * drift)})`}}>
+				<div style={{position: 'absolute', left: 960, top: 430, width: 0, height: 0, transform: `rotateX(${8 - 4 * drift}deg) rotateZ(${-1.4 + 1.1 * drift}deg) scale(${at.zoom * (1 + Math.min(0.14, 0.00019 * f))})`}}>
 					<div style={{position: 'absolute', left: -at.x, top: -at.y, width: 1700, height: 2200, background: '#FFFFFF', boxShadow: '0 60px 110px rgba(0,0,0,0.55)'}}>
 						<Img src={staticFile(`films/hoa-fees/decl_${page}.jpg`)} style={{width: 1700, height: 2200}} />
 						{marks.map(({at: a, over = 30, quiet, box: [x, y, w, h]}) => (
