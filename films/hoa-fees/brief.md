@@ -42,3 +42,23 @@ Magnolia Cove, Sherrills Ford, Catawba County, North Carolina.
 ## Needed next
 Court file and case numbers (Catawba County Superior Court); the budget packet and board email (WSOC links them); the declaration
 (county Register of Deeds); the association's full statement; the current legal status; rules in Arizona, Florida and Texas.
+
+## Package (step 2, waiting for the owner)
+**Promise:** one neighborhood's HOA fee went from a reported $158 to $2,500 a month; the film finds the lines in the rules behind it.
+
+| | Title | Thumbnail |
+|---|---|---|
+| A (lead) | How a $158 HOA Fee Became $2,500 a Month | `youtube/thumb_a_no_limit.jpg` |
+| B | The HOA Fee Limit That Hasn't Started Yet | `youtube/thumb_c_20_percent.jpg` |
+| C | $2,500 a Month in HOA Fees: Read the Fine Print | `youtube/thumb_b_158_2500.jpg` |
+
+B states that developer control is still running. That is reported, not yet proven from deeds: confirm it before B is used.
+
+## Our edge (OPENED 23 DEC 2026, the association's own Documents page; copies in Drive `hoa-fees/sources/`)
+The recorded Declaration caps yearly increases of the base fee at 20%, but only after developer control ends; control lasts while the
+developer holds any portion of the land, "however small"; property the developer owns is exempt from the assessments. Both posted
+amendments were read and neither changes this. Four news stories searched (WSOC twice, Realtor.com, Fox) don't mention the cap;
+the big videos have not been checked for it.
+**Limits:** we have not seen deeds showing what the developer still holds, whether other amendments are recorded, or how the budget
+vote ran. We say what the document says, never that anyone broke it.
+**Case number:** Catawba County 24CVS000633 (from the association's statement). The court file is still to be opened.
