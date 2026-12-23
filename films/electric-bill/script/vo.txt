@@ -2,29 +2,27 @@ Two electric bills, from New Jersey. Same utility, same amount of power. A hundr
 
 Nobody left a light on. These are the state's own estimates for an average home, before and after June first, twenty twenty-five. Twenty-seven dollars more a month. And the main reason isn't on the bill.
 
-It has a name. It's called capacity. It isn't all of the twenty-seven, and the state didn't say how much. But it was the biggest push. And wherever you live, you're probably paying for it.
+It's called capacity. The state says it was the biggest push behind that twenty-seven dollars. It didn't say how many of the dollars. And wherever you live, you're probably paying for some of it too.
 
 Think of a fire station. You don't only pay when there's a fire. You pay for the crew to be there, all night, in case. Capacity is that, for power plants. And honestly, you want it. It's there for the hottest afternoon of the year, when everybody's air conditioning is on.
 
 So where is it on your bill? Go and get it, if it's close. I'll wait.
 
-Look for a line that says supply, or generation. If you have one, capacity can be tucked inside it. That's how it works in New Jersey. The utility's own guide says so, on page three, in the small print. The energy, the capacity, the cost of moving it. All combined, on customer bills. The utility makes no profit on it, the state says. It just passes it on.
+Look for a line that says supply, or generation. If you have one, capacity can be tucked inside it. That's how it works in New Jersey. The utility's own guide says so, in the small print. And the utility makes no profit on it, the state says. It just passes it on.
 
-No line like that? Then you may be somewhere like Georgia. The utility builds the plant, the state approves the cost, and it goes in your rates. Georgia signed off the last big share of two new nuclear reactors. For a typical home, that was set to add about nine dollars a month.
+No line like that? Then you may be somewhere like Georgia, or Arizona. The utility owns power plants, the state approves the cost, and it goes in your rates. In Georgia, the last big share of two new nuclear reactors was set to add about nine dollars a month to a typical home.
 
 And in Great Britain, it's tucked inside the energy price cap.
 
-So everybody's paying for the fire station. Fair enough, right? But what happens when somebody moves in next door, and they need a whole new one?
+So most of us are paying for the fire station. Fair enough, right? But what happens when somebody big moves in next door, and the town needs more of them?
 
 That's the fight behind those two bills.
 
-In New Jersey, the price of capacity is set at an auction. The same auction covers homes all the way to Chicago. For one day, for enough power to run hundreds of homes, it was fifty-four dollars.
+In New Jersey, the price of capacity is set at an auction. So it is in Ohio, and all the way to Chicago. And in one year, for those New Jersey homes, that price went up five times over. From fifty-four dollars, to two hundred and seventy. That's for one day, for enough power to run hundreds of homes.
 
-A year later, two hundred and seventy.
+It has jumped around before. But every one of those yearly auctions since has come in above that.
 
-It has always jumped around. But every auction since has come in above that.
-
-So who moved in?
+So tell me. Who moved in?
 
 There's an independent office whose whole job is to watch this market. It ran the auctions again on paper, with one thing taken out. Data centers.
 
@@ -32,44 +30,40 @@ The difference, over four auctions, was twenty-nine billion dollars.
 
 That's its estimate. It's the auction's bill, not yours. But it's spread across the people who buy power there. Not just the data centers.
 
+And it's still happening. The newest price came out on December twenty-second. It's as high as the rules allow, for the fourth time in a row.
+
 And here's the part I had to read twice.
 
-One of those auctions was held in July, twenty twenty-six. The forecast behind it had more than twenty-one thousand megawatts of data centers in it. So how much of that was already there?
+The forecast behind that auction has more than twenty-seven thousand megawatts of data centers in it. So how much of that was already there, in July?
 
-About five thousand.
+Less than eleven thousand.
 
-The rest was still to come. Roughly three quarters of it. Will it all get built? Maybe. But the price was set as if it would.
-
-It's like paying for the new fire station because somebody says they're building a street.
+By the watchdog's count, well over half of it was still to come. Will it all get built? Nobody knows. The grid operator says it checks those plans, and the ones it counted on so far are showing up. The watchdog says the forecast is too high, and it wants the auction run again.
 
 Now, the data centers have an answer, and it's a fair one. A big new customer can make your bill smaller. The poles and the wires cost about the same either way, so there's one more to split them with. And a study the industry paid for found no evidence that other customers have been subsidizing them.
 
-But on this auction, even the industry's own summary puts about half of the recent jump down to data centers. The other half, it says, is old plants closing, not enough supply, and changes to the rules.
+But on that first big jump, to two hundred and seventy, even the industry's own summary puts about half down to data centers. The other half, it says, is old plants closing, not enough supply, and changes to the rules.
 
-So where does your money go? Not to the data centers. Mostly, it goes to power plants, for the promise to be ready. And here's what gets me. In the newest auction, brand new plants were less than one percent of it.
+So where does the money go? Not to the data centers. Mostly, it goes to power plants, for the promise to be ready. An old one needs paying to stay open, too. But in that newest auction, brand new plants were less than one percent.
 
-So the higher price goes mostly to the fire stations that are already there.
+So we're paying more. And mostly, it's for the fire stations we already had.
 
-Then, on December twenty-second, the newest price came out. It's as high as the rules allow. For the fourth time in a row. And that same day, the head of the grid operator said this. Existing consumers should not bear the costs of meeting that new demand.
+And you don't need an auction to have this fight. Arizona just had it. In December, the state voted, three to two, to raise rates at its biggest utility. For homes, it was expected to be ten or eleven percent. That's not all data centers. But the argument was the same. The utility says they'll pay what they cost. A conservation group says homes are still picking up part of their tab.
 
-So it isn't settled. Consumer advocates have filed a complaint, and the watchdog wants that auction run again. The grid operator says the complaint should be denied.
+So is anybody stopping it?
 
-So does anybody get to say no?
+Washington took a first step. In December, there was a new federal law. When a new data center connects, the extra cost of serving it can't be passed on to other customers. That's Georgia, Arizona and New Jersey. Not the wires. Not the power plants.
 
-In December, Washington did. And this one isn't just for New Jersey. It covers Georgia and Arizona, too. There's a new federal law. When a new data center connects, the extra cost of serving it can't be passed on to other customers. Not the wires. Not the power plants.
-
-That's the promise. How it works is still being worked out. It's only for the ones that connect from now on. And we found nothing in it that takes back a price that's already been set.
+But it's only for new ones. Deals a state already approved can stand. And we found nothing in it that takes back an auction price.
 
 So here's what to do with that bill. If you're in the U.S., find the price per kilowatt-hour. Then find the same month last year.
 
-If you used the same, and that number went up, the price changed. Not you. Some of that may be fuel. Some may be wires. So ask your utility one question. How much of this is capacity?
+If you used the same, and that number went up, the price changed. Not you. Then ask your utility one question. How much of this is for power plants, and who are they for?
 
-And if there's no supply line, ask it another way. Who's paying for the new power plants?
-
-Those New Jersey bills? A year later, that same average home was down about three dollars. So it's still about twenty-four more than where we started. For the same electricity.
+Those New Jersey bills? A year later, that same average home was down about three dollars. Capacity is one part of a bill, not all of it. But it's still about twenty-four dollars more than where we started. For the same electricity.
 
 Most of us think of that bill as the power we used. Part of it is for the power somebody might need.
 
-You just have to know which somebody.
+Sometimes that's you, on the hottest day of the year. It's fair to ask who else.
 
 Next time, your home insurance. And a photo of your roof that you never saw.
