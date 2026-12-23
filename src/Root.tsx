@@ -4,6 +4,9 @@ import {video} from '../lib/remotion/brand';
 import {loadBrandFonts} from '../lib/remotion/fonts';
 import {ChannelSting, OUTRO_FRAMES, STING_FRAMES} from './channel/ChannelSting';
 import {EngineCheck} from './dev/EngineCheck';
+import {EXEMPT_FRAMES, ExemptPage} from '../films/hoa-fees/remotion/ExemptPage';
+import {PLACE_FRAMES, PlaceIntro} from '../films/hoa-fees/remotion/PlaceIntro';
+import {Split, SPLIT_FRAMES} from '../films/hoa-fees/remotion/Split';
 import {LOT_COUNT_FRAMES, LotCount} from '../films/hoa-fees/remotion/LotCount';
 import {ThumbCap, ThumbHouse, ThumbJump} from '../films/hoa-fees/remotion/Thumbs';
 
@@ -19,7 +22,10 @@ export const Root: React.FC = () => (
 			<Composition id="ChannelOutro" component={ChannelSting} durationInFrames={OUTRO_FRAMES} defaultProps={{endScreen: true}} {...size} />
 		</Folder>
 		<Folder name="HoaFees">
+			<Composition id="HoaPlace" component={PlaceIntro} durationInFrames={PLACE_FRAMES} {...size} />
 			<Composition id="HoaLotCount" component={LotCount} durationInFrames={LOT_COUNT_FRAMES} {...size} />
+			<Composition id="HoaExempt" component={ExemptPage} durationInFrames={EXEMPT_FRAMES} {...size} />
+			<Composition id="HoaSplit" component={Split} durationInFrames={SPLIT_FRAMES} {...size} />
 			<Still id="HoaThumbHouse" component={ThumbHouse} width={1920} height={1080} />
 			<Still id="HoaThumbCap" component={ThumbCap} width={1920} height={1080} />
 			<Still id="HoaThumbJump" component={ThumbJump} width={1920} height={1080} />

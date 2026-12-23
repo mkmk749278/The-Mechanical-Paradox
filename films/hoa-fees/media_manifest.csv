@@ -1,0 +1,6 @@
+file,what,source,licence,credit,note
+aerial.jpg,"Aerial photo of the neighbourhood, flown 10 MAR 2026",https://services.nconemap.gov/secure/rest/services/Imagery/Orthoimagery_Latest/ImageServer,Free and unrestricted use (nconemap.gov/pages/terms),"NC OneMap, NC CGIA, NC 911 Board","640 x 360 m, EPSG:32119, centred on the lots; shown unaltered except for dimming"
+aerial_wide.jpg,"The same photo, 1920 x 1080 m around the lots",https://services.nconemap.gov/secure/rest/services/Imagery/Orthoimagery_Latest/ImageServer,Free and unrestricted use (nconemap.gov/pages/terms),"NC OneMap, NC CGIA, NC 911 Board",Background around aerial.jpg
+decl_03.jpg,"Declaration, Book 3617 Page 339: Declarant Control Period",https://magnoliacovehoa.com/documents,"Recorded public document, shown for reporting",Catawba County Register of Deeds,PDF page 3
+decl_18.jpg,"Declaration, Book 3617 Page 354: the 20% limit",https://magnoliacovehoa.com/documents,"Recorded public document, shown for reporting",Catawba County Register of Deeds,PDF page 18
+decl_23.jpg,"Declaration, Book 3617 Page 359: exempt property",https://magnoliacovehoa.com/documents,"Recorded public document, shown for reporting",Catawba County Register of Deeds,PDF page 23
