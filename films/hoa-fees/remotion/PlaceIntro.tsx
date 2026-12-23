@@ -27,7 +27,7 @@ const Column: React.FC<{x: number; value: number; text: string; sub: string; col
 
 export const PlaceIntro: React.FC = () => {
 	const f = useCurrentFrame();
-	const t = tween(f, 0, PLACE_FRAMES, 0, 1, ease.camera);
+	const t = tween(f, 0, PLACE_FRAMES, 0, 1, ease.drift);
 	const dim = tween(f, CUE.fee - 30, CUE.fee + 10, 0, 1);
 	const scale = 500 / 1250;
 	return (
@@ -40,8 +40,8 @@ export const PlaceIntro: React.FC = () => {
 			<Label x={98} y={162} size={36} color={colors.text} opacity={on(f, CUE.place + 14)}>Catawba County, North Carolina</Label>
 			<Column x={170} value={1250} text="THIS H.O.A." sub="a month, summer 2026" color={colors.marker} t={tween(f, CUE.fee, CUE.fee + 44, 0, 1, ease.arrive)} h={1250 * scale} />
 			<Column x={700} value={135} text="US MEDIAN" sub="US homeowners who pay a fee, 2024" color={colors.sub} t={tween(f, CUE.median, CUE.median + 36, 0, 1, ease.arrive)} h={135 * scale} />
-			<Label x={1824} y={984} size={28} color={colors.text} align="right" spacing={0} opacity={0.9}>Photo: NC OneMap, 10 MAR 2026</Label>
-			<Label x={96} y={984} size={28} color={colors.sub} spacing={0} opacity={on(f, CUE.median)}>US median: Census Bureau</Label>
+			<Label x={1824} y={984} size={32} color={colors.text} align="right" spacing={0} opacity={0.9}>Photo: NC OneMap, 10 MAR 2026</Label>
+			<Label x={96} y={984} size={32} color={colors.sub} spacing={0} opacity={on(f, CUE.median)}>US median: Census Bureau</Label>
 		</Table>
 	);
 };

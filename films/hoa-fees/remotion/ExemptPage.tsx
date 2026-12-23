@@ -28,7 +28,7 @@ const LINES: ReadonlyArray<{at: number; box: readonly [number, number, number, n
 /** "All fifty-six", on the ground: the company's lots go dark, everyone else's stay lit. */
 const AllOfThem: React.FC = () => {
 	const f = useCurrentFrame();
-	const t = tween(f, 0, EXEMPT_FRAMES - CUE.all, 0, 1);
+	const t = tween(f, 0, EXEMPT_FRAMES - CUE.all, 0, 1, ease.drift);
 	const covers = within('that covers all') - CUE.all;
 	return (
 		<Table>
@@ -43,7 +43,7 @@ const AllOfThem: React.FC = () => {
 			<Label x={90} y={270} size={250} color={colors.marker} weight={700} spacing={-8} opacity={on(f, covers)}>56</Label>
 			<Label x={98} y={550} size={48} color={colors.text} opacity={on(f, covers + 10)}>LOTS EXEMPT</Label>
 			<Tag x={96} y={890}>HOUSES: ILLUSTRATION</Tag>
-			<Label x={1824} y={984} size={28} color={colors.sub} align="right" spacing={0}>County property search, 23 DEC 2026 · Book 3617, Page 359</Label>
+			<Label x={1824} y={984} size={32} color={colors.sub} align="right" spacing={0}>County property search, 23 DEC 2026 · Book 3617, Page 359</Label>
 		</Table>
 	);
 };
@@ -52,7 +52,7 @@ const Page: React.FC = () => {
 	const f = useCurrentFrame();
 	const into = tween(f, CUE.list - 30, CUE.a + 10, 0, 1, ease.camera);
 	const close = tween(f, CUE.c - 30, CUE.c + 40, 0, 1, ease.camera);
-	const drift = tween(f, 0, EXEMPT_FRAMES, 0, 1);
+	const drift = tween(f, 0, EXEMPT_FRAMES, 0, 1, ease.drift);
 	const zoom = 0.62 + 0.5 * into + 0.17 * close + 0.15 * drift;
 	const focus = {x: 850 - 20 * into + 10 * close, y: 640 + 190 * into + 150 * close};
 	const third = on(f, CUE.c, 20);
@@ -70,7 +70,7 @@ const Page: React.FC = () => {
 			</div>
 			<div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 400, background: `linear-gradient(0deg, ${colors.bg} 66%, transparent)`}} />
 			<Label x={96} y={852} size={56} color={colors.marker} weight={700} spacing={-0.5} opacity={on(f, CUE.who)}>DECLARANT = THE DEVELOPER</Label>
-			<Label x={1824} y={984} size={28} color={colors.sub} align="right" spacing={0}>Declaration, Catawba County Book 3617, Page 359, recorded 01 DEC 2020</Label>
+			<Label x={1824} y={984} size={32} color={colors.sub} align="right" spacing={0}>Declaration, Catawba County Book 3617, Page 359, recorded 01 DEC 2020</Label>
 		</Table>
 	);
 };

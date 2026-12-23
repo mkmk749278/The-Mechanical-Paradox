@@ -339,6 +339,11 @@ voice · `stills.mjs`, `render_shards.mjs`, `cut_check.py`, `contact_sheet.py` p
 YouTube · `upload_gdrive.sh`, `gdrive_pull.sh`, `termux_fetch_to_drive.sh` files · `radar.sh` leads · `gemini_handoff.sh`, `bridge_inbox.sh`, `studio_job.sh` Gemini and the phone · `brand/build_art.py` art.
 
 ## 16. Lessons (newest first)
+**23 DEC 2026, first cuts of film 1**
+- *Shots froze near their end.* Shot-long moves used an in-out curve that dies away. **Rule:** `ease.drift` for any move as long as its shot;
+  `cut_check.py` lists every hold.
+- *Long runs of documents.* 37 seconds of one page. **Rule:** a page shows the words, then the picture shows what they do; no run over about 12 seconds.
+
 **23 DEC 2026, before film 1**
 - *An outside script can sound perfect and be false.* The voice-test text said an average HOA fee is $420. The Census Bureau's
   2024 figure is a **median of $135 a month** among owners who pay one. **Rule:** no line from any review or AI enters a script

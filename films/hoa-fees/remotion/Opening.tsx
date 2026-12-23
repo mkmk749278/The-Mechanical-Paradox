@@ -33,10 +33,11 @@ const BillShot: React.FC = () => {
 		old: tween(f, old, old + 24, 0, 1),
 	};
 	const down = tween(f, ago - 20, ago + 70, 0, 1, ease.camera);
-	const push = tween(f, 0, CUT.lots, 0, 1);
+	const push = tween(f, 0, CUT.lots, 0, 1, ease.drift);
+	const land = 1 - tween(f, -30, mortgage, 0, 1, ease.arrive); // already moving on frame 0
 	return (
 		<Table light={{x: 0.5, y: 0.48}}>
-			{ready ? <Desk3D shot={{from: [-0.9 + 0.8 * push, 7.1 - 0.5 * push, 3.6 + 1.7 * down], to: [0.05, 0, -0.65 + 1.55 * down]}}>
+			{ready ? <Desk3D shot={{from: [-1.5 + 1.4 * push - 0.9 * land, 6.6 + 1.5 * land, 3.6 + 1.7 * down + 0.5 * land], to: [0.05, 0, -0.65 + 1.55 * down]}}>
 				{(
 					<Sheet
 						turn={0.05 - 0.05 * push}
@@ -78,14 +79,14 @@ const LotsShot: React.FC = () => {
 	const fifty = within('Fifty-six');
 	const rule = within("there's a line");
 	const free = within("doesn't pay the");
-	const t = tween(f, CUT.lots, CUT.names, 0, 1);
+	const t = tween(f, CUT.lots, CUT.names, 0, 1, ease.drift);
 	const strip = physical(f, fps, rule);
 	const n = f < fifty ? Math.round(tween(f, eighty, eighty + 40, 0, 80)) : Math.round(tween(f, fifty, fifty + 26, 0, 56));
 	return (
 		<Table>
 			<Neighborhood
 				view={{yaw: 0.75 - 0.62 * t, dist: 33 + 7 * t, tilt: 0.52 + 0.2 * t, shiftX: -250, shiftY: 60}}
-				photo={0.55 - 0.25 * on(f, fifty, 40)}
+				photo={0.55 - 0.25 * on(f, fifty, 40) - 0.14 * on(f, rule, 30)}
 				day={1 - 0.6 * on(f, fifty, 40)}
 				look={(p) => ({
 					rise: physical(f, fps, CUT.lots - 14 + p.order * 60 + random(`open-${p.lot.n}`) * 12),
@@ -98,15 +99,15 @@ const LotsShot: React.FC = () => {
 			<Label x={90} y={90} size={250} color={f < fifty ? colors.text : colors.marker} weight={700} spacing={-8} opacity={on(f, eighty)}>{f >= guess && f < fifty ? '?' : n}</Label>
 			<Label x={98} y={370} size={48} color={colors.text} opacity={on(f, eighty)}>{f < guess ? 'HOUSE LOTS' : 'LISTED TO'}</Label>
 			<Label x={98} y={430} size={48} color={colors.text} opacity={on(f, guess)}>ONE COMPANY</Label>
-			<Label x={98} y={500} size={36} color={colors.sub} opacity={on(f, fifty + 20)}>of 80 house lots</Label>
+			<Label x={98} y={496} size={40} color={colors.sub} opacity={on(f, fifty + 20)}>of 80 house lots</Label>
 			{/* The page's own line, cut from the scan and enlarged. */}
-			<div style={{position: 'absolute', left: 96, top: 640, width: 1460, height: 178, overflow: 'hidden', background: '#FFFFFF', transform: `translateX(${(1 - strip) * -1700}px) rotate(-1.2deg)`, boxShadow: '0 40px 70px rgba(0,0,0,0.55)'}}>
-				<Img src={staticFile('films/hoa-fees/decl_23.jpg')} style={{position: 'absolute', width: 1700 * 1.86, left: -430 * 1.86, top: -941 * 1.86}} />
-				<div style={{position: 'absolute', left: 30, top: 36, height: 108, width: 1390 * tween(f, free, free + 50, 0, 1, ease.draw), background: colors.marker, mixBlendMode: 'multiply'}} />
+			<div style={{position: 'absolute', left: 96, top: 590, width: 1640, height: 200, overflow: 'hidden', background: '#FFFFFF', transform: `translateX(${(1 - strip) * -1700}px) rotate(-1.2deg)`, boxShadow: '0 40px 70px rgba(0,0,0,0.55)'}}>
+				<Img src={staticFile('films/hoa-fees/decl_23.jpg')} style={{position: 'absolute', width: 1700 * 2.09, left: -430 * 2.09, top: -941 * 2.09}} />
+				<div style={{position: 'absolute', left: 34, top: 40, height: 122, width: 1560 * tween(f, free, free + 50, 0, 1, ease.draw), background: colors.marker, mixBlendMode: 'multiply'}} />
 			</div>
-			<Label x={98} y={850} size={36} color={colors.text} opacity={on(f, rule + 16)}>From the list of property exempt from the fee. Declarant = the developer</Label>
+			<Label x={98} y={822} size={46} color={colors.text} weight={700} spacing={-0.5} opacity={on(f, rule + 16)}>On the list that&apos;s exempt. Declarant = the developer</Label>
 			<Tag x={96} y={918}>HOUSES: ILLUSTRATION</Tag>
-			<Label x={1824} y={984} size={28} color={colors.sub} align="right" spacing={0}>County property search, 23 DEC 2026 · NC OneMap · Book 3617, Page 359</Label>
+			<Label x={1824} y={984} size={32} color={colors.sub} align="right" spacing={0}>County property search, 23 DEC 2026 · NC OneMap · Book 3617, Page 359</Label>
 		</Table>
 	);
 };
@@ -168,7 +169,7 @@ const DocumentShot: React.FC = () => {
 	const sum = within('we did the sum');
 	const away = tween(f, long - 30, long + 34, 0, 1, ease.camera);
 	const into = tween(f, open, open + 80, 0, 1, ease.camera);
-	const slow = tween(f, CUT.names, OPENING_FRAMES, 0, 1);
+	const slow = tween(f, CUT.names, OPENING_FRAMES, 0, 1, ease.drift);
 	const landed = Math.max(0, Math.min(PAGES - 2, Math.floor((f - long + 16 - 26) / 2.6)));
 	return (
 		<Table light={{x: 0.52, y: 0.5}}>
@@ -229,7 +230,7 @@ const DocumentShot: React.FC = () => {
 			<Label x={96} y={918} size={56} color={colors.text} weight={700} opacity={on(f, long + 40) * (1 - on(f, sum - 10))}>45 PAGES</Label>
 			<Label x={96} y={838} size={36} color={colors.text} opacity={on(f, sum)}>THE BOARD&apos;S FIRST PROPOSAL</Label>
 			<Label x={96} y={886} size={76} color={colors.marker} weight={700} spacing={-1} opacity={on(f, sum)}>$2,070,000 ÷ $90,000 = ?</Label>
-			<Label x={1824} y={984} size={28} color={colors.sub} align="right" spacing={0} opacity={on(f, long + 40)}>Declaration, Book 3617, Page 354</Label>
+			<Label x={1824} y={984} size={32} color={colors.sub} align="right" spacing={0} opacity={on(f, long + 40)}>Declaration, Book 3617, Page 354</Label>
 		</Table>
 	);
 };

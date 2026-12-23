@@ -7,6 +7,8 @@ import {physicalSpring} from './brand';
 export const ease = {
 	/** Slow, cinematic in-out: camera pushes, pans. */
 	camera: Easing.bezier(0.45, 0, 0.2, 1),
+	/** A shot-long push or drift: nearly even, still moving on the last frame. `camera` dies away and leaves a held frame. */
+	drift: Easing.bezier(0.25, 0.15, 0.75, 0.85),
 	/** Fast start, long settle: things arriving. */
 	arrive: Easing.bezier(0.16, 1, 0.3, 1),
 	/** Gentle out: things leaving. */
@@ -35,7 +37,7 @@ export const physical = (frame: number, fps: number, start: number, config: Part
 
 /** A slow 1.02 → 1.05 push across a shot. Never static. */
 export const microPush = (frame: number, duration: number, from = 1.02, to = 1.05): number =>
-	tween(frame, 0, duration, from, to, ease.camera);
+	tween(frame, 0, duration, from, to, ease.drift);
 
 /** Damped oscillation after an impulse at `start`: a stamped or struck thing settling. */
 export const shudder = (frame: number, fps: number, start: number, amplitude: number, hz = 7, decay = 5.5): number => {

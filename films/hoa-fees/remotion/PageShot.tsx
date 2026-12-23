@@ -32,7 +32,7 @@ export const PageShot: React.FC<{page: Page; stops: Stop[]; says: Say[]; length:
 		},
 		{x: first.x, y: first.y, zoom: first.zoom},
 	);
-	const drift = tween(f, 0, length, 0, 1);
+	const drift = tween(f, 0, length, 0, 1, ease.drift);
 	return (
 		<Table light={{x: 0.5, y: 0.42}}>
 			<div style={{position: 'absolute', inset: 0, perspective: 1600}}>
@@ -53,7 +53,7 @@ export const PageShot: React.FC<{page: Page; stops: Stop[]; says: Say[]; length:
 			</div>
 			<div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 420, background: `linear-gradient(0deg, ${colors.bg} 66%, transparent)`}} />
 			{children}
-			<Label x={1824} y={984} size={28} color={colors.sub} align="right" spacing={0}>{source}</Label>
+			<Label x={1824} y={984} size={32} color={colors.sub} align="right" spacing={0}>{source}</Label>
 		</Table>
 	);
 };

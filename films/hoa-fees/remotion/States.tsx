@@ -2,7 +2,7 @@ import React, {useMemo} from 'react';
 import {random, Sequence, useCurrentFrame, useVideoConfig} from 'remotion';
 import {colors} from '../../../lib/remotion/brand';
 import {Label, on, Tag} from '../../../lib/remotion/kit';
-import {physical, tween} from '../../../lib/remotion/motion';
+import {ease, physical, tween} from '../../../lib/remotion/motion';
 import {Table} from '../../../lib/remotion/Table';
 import {cues} from './cues';
 import {Neighborhood} from './Neighborhood';
@@ -73,7 +73,7 @@ const Hall: React.FC<{from: number; to: number; mode: 'no' | 'empty' | 'yes'; ch
 	const seats = useMemo(() => Array.from({length: 48}, (_, i) => ({i, x: ((i % 8) - 3.5) * 1.02 + (i % 8 > 3 ? 0.5 : -0.5), z: (Math.floor(i / 8) - 2.5) * 1.25, here: random(`seat-${i}`) < (mode === 'yes' ? 0.62 : 0.3)})), [mode]);
 	const no = mode === 'yes' ? within('with an easier vote') : within('you all vote it down');
 	const empty = within('your empty chair');
-	const t = tween(f, from, to, 0, 1);
+	const t = tween(f, from, to, 0, 1, ease.drift);
 	return (
 		<Table light={{x: 0.5, y: 0.5}}>
 			<Desk3D shot={late ? {from: [-2.8 + 1.4 * t, 5.4 - 1.6 * t, 8.6 - 1.4 * t], to: [0, 0.4, 0.2]} : {from: [3.4 - 1.4 * t, 4.6, 8.4 - 0.8 * t], to: [0, 0.4, 0]}}>
@@ -122,7 +122,7 @@ const Built: React.FC = () => {
 	const f = useCurrentFrame() + NEW;
 	const {fps} = useVideoConfig();
 	const build = within('somebody has to build it');
-	const t = tween(f, NEW, FL, 0, 1);
+	const t = tween(f, NEW, FL, 0, 1, ease.drift);
 	return (
 		<Table>
 			<Neighborhood
@@ -134,7 +134,7 @@ const Built: React.FC = () => {
 			<div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 380, background: `linear-gradient(0deg, ${colors.bg} 40%, transparent)`}} />
 			<Under main="ALWAYS A BAD SIGN?" o={on(f, NEW + 20) * (1 - on(f, within('No, and you should') - 4))} color={colors.text} />
 			<Under main="NO" sub="Someone has to build it before anyone can share the cost" o={on(f, within('No, and you should'))} color={colors.keep} />
-			<Tag x={1824} y={900} align="right">ILLUSTRATION</Tag>
+			<Tag x={1824} y={900} align="right">EXAMPLE NEIGHBORHOOD · ILLUSTRATION</Tag>
 		</Table>
 	);
 };
@@ -157,7 +157,7 @@ const FloridaPromise: React.FC = () => {
 	const f = useCurrentFrame() + FL_IF;
 	const skip = within('skip its share');
 	const promise = within('it has promised to cover');
-	const t = tween(f, FL_IF, HERE, 0, 1);
+	const t = tween(f, FL_IF, HERE, 0, 1, ease.drift);
 	return (
 		<Table>
 			<Neighborhood
@@ -173,8 +173,8 @@ const FloridaPromise: React.FC = () => {
 			<div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 380, background: `linear-gradient(0deg, ${colors.bg} 40%, transparent)`}} />
 			<Under main="FLORIDA" sub="A developer can skip its share" o={1 - on(f, promise - 14)} color={colors.text} />
 			<Under main="FLORIDA: ONLY IF IT PROMISES" sub="to cover whatever the budget comes up short" o={on(f, promise)} />
-			<Tag x={1824} y={760} align="right">ILLUSTRATION</Tag>
-			<Label x={1824} y={984} size={28} color={colors.sub} align="right" spacing={0}>Florida Statutes 720.308 (2026), flsenate.gov</Label>
+			<Tag x={1824} y={760} align="right">EXAMPLE NEIGHBORHOOD · ILLUSTRATION</Tag>
+			<Label x={1824} y={984} size={32} color={colors.sub} align="right" spacing={0}>Florida Statutes 720.308 (2026), flsenate.gov</Label>
 		</Table>
 	);
 };
@@ -208,7 +208,7 @@ const CaliforniaPays: React.FC = () => {
 	const f = useCurrentFrame() + CA_PAYS;
 	const holds = within('it pays on the lots');
 	const you = within('just like you pay');
-	const t = tween(f, CA_PAYS, AZ, 0, 1);
+	const t = tween(f, CA_PAYS, AZ, 0, 1, ease.drift);
 	return (
 		<Table>
 			<Neighborhood
@@ -223,8 +223,8 @@ const CaliforniaPays: React.FC = () => {
 			/>
 			<div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 380, background: `linear-gradient(0deg, ${colors.bg} 40%, transparent)`}} />
 			<Under main="CALIFORNIA: THE DEVELOPER PAYS TOO" sub="New developments, on lots it still holds · exceptions apply" o={on(f, holds)} />
-			<Tag x={1824} y={760} align="right">ILLUSTRATION</Tag>
-			<Label x={1824} y={984} size={28} color={colors.sub} align="right" spacing={0}>Cal. Code Regs. tit. 10, 2792.16(c)</Label>
+			<Tag x={1824} y={760} align="right">EXAMPLE NEIGHBORHOOD · ILLUSTRATION</Tag>
+			<Label x={1824} y={984} size={32} color={colors.sub} align="right" spacing={0}>Cal. Code Regs. tit. 10, 2792.16(c)</Label>
 		</Table>
 	);
 };
@@ -236,7 +236,7 @@ const CaliforniaCap: React.FC = () => {
 		<Hall from={CA_CAP} to={LAST} mode="yes">
 			<Under main="CALIFORNIA: OVER 20%, ALSO A VOTE" sub="Most of those voting, if enough owners take part" o={on(f, CA_CAP + 6) * (1 - on(f, yours - 12))} color={colors.text} />
 			<Under main="YOURS MAY BE DIFFERENT" sub="Check your state and your own document" o={on(f, yours)} />
-			<Label x={1824} y={984} size={28} color={colors.sub} align="right" spacing={0}>Cal. Civil Code 5605(b)</Label>
+			<Label x={1824} y={984} size={32} color={colors.sub} align="right" spacing={0}>Cal. Civil Code 5605(b)</Label>
 		</Hall>
 	);
 };

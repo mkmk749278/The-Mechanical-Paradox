@@ -24,7 +24,7 @@ const Ladder: React.FC = () => {
 	const voted = within('voted for');
 	const unseen = within("We haven't seen the math");
 	const first = within('But the board did explain');
-	const t = tween(f, START, SUM, 0, 1);
+	const t = tween(f, START, SUM, 0, 1, ease.drift);
 	const back = tween(f, first, first + 30, 0, 1);
 	// One scale for every column. The view pulls back as the proposal grows, so the older fees shrink honestly.
 	const top = tween(f, big, big + 80, 1500, 8000, ease.camera);
@@ -53,7 +53,7 @@ const Ladder: React.FC = () => {
 			</div>
 			<Label x={96} y={64} size={40} color={colors.text}>THE FEE, PER MONTH</Label>
 			<Label x={1535} y={440} size={36} color={colors.marker} align="center" opacity={on(f, unseen) * (1 - back)}>we haven&apos;t seen the math</Label>
-			<Label x={96} y={984} size={28} color={colors.sub} spacing={0}>Sources: WSOC-TV, Realtor.com, the association&apos;s statement · Photo: NC OneMap</Label>
+			<Label x={96} y={984} size={32} color={colors.sub} spacing={0}>Sources: WSOC-TV, Realtor.com, the association&apos;s statement · Photo: NC OneMap</Label>
 		</Table>
 	);
 };
@@ -78,7 +78,7 @@ const Sum: React.FC = () => {
 	};
 	const slide = tween(f, eighty - 60, eighty + 6, 0, 1, ease.camera);
 	const down = tween(f, over - 10, answer, 0, 1, ease.camera);
-	const slow = tween(f, SUM, END, 0, 1);
+	const slow = tween(f, SUM, END, 0, 1, ease.drift);
 	return (
 		<Table light={{x: 0.5 - 0.15 * slide, y: 0.5}}>
 			{ready ? <Desk3D shot={{from: [0.5 + 2.1 * slide - 0.7 * slow, 7.3 + 1.3 * slide, 4.0 + 1.2 * down + 0.6 * slide], to: [0.05 + 2.1 * slide, 0, -0.55 + 1.1 * down]}}>
@@ -116,7 +116,7 @@ const Sum: React.FC = () => {
 			<Label x={1170} y={680} size={130} color={colors.text} weight={700} spacing={-3} opacity={on(f, rest)}>57?</Label>
 			<div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 120, background: `linear-gradient(0deg, ${colors.bg} 55%, transparent)`}} />
 			<Tag x={96} y={900}>OUR ARITHMETIC</Tag>
-			<Label x={96} y={996} size={28} color={colors.sub} spacing={0}>The board&apos;s first proposal, as quoted by Realtor.com, OCT 2026</Label>
+			<Label x={96} y={996} size={32} color={colors.sub} spacing={0}>The board&apos;s first proposal, as quoted by Realtor.com, OCT 2026</Label>
 		</Table>
 	);
 };

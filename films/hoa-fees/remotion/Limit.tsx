@@ -25,7 +25,7 @@ const Cap: React.FC = () => {
 	const on1250 = within('On twelve hundred');
 	const most = within('fifteen hundred at most');
 	const where = within('So where did the limit go');
-	const t = tween(f, START, PAGE, 0, 1);
+	const t = tween(f, START, PAGE, 0, 1, ease.drift);
 	const px = 0.24;
 	const base = 850;
 	const grow = tween(f, on1250, on1250 + 40, 0, 1, ease.arrive);
@@ -49,7 +49,7 @@ const Cap: React.FC = () => {
 			<Label x={1520} y={base - (1500 + 1000 * burst) * px - 96} size={72} color={colors.text} weight={700} align="center" spacing={-2} opacity={cap}>{`$${Math.round(1500 + 1000 * burst).toLocaleString('en-US')}`}</Label>
 			<Label x={1520} y={870} size={36} color={colors.text} align="center" opacity={cap}>{burst < 0.5 ? '20% MORE' : 'VOTED'}</Label>
 			<Tag x={96} y={890} opacity={on(f, on1250)}>OUR ARITHMETIC</Tag>
-			<Label x={1824} y={984} size={28} color={colors.sub} align="right" spacing={0}>Limit: Declaration, Book 3617, Page 354 · Fees: WSOC-TV</Label>
+			<Label x={1824} y={984} size={32} color={colors.sub} align="right" spacing={0}>Limit: Declaration, Book 3617, Page 354 · Fees: WSOC-TV</Label>
 		</Table>
 	);
 };
@@ -107,7 +107,7 @@ const Until: React.FC = () => {
 
 const OneLot: React.FC = () => {
 	const f = useCurrentFrame();
-	const t = tween(f, 0, END - ONE, 0, 1);
+	const t = tween(f, 0, END - ONE, 0, 1, ease.drift);
 	return (
 		<Table>
 			<Neighborhood

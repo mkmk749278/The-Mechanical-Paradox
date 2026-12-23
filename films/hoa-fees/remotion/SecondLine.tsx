@@ -41,23 +41,23 @@ const Rule: React.FC = () => {
 	);
 };
 
-/** Street level among houses nobody has lived in yet. Which lots those are is not public, so none is singled out. */
+/** Lived-in houses lit, the company's dark. How many of those have never been lived in is not public, so the line says "some". */
 const Unlived: React.FC = () => {
 	const f = useCurrentFrame();
-	const t = tween(f, 0, HOLD - SOME, 0, 1);
+	const t = tween(f, 0, HOLD - SOME, 0, 1, ease.drift);
 	return (
 		<Table>
 			<Neighborhood
-				view={{yaw: 0.75 - 0.3 * t, dist: 17 - 3 * t, tilt: 0.32, x: 2 - 2 * t, z: 2, shiftX: 0, shiftY: 120}}
+				view={{yaw: 0.95 - 0.45 * t, dist: 29 - 6 * t, tilt: 0.42, x: 3, z: -2, shiftX: 0, shiftY: 130}}
 				photo={0.14}
 				day={0}
-				look={() => ({rise: 1, light: 0.1, pay: 0})}
+				look={(p) => ({rise: 1, light: p.lot.g === 'd' ? 0.07 : 1, pay: 0})}
 			/>
 			<div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 420, background: `linear-gradient(0deg, ${colors.bg} 45%, transparent)`}} />
 			<Label x={96} y={800} size={56} color={colors.marker} weight={700} spacing={-0.5}>NOBODY HAS LIVED THERE YET = NO FEE YET</Label>
 			<Label x={96} y={876} size={40} color={colors.text} opacity={on(f, 14)}>May cover some of the same lots</Label>
 			<Tag x={96} y={960}>ILLUSTRATION</Tag>
-			<Label x={1824} y={984} size={28} color={colors.sub} align="right" spacing={0}>Declaration, Book 3617, Page 355</Label>
+			<Label x={1824} y={984} size={32} color={colors.sub} align="right" spacing={0}>Declaration, Book 3617, Page 355</Label>
 		</Table>
 	);
 };
@@ -71,9 +71,10 @@ const Caveat: React.FC = () => {
 	const figure = within('The report gives no figure');
 	const budget = within("we haven't seen the full budget");
 	const ruling = within('we found no ruling');
-	const t = tween(f, HOLD, END, 0, 1);
+	const t = tween(f, HOLD, END, 0, 1, ease.drift);
 	const rise = tween(f, paid, paid + 70, 0, 1, ease.camera);
 	const h = 560 * rise;
+	const turn = on(f, figure - 8);
 	const base = 850;
 	return (
 		<Table>
@@ -86,22 +87,22 @@ const Caveat: React.FC = () => {
 			<div style={{position: 'absolute', inset: 0, background: `linear-gradient(270deg, ${colors.bg} 0%, ${colors.bg}E6 34%, ${colors.bg}00 62%)`}} />
 			{/* A column with no number in it: the amount is not public that we could find. */}
 			<Svg>
-				<rect x={1130} y={base - h} width={250} height={h} fill={colors.keep} opacity={0.16} />
-				<rect x={1130} y={base - h} width={250} height={h} fill="none" stroke={colors.keep} strokeWidth={5} strokeDasharray="20 14" opacity={rise > 0.02 ? 1 : 0} />
+				<rect x={1010} y={base - h} width={230} height={h} fill={colors.keep} opacity={0.2} />
+				<rect x={1010} y={base - h} width={230} height={h} fill="none" stroke={colors.keep} strokeWidth={6} strokeDasharray="20 14" strokeDashoffset={-f * 0.5} opacity={rise > 0.02 ? 1 : 0} />
 			</Svg>
-			<Label x={1255} y={base - 380} size={200} color={colors.text} weight={700} align="center" opacity={on(f, figure)}>?</Label>
-			<Label x={1130} y={130} size={56} color={colors.text} weight={700} spacing={-0.5} opacity={on(f, within('Not paying the fee')) * (1 - on(f, lawyer - 20))}>NO FEE</Label>
-			<Label x={1130} y={200} size={56} color={colors.marker} weight={700} spacing={-0.5} opacity={on(f, nothing) * (1 - on(f, lawyer - 20))}>IS NOT THE SAME AS $0</Label>
-			<Label x={1130} y={130} size={36} color={colors.sub} opacity={on(f, lawyer)}>ASSOCIATION&apos;S LAWYER, JUN 2026</Label>
-			<Label x={1130} y={184} size={38} color={colors.text} weight={700} opacity={on(f, paid)}>Developer paid costs for years</Label>
-			<Label x={1404} y={330} size={36} color={colors.text} opacity={on(f, why)}>because so many</Label>
-			<Label x={1404} y={376} size={36} color={colors.text} opacity={on(f, why)}>owners weren&apos;t paying</Label>
-			<Label x={1404} y={490} size={36} color={colors.marker} opacity={on(f, figure)}>no figure given</Label>
-			<Label x={1404} y={550} size={36} color={colors.marker} opacity={on(f, budget)}>full budget not seen</Label>
-			<Label x={1404} y={650} size={36} color={colors.text} opacity={on(f, ruling)}>no ruling found that</Label>
-			<Label x={1404} y={696} size={36} color={colors.text} opacity={on(f, ruling)}>it breaks a rule</Label>
+			<Label x={1125} y={base - 390} size={200} color={colors.text} weight={700} align="center" opacity={on(f, figure)}>?</Label>
+			<Label x={1130} y={200} size={64} color={colors.text} weight={700} spacing={-0.5} opacity={on(f, within('Not paying the fee')) * (1 - on(f, lawyer - 20))}>NO FEE</Label>
+			<Label x={1130} y={286} size={64} color={colors.marker} weight={700} spacing={-1} opacity={on(f, nothing) * (1 - on(f, lawyer - 20))}>ISN&apos;T PAYING $0</Label>
+			<Label x={1010} y={150} size={42} color={colors.sub} opacity={on(f, lawyer) * (1 - turn)}>THE ASSOCIATION&apos;S LAWYER SAYS</Label>
+			{([[paid, 'Developer paid', 340, colors.text], [paid + 20, 'the costs for years', 408, colors.text], [why, 'So many owners', 540, colors.marker], [why + 20, "weren't paying", 608, colors.marker]] as const).map(([at, text, y, c]) => (
+				<Label key={text} x={1280} y={y} size={52} color={c} weight={700} spacing={-1.5} opacity={on(f, at) * (1 - turn)}>{text}</Label>
+			))}
+			<Label x={1010} y={150} size={42} color={colors.sub} opacity={turn}>WHAT WE DON&apos;T KNOW</Label>
+			{([[figure, 'How much:', 340, colors.text], [figure + 10, 'no figure given', 408, colors.marker], [budget, 'Full budget:', 500, colors.text], [budget + 10, 'not seen', 568, colors.marker], [ruling, 'Breaks a rule?', 660, colors.text], [ruling + 10, 'no ruling found', 728, colors.marker]] as const).map(([at, text, y, c]) => (
+				<Label key={text} x={1280} y={y} size={52} color={c} weight={700} spacing={-1.5} opacity={on(f, at) * turn}>{text}</Label>
+			))}
 			<Tag x={96} y={890}>ILLUSTRATION</Tag>
-			<Label x={1824} y={984} size={28} color={colors.sub} align="right" spacing={0}>Source: WSOC-TV, 19 JUN 2026 · Photo: NC OneMap</Label>
+			<Label x={1824} y={984} size={32} color={colors.sub} align="right" spacing={0}>Source: WSOC-TV, 19 JUN 2026 · Photo: NC OneMap</Label>
 		</Table>
 	);
 };

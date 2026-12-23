@@ -34,7 +34,7 @@ export const LotCount: React.FC = () => {
 	const f = useCurrentFrame();
 	const {fps} = useVideoConfig();
 	const sweep = Math.max(30, CUE.devEnd - CUE.dev);
-	const swing = tween(f, 0, LOT_COUNT_FRAMES, 0, 1, ease.camera);
+	const swing = tween(f, 0, LOT_COUNT_FRAMES, 0, 1, ease.drift);
 	const night = tween(f, CUE.dev, CUE.devEnd, 0, 1);
 	const count = (from: number, over: number, to: number): number => Math.round(tween(f, from, from + over, 0, to, ease.draw));
 

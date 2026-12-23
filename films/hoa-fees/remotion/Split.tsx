@@ -36,7 +36,7 @@ export const Split: React.FC = () => {
 	const share80 = monthly(80);
 	const drained = share80 * (1 - move);
 	const grown = (TOTAL / 12 - drained * 57) / 23; // whatever leaves the 57 lands on the 23
-	const swing = tween(f, 0, SPLIT_FRAMES, 0, 1, ease.camera);
+	const swing = tween(f, 0, SPLIT_FRAMES, 0, 1, ease.drift);
 	const bottom = on(f, CUE.bottom);
 	return (
 		<Table light={{x: 0.64, y: 0.47}}>
@@ -59,7 +59,7 @@ export const Split: React.FC = () => {
 				<span style={{fontSize: 44, letterSpacing: 1}}> LOTS</span>
 			</Label>
 			<Label x={96} y={470} size={36} color={colors.sub} opacity={on(f, CUE.each - 10)}>EACH, PER MONTH</Label>
-			<Label x={96} y={510} size={132} color={colors.marker} weight={700} spacing={-3} opacity={on(f, CUE.each - 10)}>{usd(grown)}</Label>
+			<Label x={96} y={510} size={132} color={colors.marker} weight={700} spacing={-3} opacity={on(f, CUE.each - 10)}>{`${move < 0.01 ? '~' : ''}${usd(grown)}`}</Label>
 			<Tag x={96} y={822}>ILLUSTRATION</Tag>
 			{['Our arithmetic. Blocks to scale.', "Total: the board's email, as", 'quoted by Realtor.com, OCT 2026'].map((t, i) => (
 				<Label key={t} x={96} y={898 + i * 38} size={28} color={colors.sub} spacing={0}>{t}</Label>

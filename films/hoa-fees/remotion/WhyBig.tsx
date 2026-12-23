@@ -77,7 +77,7 @@ const Trial: React.FC = () => {
 /** Why the owners say they went to court, over their own homes. */
 const Reports: React.FC = () => {
 	const f = useCurrentFrame() + REPORTS;
-	const t = tween(f, REPORTS, NO_JURY, 0, 1);
+	const t = tween(f, REPORTS, NO_JURY, 0, 1, ease.drift);
 	return (
 		<Table>
 			<Neighborhood
@@ -91,7 +91,7 @@ const Reports: React.FC = () => {
 			<Label x={96} y={784} size={56} color={colors.marker} weight={700} spacing={-0.5} opacity={on(f, within('over promises'))}>Promises not kept</Label>
 			<Label x={96} y={858} size={56} color={colors.marker} weight={700} spacing={-0.5} opacity={on(f, within('and not being told'))}>Not told enough about the money</Label>
 			<Tag x={96} y={960}>ILLUSTRATION</Tag>
-			<Label x={1824} y={984} size={28} color={colors.sub} align="right" spacing={0}>Source: Realtor.com, OCT 2026</Label>
+			<Label x={1824} y={984} size={32} color={colors.sub} align="right" spacing={0}>Source: Realtor.com, OCT 2026</Label>
 		</Table>
 	);
 };
@@ -99,7 +99,7 @@ const Reports: React.FC = () => {
 /** Twelve seats: empty for the claims that never got there, filled for the ones that did. No person is shown. */
 const Jury: React.FC<{from: number; to: number; filled: boolean; children: React.ReactNode}> = ({from, to, filled, children}) => {
 	const f = useCurrentFrame() + from;
-	const t = tween(f, from, to, 0, 1);
+	const t = tween(f, from, to, 0, 1, ease.drift);
 	const sit = filled ? within('and a jury, it says') : Infinity;
 	return (
 		<Table light={{x: 0.5, y: 0.4}}>
@@ -122,18 +122,18 @@ const Jury: React.FC<{from: number; to: number; filled: boolean; children: React
 				</mesh>
 			</Desk3D>
 			<div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 380, background: `linear-gradient(0deg, ${colors.bg} 50%, transparent)`}} />
+			<Label x={960} y={84} size={48} color={colors.sub} align="center">{filled ? 'A JURY BOX' : 'A JURY BOX, EMPTY'}</Label>
 			{children}
 			<Tag x={1824} y={900} align="right">ILLUSTRATION</Tag>
-			<Label x={1824} y={984} size={28} color={colors.sub} align="right" spacing={0}>{filled ? "Association's statement · Realtor.com, OCT 2026" : "Association's statement, read 23 DEC 2026"}</Label>
+			<Label x={1824} y={984} size={32} color={colors.sub} align="right" spacing={0}>{filled ? "Association's statement · Realtor.com, OCT 2026" : "Association's statement, read 23 DEC 2026"}</Label>
 		</Table>
 	);
 };
 
 const NoJury: React.FC = () => {
-	const f = useCurrentFrame() + NO_JURY;
 	return (
 		<Jury from={NO_JURY} to={DROPPED} filled={false}>
-			<Under main="THE ASSOCIATION'S ACCOUNT" sub="None of the owners' claims reached a jury" o={on(f, within('none of their claims'))} color={colors.text} />
+			<Under main="THE ASSOCIATION'S ACCOUNT" sub="None of the owners' claims reached a jury" o={1} color={colors.text} />
 		</Jury>
 	);
 };
@@ -166,7 +166,7 @@ const Money: React.FC = () => {
 	const carry = within('so the owners who do pay');
 	const cut = tween(f, law, law + 40, 0, 1, ease.camera);
 	const cut2 = tween(f, grass, grass + 30, 0, 1, ease.camera);
-	const slow = tween(f, MONEY, OWNERS, 0, 1);
+	const slow = tween(f, MONEY, behind, 0, 1, ease.drift);
 	const W = 1560;
 	const px = (usd: number): number => (usd / TOTAL) * W;
 	const x0 = 110;
@@ -193,17 +193,34 @@ const Money: React.FC = () => {
 				<Label x={x0 + W + 36} y={612} size={48} color={colors.text} weight={700} align="right" opacity={on(f, grass)}>LANDSCAPING</Label>
 				<Label x={x0 + W + 36} y={672} size={40} color={colors.keep} weight={700} align="right" opacity={on(f, tenth)}>LESS THAN A TENTH</Label>
 			</div>
-			<Label x={x0} y={770} size={36} color={colors.sub} opacity={later}>THE ASSOCIATION ALSO SAYS</Label>
-			<Label x={x0} y={816} size={52} color={colors.marker} weight={700} spacing={-0.5} opacity={later}>Most lots are behind on their fees</Label>
-			<Label x={x0} y={886} size={40} color={colors.text} opacity={on(f, carry)}>so the owners who do pay carry the cost</Label>
-			<Label x={1824} y={984} size={28} color={colors.sub} align="right" spacing={0}>Budget: Realtor.com, OCT 2026 · shares to scale</Label>
+			{/* Ten stand-in homes, not a count: most stop paying, and the same bill lands on the rest. */}
+			<div style={{position: 'absolute', inset: 0, background: colors.bg, opacity: later}} />
+			<Label x={x0} y={110} size={42} color={colors.sub} opacity={later}>THE ASSOCIATION SAYS</Label>
+			<Label x={x0} y={168} size={64} color={colors.marker} weight={700} spacing={-1} opacity={later}>Most lots are behind on their fees</Label>
+			<div style={{position: 'absolute', inset: 0, opacity: later, transform: `scale(${1 + 0.07 * tween(f, behind, OWNERS, 0, 1, ease.drift)})`, transformOrigin: '50% 80%'}}>
+				{Array.from({length: 10}, (_, i) => {
+					const pays = i % 3 === 1;
+					const late = pays ? 0 : on(f, behind + 14 + i * 6, 14);
+					const load = tween(f, carry - 10, carry + 50, 0, 1, ease.camera);
+					const block = pays ? 70 + 163 * load : 70 * (1 - load);
+					return (
+						<React.Fragment key={i}>
+							<div style={{position: 'absolute', left: 130 + i * 168, top: 760 - block, width: 130, height: block, background: colors.marker, opacity: pays ? 1 : 1 - 0.6 * late}} />
+							<div style={{position: 'absolute', left: 130 + i * 168, top: 768, width: 130, height: 120, background: pays ? colors.text : colors.sub, opacity: 1 - 0.65 * late, clipPath: 'polygon(50% 0, 100% 40%, 100% 100%, 0 100%, 0 40%)'}} />
+						</React.Fragment>
+					);
+				})}
+			</div>
+			<Label x={x0} y={256} size={48} color={colors.text} opacity={on(f, carry) * later}>so the owners who do pay carry the cost</Label>
+			<Tag x={96} y={930} opacity={later}>ILLUSTRATION</Tag>
+			<Label x={1824} y={984} size={32} color={colors.sub} align="right" spacing={0}>{later > 0.5 ? "Association's statement, read 23 DEC 2026" : 'Budget: Realtor.com, OCT 2026 · shares to scale'}</Label>
 		</Table>
 	);
 };
 
 const Owners: React.FC = () => {
 	const f = useCurrentFrame() + OWNERS;
-	const t = tween(f, OWNERS, END, 0, 1);
+	const t = tween(f, OWNERS, END, 0, 1, ease.drift);
 	const lines = [
 		{at: within('the developer runs the board'), text: 'The developer runs the board'},
 		{at: within("they can't afford the fee"), text: "They can't afford the fee"},
@@ -226,7 +243,7 @@ const Owners: React.FC = () => {
 				</div>
 			))}
 			<Tag x={96} y={890}>ILLUSTRATION</Tag>
-			<Label x={1824} y={984} size={28} color={colors.sub} align="right" spacing={0}>Source: WSOC-TV, 27 OCT 2026</Label>
+			<Label x={1824} y={984} size={32} color={colors.sub} align="right" spacing={0}>Source: WSOC-TV, 27 OCT 2026</Label>
 		</Table>
 	);
 };
