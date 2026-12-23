@@ -1,5 +1,5 @@
 # HOA fees: treatment (23 DEC 2026, draft 2, matches script draft 4)
-**Title:** HOA Fees From $158 to $2,500: The Exemption in the Rules. **Length:** about 7 minutes. **Voice:** Dave.
+**Title:** HOA Fees From $158 to $2,500: Who Pays, and Who's Exempt. **Length:** about 7 minutes. **Voice:** Dave.
 **What ours adds:** the news asked why the fee is so high. We ask **how many homes it is split between**, and the public records answer.
 **Form:** *one budget, divided.* The 56 lots are in the opening; the sum pays off by about 1:30; the reasons and the limits follow.
 Draft 1 kept the reveal until 6:00. The audience panel and Gemini both asked for it in the first third.
