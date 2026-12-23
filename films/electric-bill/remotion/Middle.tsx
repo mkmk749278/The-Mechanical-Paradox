@@ -98,16 +98,21 @@ const Elsewhere: React.FC = () => {
 	);
 };
 
+const VOGTLE = {from: start('In Georgia, the last big share') + 20, to: cues.within('nine dollars', W2, W3).start - 24};
 export const Where: React.FC = () => (
 	<AbsoluteFill style={{backgroundColor: colors.bg}}>
 		<Sequence durationInFrames={W1 - W0}><SupplyLine /></Sequence>
 		<Sequence from={W1 - W0} durationInFrames={W2 - W1}><Guide /></Sequence>
 		<Sequence from={W2 - W0} durationInFrames={W3 - W2}><Elsewhere /></Sequence>
+		<Sequence from={VOGTLE.from - W0} durationInFrames={VOGTLE.to - VOGTLE.from}>
+			<Photo file="ph_vogtle.jpg" w={3148} h={2350} from={{x: 0.6, y: 0.4, zoom: 1.02}} to={{x: 0.3, y: 0.58, zoom: 1.3}} length={VOGTLE.to - VOGTLE.from} place="Plant Vogtle, Georgia" note="The new reactors’ site being cleared, OCT 2011" credit="Charles C Watson Jr, CC BY-SA 3.0" />
+		</Sequence>
 	</AbsoluteFill>
 );
 
 // ---- 2. Somebody big moves in next door ----
 const N1 = start('In New Jersey, the price of capacity');
+const FIGHT = start("That's the fight behind");
 export const NEXT_DOOR_FRAMES = N1 - W3;
 export const NextDoor: React.FC = () => {
 	const f = useFilm(W3);
@@ -132,6 +137,9 @@ export const NextDoor: React.FC = () => {
 				})}
 			</Stage>
 			<Tag x={96} y={64}>ILLUSTRATION</Tag>
+			<Sequence from={FIGHT - W3} durationInFrames={N1 - FIGHT}>
+				<Photo file="ph_lines.jpg" w={3264} h={2448} from={{x: 0.52, y: 0.62, zoom: 1.02}} to={{x: 0.54, y: 0.4, zoom: 1.2}} length={N1 - FIGHT} place="Mercer County, New Jersey" note="AUG 2013" credit="Famartin, CC BY-SA 3.0" />
+			</Sequence>
 		</AbsoluteFill>
 	);
 };

@@ -18,6 +18,7 @@ import {SHORT_CHAIR_FRAMES, SHORT_SPLIT_FRAMES, ShortChair, ShortSplit} from '..
 import {WHY_BIG_FRAMES, WhyBig} from '../films/hoa-fees/remotion/WhyBig';
 import {LOT_COUNT_FRAMES, LotCount} from '../films/hoa-fees/remotion/LotCount';
 import {Film as BillFilm, FILM_FRAMES as BILL_FRAMES, SCENES as BILL_SCENES} from '../films/electric-bill/remotion/Film';
+import {ThumbBills, ThumbPylons, ThumbTown} from '../films/electric-bill/remotion/Thumbs';
 import {ThumbCap, ThumbHouse, ThumbJump} from '../films/hoa-fees/remotion/Thumbs';
 
 
@@ -52,6 +53,9 @@ export const Root: React.FC = () => (
 			<Still id="HoaThumbJump" component={ThumbJump} width={1920} height={1080} />
 		</Folder>
 		<Folder name="ElectricBill">
+			<Still id="BillThumbBills" component={ThumbBills} width={1920} height={1080} />
+			<Still id="BillThumbTown" component={ThumbTown} width={1920} height={1080} />
+			<Still id="BillThumbPylons" component={ThumbPylons} width={1920} height={1080} />
 			<Composition id="BillFilm" component={BillFilm} durationInFrames={BILL_FRAMES} {...size} />
 			{BILL_SCENES.map(({name, frames, Scene}) => (
 				<Composition key={name} id={`Bill${name}`} component={Scene} durationInFrames={frames} {...size} />
