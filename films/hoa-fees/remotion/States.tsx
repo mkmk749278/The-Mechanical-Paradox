@@ -134,7 +134,7 @@ const Built: React.FC = () => {
 			<div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 380, background: `linear-gradient(0deg, ${colors.bg} 40%, transparent)`}} />
 			<Under main="ALWAYS A BAD SIGN?" o={on(f, NEW + 20) * (1 - on(f, within('No, and you should') - 4))} color={colors.text} />
 			<Under main="NO" sub="Someone has to build it before anyone can share the cost" o={on(f, within('No, and you should'))} color={colors.keep} />
-			<Tag x={1824} y={900} align="right">EXAMPLE NEIGHBORHOOD · ILLUSTRATION</Tag>
+			<Tag x={1824} y={760} align="right">EXAMPLE NEIGHBORHOOD · ILLUSTRATION</Tag>
 		</Table>
 	);
 };

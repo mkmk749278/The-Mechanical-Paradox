@@ -101,7 +101,7 @@ const LotsShot: React.FC = () => {
 			<Label x={98} y={430} size={48} color={colors.text} opacity={on(f, guess)}>ONE COMPANY</Label>
 			<Label x={98} y={496} size={40} color={colors.sub} opacity={on(f, fifty + 20)}>of 80 house lots</Label>
 			{/* The page's own line, cut from the scan and enlarged. */}
-			<div style={{position: 'absolute', left: 96, top: 590, width: 1640, height: 200, overflow: 'hidden', background: '#FFFFFF', transform: `translateX(${(1 - strip) * -1700}px) rotate(-1.2deg)`, boxShadow: '0 40px 70px rgba(0,0,0,0.55)'}}>
+			<div style={{position: 'absolute', left: 96, top: 590, width: 1640, height: 200, overflow: 'hidden', background: '#FFFFFF', transform: `translateX(${(1 - strip) * -1950}px) rotate(-1.2deg)`, boxShadow: '0 40px 70px rgba(0,0,0,0.55)'}}>
 				<Img src={staticFile('films/hoa-fees/decl_23.jpg')} style={{position: 'absolute', width: 1700 * 2.09, left: -430 * 2.09, top: -941 * 2.09}} />
 				<div style={{position: 'absolute', left: 34, top: 40, height: 122, width: 1560 * tween(f, free, free + 50, 0, 1, ease.draw), background: colors.marker, mixBlendMode: 'multiply'}} />
 			</div>

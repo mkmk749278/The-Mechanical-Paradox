@@ -229,7 +229,7 @@ const Owners: React.FC = () => {
 	return (
 		<Table>
 			<Neighborhood
-				view={{yaw: -0.5 + 0.35 * t, dist: 25 - 4 * t, tilt: 0.42, x: 4, z: -6, shiftX: -430, shiftY: -40}}
+				view={{yaw: -0.5 + 0.35 * t, dist: 25 - 4 * t, tilt: 0.42, x: 4, z: -6, shiftX: -570, shiftY: -40}}
 				photo={0.16}
 				day={0.05}
 				look={(p) => ({rise: 1, light: p.lot.g === 'o' ? 1 : 0.06, pay: 0})}
