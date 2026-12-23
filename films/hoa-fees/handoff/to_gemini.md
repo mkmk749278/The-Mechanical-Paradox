@@ -1,28 +1,25 @@
 ---
 repo: The-Mechanical-Paradox
 slug: hoa-fees
-task_type: package-pick
-created_ist: 2026-12-23 14:00 IST
+task_type: second-opinion
+created_ist: 2026-12-23 14:19 IST
 return_path: hoa-fees/handoff/from_gemini.md
 ---
 
-# Request for Gemini: package-pick, hoa-fees
+# Request for Gemini: second-opinion, hoa-fees
 
-**You lead this one.** Brief: https://drive.google.com/file/d/1_c2IhJafxFtcaqZYqDArSwO-LaQTI2Zy/view . Facts: https://drive.google.com/file/d/1lZ5YHIsZGokGQ3TAov1ChHL7aQx32QPh/view
-Our pairs:
-- A: "How a $158 HOA Fee Became $2,500 a Month", https://drive.google.com/file/d/1U5SxpQBLtQY2PRSzWFasBGsI0NOFpzmH/view
-- B: "The HOA Fee Limit That Hasn't Started Yet", https://drive.google.com/file/d/1GbnSkt6OoOgxRr5TqbsjoSpa3bbWpvkp/view (needs proof that developer control still runs)
-- C: "$2,500 a Month in HOA Fees: Read the Fine Print", https://drive.google.com/file/d/1LgtEZApjHDfwA7TGC3NKw29uC0IDTSso/view
-1. Search YouTube for "HOA fees" and "HOA $2,500 a month" as a US viewer. Watch the first minute of the top eight and look at their thumbnails at phone size.
-2. Put ours among them. Which would Denise (52, Phoenix, TV), Marcus (38, Atlanta, phone) and Alan (63, Leeds, TV) tap, and why?
-3. Rank our three title-and-thumbnail pairs. Say what to change in the winner, exactly.
-4. Offer up to five better titles (60 characters or fewer, the searched words first, true, no question bait) and one new thumbnail idea.
-
-5. **Is this the right case?** The angle is the rule behind the fee, with Magnolia Cove (Sherrills Ford, North Carolina) as the proof. Would a
-   US viewer who has already seen the news clips still click? If another HOA case or angle is clearly stronger, name it with its records.
-6. Do any of the big videos on this case mention the 20% yearly cap in the neighborhood's own Declaration, or that it starts only after
-   developer control ends? Name the video and the minute. We believe nobody has; prove us wrong.
-7. The people involved have won a defamation verdict. Flag any title or picture that accuses anyone.
+Files: treatment https://drive.google.com/file/d/1hAgiFpOfoOiwdMFDLymsSdYQJtXr1EUY/view , claims https://drive.google.com/file/d/1lZ5YHIsZGokGQ3TAov1ChHL7aQx32QPh/view , brief https://drive.google.com/file/d/1_c2IhJafxFtcaqZYqDArSwO-LaQTI2Zy/view
+Questions, most important first:
+1. **Has anyone shown the split?** Public county records list 80 house lots here: 56 the developer's, one the association's, 23 everyone else's. The rules
+   exempt developer lots, and the board's first budget ($2,070,000 at $90,000 a lot) divides into exactly 23. Watch the four biggest videos on
+   this case again: does any say the bill falls on about 23 homes, or that the developer's lots don't pay? Quote and time it.
+2. **Attack the arithmetic.** What else could explain 23? Which record would prove or break it?
+3. **The opening.** As Denise, Marcus and Alan: where would each leave? Rewrite any weak line with the same facts, in Dave's voice.
+4. **The reveal is at 6:00 of 10 minutes.** Too late, or right? What must happen at 2:00 and 4:00 so people stay for it?
+5. **Records to find, with the exact sentence and link:** the budget packet residents were sent (WSOC links it); the Census figure for the
+   median HOA or condo fee and how many households pay one; one more state that limits yearly fee increases; a source on how common
+   developer exemptions from HOA fees are.
+6. The other side: is it as strong as its own lawyer would make it? What is missing?
 
 ## How to answer (every task)
 Save the answer as `from_gemini.md`, or a Google Doc named `from_gemini`, at the `return_path` above. Start with:
@@ -30,7 +27,7 @@ Save the answer as `from_gemini.md`, or a Google Doc named `from_gemini`, at the
 ---
 repo: The-Mechanical-Paradox
 slug: hoa-fees
-task_type: package-pick
+task_type: second-opinion
 completed_ist: YYYY-MM-DD HH:MM IST
 verdict: APPROVED | FIXES_REQUIRED | DO_NOT_PROCEED | QUESTION | PROPOSAL
 ---
