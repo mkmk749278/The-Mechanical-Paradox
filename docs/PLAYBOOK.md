@@ -17,22 +17,22 @@ are referenced from the scripts, so keep them.
 - **Once the owner approves a cut it is not edited again,** except to correct a fact.
 
 ## 3a. The pipeline
-Ten steps. Each ends with a merged PR and one or two lines in the chat. Two owner gates; everything else runs on.
+Ten steps. Each ends with a merged PR and one or two lines in the chat. The channel admin (Claude) decides each gate with Gemini (§14.2); the owner is told, not asked.
 
 | # | Step | Makes | Passes when |
 |---|---|---|---|
 | 1 | Topic | Five candidates scored (§4.3), demand from `yt_demand.py`; `brief.md`, `STATUS.md` | 35/50 or better, sourceable, demand real |
-| 2 | Package | Promise in one sentence; 20+ titles cut to 3; three finished thumbnails; search phrases | **Owner approves** title and thumbnail |
+| 2 | Package | Promise in one sentence; 20+ titles cut to 3; three finished thumbnails; search phrases | Gemini's `package-pick`, then the admin decides |
 | 3 | Research | `research/`, `claims.csv`, the 3–5 strongest films on the subject and what ours adds in one sentence | Every fact the story needs has an opened record |
 | 4 | Treatment | Three angles, three cold opens, this film's form (§5.4), signature moments, receipt checks, beat sheet with a picture for every beat | It differs in form from the last two films |
 | 5 | Script | Opening first, through the promise check (§5.1); then `screenplay.md`, `vo.txt` | Lean-in test, `spoken_english_check.py`, `claims_check.py --vo` |
 | 6 | Reviews | `fact_fairness_review.md` first, then `audience_review.md`, each in a fresh session | READY on facts and fairness; the bar of §3a.3 |
 | 7 | Voice | Block 1 measured, then the rest; `vo/timing.json` | §7.6 |
 | 8 | Build | Scenes on measured words, music, effects, mix | `tsc` clean; every scene's stills looked at |
-| 9 | 720p cut | Our picture gate (§14), then `viewer_review.md`; fix; fresh panel | No must-fix; **owner approves** |
+| 9 | 720p cut | Our picture gate (§14), then `viewer_review.md`; fix; fresh panel | Gemini's `cut-audit` done, no must-fix; the admin approves |
 | 10 | Finish | 4K, package (§13.5), Shorts, facts re-checked, release, reads at 48 h and 7 days | Lessons in §16 |
 
-*Why the owner sees the package early and the cut late:* the title and thumbnail decide whether anyone watches, and the cut is
+*Why the package is decided early and the cut late:* the title and thumbnail decide whether anyone watches, and the cut is
 where a legal or taste problem is still cheap to fix.
 
 ### 3a.3 Independent reviews
@@ -253,6 +253,12 @@ YouTube only with a Creative Commons licence, checked in the file's own record. 
 addresses and account numbers of private people in every document. What the cloud can't reach, the owner's phone fetches
 (`scripts/termux_fetch_to_drive.sh`).
 
+### 11.1 The phone worker
+A worker on the owner's phone runs jobs from Drive `Studio-Queue/pending/`: `scripts/studio_job.sh fetch_media | fetch_transcript |
+fetch_clip | upload_vo | ping`. Use it first for anything on YouTube: the phone isn't blocked. Results land in the film's Drive folder; status in
+`Studio-Queue/running|done|failed/`, logs in `logs/`. A job still pending after 10 minutes means the worker is off: tell the owner once,
+never queue it twice. This channel's route is in the worker's private list on Drive (added 23 DEC 2026, under the old and new repo names).
+
 ## 12. Sound
 - −14 LUFS, −1 dBTP in the final file, measured. Music at least 14 dB under the voice; effects never cover a word.
 - The channel's sounds are small and real: paper, a printer, a stamp, a pen, coins sparingly. No whoosh on every cut.
@@ -298,11 +304,33 @@ making it public is the owner's word.
 - [ ] Sound measured; picture and sound the same length.
 - [ ] Both sides present; latest case status checked this week.
 
+### 14.2 Gemini: who leads what
+Measured 23 DEC 2026 over 34 checked Gemini reviews on earlier films (about 300 findings): fully confirmed / not confirmed were audio 67% / 13%, cut
+audits 66 / 17, narration 65 / 18, thumbnails 64 / 17, research 61 / 15, media scouting 39 / 17; the rest partly.
+Gemini 4 Neon (18 NOV 2026) takes text, images, audio and video together with a 1M-token context. In the Gemini app a Pro or Ultra plan
+allows 1 hour of video and 3 hours of audio per prompt; use is limited per 5 hours and per week (support.google.com/gemini, 14903178, 16275805).
+
+| Task | Role | Why |
+|---|---|---|
+| `topic-pick`, `package-pick` | **leads** | it can watch the rival videos, read comments and search as Google does; Claude can't watch YouTube |
+| `audio-pick` | **leads** | it hears; Claude only measures. Single "wrong word" notes are checked with `vo_review.py` |
+| `analytics` | **leads** | it sees the owner's YouTube account |
+| `research`, `fact-check`, `fresh-facts` | first pass | wide and fast, but 4 in 10 findings needed correcting: every fact's record is still opened by us |
+| `script-review`, `cut-audit`, `thumbnail` | first pass | a real viewer's eye; timestamps are measured again |
+| `media-scout` | first pass | its weakest area: most rejects were real footage of the wrong event |
+These rates come from another kind of film and from how strict our checks were. Recount after three films here.
+
+**The loop.** `gemini_handoff.sh new <slug> <task>` → fill → `push <slug> <task> --pr N [--attach …]` → subscribe to that PR → carry on. A
+dispatcher wakes a free Gemini within about 10 minutes (`status <slug>` shows a `working_G…` file). The reply wakes the session through the PR;
+one check-in after 45 minutes in case it doesn't. `pull <slug>` → `review/gemini_<task>_check.md`: for a task it leads, record the decision
+and any overrule with its reason; otherwise CONFIRMED / PARTLY / NOT CONFIRMED. No answer in 90 minutes: decide without it and say so.
+Keep `GEMINI.md` and its Drive copy in step.
+
 ## 15. Tools
 `claims_check.py` facts and fairness · `spoken_english_check.py` script · `eleven_tts.py`, `vo_review.py`, `vo_timing.py`, `vo_sync.py`
 voice · `stills.mjs`, `render_shards.mjs`, `contact_sheet.py` picture · `export_cues.mjs`, `score_mix.py`, `music_pull.sh` sound ·
 `yt_demand.py` demand (about 100 searches a day, shared by every project on the same key) · `yt_channel.py`, `yt_upload.py`
-YouTube · `upload_gdrive.sh`, `gdrive_pull.sh`, `termux_fetch_to_drive.sh` files · `radar.sh` leads · `brand/build_art.py` art.
+YouTube · `upload_gdrive.sh`, `gdrive_pull.sh`, `termux_fetch_to_drive.sh` files · `radar.sh` leads · `gemini_handoff.sh`, `bridge_inbox.sh`, `studio_job.sh` Gemini and the phone · `brand/build_art.py` art.
 
 ## 16. Lessons (newest first)
 **23 DEC 2026, before film 1**
@@ -322,7 +350,7 @@ YouTube · `upload_gdrive.sh`, `gdrive_pull.sh`, `termux_fetch_to_drive.sh` file
 ## 17. Decisions
 
 ### 17.1 The owner's (23 DEC 2026)
-1. The channel becomes The Itemized Bill: household bills and money math. 2. Voice: Dave. 3. First three films, in order: HOA
+0. Claude is the channel admin and decides with Gemini (§14.2, `CLAUDE.md`). 1. The channel becomes The Itemized Bill: household bills and money math. 2. Voice: Dave. 3. First three films, in order: HOA
 fees; Where $100,000 Goes; health insurance denials. 4. Docs, brand and repo first, then the film.
 Earlier and still standing: renders on Modal only; no fixed length; polished only; the newest Eleven vN model.
 
