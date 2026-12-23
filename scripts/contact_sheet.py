@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-# Ported from Built-on-Bharat (2026-10-31; originally mkmk749278/Creator) for sourcing and review (PLAYBOOK §11, §14).
 """Timecoded contact sheets of a video (or a folder of images) for review on a phone or by Opus (PLAYBOOK §14).
 
   python3 scripts/contact_sheet.py CUT.mp4 --out runs/<slug>/qa --every 2      # one frame every 2 s

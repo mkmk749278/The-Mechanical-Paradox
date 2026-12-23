@@ -2,10 +2,10 @@
 // a film shifts them into its cues.ts, and the mix reads the same list, so picture and sound never drift.
 
 export type SfxName =
-	| 'relay_click' // grid / blueprint assembly
-	| 'pen_scratch' // a drafting pen drawing a line
-	| 'quartz_tick' // telemetry ticks, counters
-	| 'typewriter' // heavy counter landing
+	| 'relay_click' // a stamp, a switch, a part landing
+	| 'pen_scratch' // a marker drawn across a line
+	| 'quartz_tick' // counters ticking
+	| 'typewriter' // a bill printing, a total landing
 	| 'glass_tone' // a force vector appearing (2.4 kHz resonant tone, panned with the arrow)
 	| 'metal_snap_sub' // fracture: dry snap, shear shriek, 45 Hz boom
 	| 'metal_jam_sub' // a mechanism locking solid

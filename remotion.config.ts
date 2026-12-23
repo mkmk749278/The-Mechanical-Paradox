@@ -5,4 +5,4 @@ import {Config} from '@remotion/cli/config';
 Config.setVideoImageFormat('jpeg');
 Config.setJpegQuality(92);
 Config.setOverwriteOutput(true);
-Config.setChromiumOpenGlRenderer('swangle'); // measured on the sister channel: angle fails in the cloud container
+Config.setChromiumOpenGlRenderer('swangle'); // measured: angle fails in the cloud container

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the recording blocks of a film with the channel's ElevenLabs voice (PLAYBOOK §7.6, §17.1 decision 6).
+"""Generate the recording blocks of a film with the channel's ElevenLabs voice (PLAYBOOK §7.6, §17).
 
 Reads the fenced blocks of films/<slug>/script/blocks_performance.md (block 1 first) and writes, per block and take,
 films/<slug>/assets/vo/takes/raw/bNN_tK.mp3 plus a JSON sidecar with the exact request (voice, model, settings,
@@ -20,8 +20,8 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-VOICE_NAME = "The Mechanical Paradox"
-VOICE_ID = "q8DzlbH6OkvKn06IxgiA"  # the account's voice of that name, looked up 2026-11-04
+VOICE_NAME = "Dave - Coach, American Male"
+VOICE_ID = "wr2qZHfwPirr2yn3vP9O"  # ElevenLabs Voice Library, chosen by the owner 23 DEC 2026 (config/voice.yaml)
 MODEL_RE = re.compile(r"^eleven_v(\d+)$")  # owner 2026-11-04: Eleven v4, and always the newest Eleven vN after it
 SETTINGS = {"stability": 0.50, "similarity_boost": 0.80, "style": 0.0, "speed": 1.0, "use_speaker_boost": True}
 FORMAT = "mp3_44100_192"
@@ -71,7 +71,7 @@ def main() -> None:
     out.mkdir(parents=True, exist_ok=True)
     key = os.environ.get("ELEVENLABS_API_KEY", "")
     if not key and not a.dry_run:
-        sys.exit("ELEVENLABS_API_KEY is not set (PLAYBOOK §17.1 decision 6)")
+        sys.exit("ELEVENLABS_API_KEY is not set (PLAYBOOK §17)")
     model = latest_model(key) if key else "eleven_v4"
     print(f"model: {model}")
     spent = 0

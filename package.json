@@ -1,14 +1,14 @@
 {
-  "name": "the-mechanical-paradox",
+  "name": "the-itemized-bill",
   "private": true,
-  "description": "The Mechanical Paradox: one Remotion workspace for every film (PLAYBOOK \u00a710)",
+  "description": "The Itemized Bill: one Remotion workspace for every film (PLAYBOOK \u00a710)",
   "type": "module",
   "scripts": {
     "typecheck": "tsc --noEmit",
     "studio": "remotion studio",
     "still": "remotion still",
     "render": "remotion render",
-    "brand": "python3 scripts/brand_ts.py && python3 brand/build_logo.py"
+    "brand": "python3 scripts/brand_ts.py && python3 brand/build_art.py"
   },
   "dependencies": {
     "@fontsource-variable/archivo": "5.3.0",

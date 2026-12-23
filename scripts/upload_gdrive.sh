@@ -1,16 +1,15 @@
 #!/usr/bin/env bash
-# Upload files to the owner's Google Drive "The-Mechanical-Paradox" folder and print a view link for each.
-# Ported from Built-on-Bharat (2026-10-31; originally mkmk749278/Creator): only the default folder and headers changed.
+# Upload files to the owner's Google Drive "The-Itemized-Bill" folder and print a view link for each.
 #
 # Usage: scripts/upload_gdrive.sh [--sub <subfolder>] FILE [FILE ...]
-#   --sub taj-mahal-palace     puts the files in The-Mechanical-Paradox/<subfolder>/ (created if missing).
-#   Drive layout: The-Mechanical-Paradox/<slug>/ one folder per film, The-Mechanical-Paradox/_Channel/ for channel art (PLAYBOOK §1).
+#   --sub hoa-fees             puts the files in The-Itemized-Bill/<subfolder>/ (created if missing).
+#   Drive layout: The-Itemized-Bill/<slug>/ one folder per film, The-Itemized-Bill/_Channel/ for channel art (PLAYBOOK §1).
 #   A single DIRECTORY argument copies its files in one resumable pass (8 at a time, files already there are skipped):
 #   use it for frame sequences, where a per-file upload dies with the session's worker part-way.
 #
 # Needs the environment variable GDRIVE_RCLONE_TOKEN: the JSON line that `rclone authorize "drive"` prints
-# (already set in this environment). Optional GDRIVE_FOLDER_ID (default: the The-Mechanical-Paradox folder created
-# 2026-10-31). rclone itself is a pinned binary fetched into .cache/ on first use.
+# (already set in this environment). Optional GDRIVE_FOLDER_ID (default: the channel folder, found by id,
+# so its name does not matter). rclone itself is a pinned binary fetched into .cache/ on first use.
 # Small text files (description, SRT, review.md) can also go up through the Google Drive connector without a token;
 # the connector cannot carry video-sized files.
 set -euo pipefail

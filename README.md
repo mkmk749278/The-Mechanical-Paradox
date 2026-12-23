@@ -1,20 +1,20 @@
-# The Mechanical Paradox
+# The Itemized Bill
 
-*The engineering that shouldn't work. The invisible physics that makes it.*
+*Every charge, line by line.*
 
 ![banner](assets/brand/banner_2560x1440.jpg)
 
-Code-rendered engineering documentaries for YouTube (`@themechanicalparadox`). Every frame is built in
-[Remotion](https://www.remotion.dev/) from real geometry: the logo's three cycloidal gears really mesh (and really
-can't turn), the banner's cycloidal drive really closes on all twelve pins.
+The films, tools and rules behind the YouTube channel `@theitemizedbill`. Each film takes one bill ordinary households pay
+and follows every dollar: who gets it, which rule allows it, and what you can check on your own bill.
 
 - Rules for every session: [`CLAUDE.md`](CLAUDE.md)
-- Everything else, including the owner's blueprint: [`docs/PLAYBOOK.md`](docs/PLAYBOOK.md)
+- How-tos and the reason behind each rule: [`docs/PLAYBOOK.md`](docs/PLAYBOOK.md)
 
 ```bash
-npm ci                                                           # Remotion 4.0.534, React 19
-npx tsc --noEmit                                                 # typecheck
-npx remotion still src/index.ts ChannelSting out.jpg --frame=300 # a still
-node scripts/render_shards.mjs . ChannelSting out --scale 2/3    # a short 720p test render
-python3 brand/build_logo.py && python3 brand/build_banner.py     # rebuild the brand art
+npm ci                                                       # Remotion 4.0.534, React 19
+npx tsc --noEmit                                             # typecheck
+node scripts/stills.mjs out ChannelSting:180 EngineCheck:140 # look at the toolkit
+npm run brand                                                # rebuild tokens, logo, profile picture and banner
 ```
+
+The repo was rebuilt on 23 DEC 2026. The earlier engineering films and their code are in the history at commit `bca2ea1`.

@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
-"""Spoken-English gate for English narration. Ported from mkmk749278/Creator (2026-10-24); `--story` added for
+"""Spoken-English gate for English narration. `--story` is for
 story-style films (PLAYBOOK §7.8): a story speaks to the viewer less often than an explainer, so the "you"
 and question targets are gentler, and names (words that are always capitalised) don't count as rare words.
 
-Measures a VO the way we measured the Indian explainer channels that hold viewers (study 2026-10-20) and fails
-when the script drifts toward "read text": long sentences, no questions, no "you", no narrator, fancy words,
+Measures a VO against explainer channels that hold viewers (study 2026-10-20) and fails when the script drifts toward "read text": long sentences, no questions, no "you", no narrator, fancy words,
 foreign slang, no punch / expansion rhythm, semicolons.
 
 usage: python3 scripts/spoken_english_check.py films/<slug>/script/vo.txt --story [--min-words 1800 --max-words 3200]
@@ -18,16 +17,10 @@ import sys
 
 from wordfreq import zipf_frequency
 
-# Words everyday Indian viewers know even though they are rare in global English text.
-INDIAN_OK = {"rupee", "rupees", "lakh", "lakhs", "crore", "crores", "kirana", "chai", "salary", "emi", "upi", "qr",
-             "debited", "credited", "shopkeeper", "recharge", "aadhaar", "pan", "kyc", "atm", "otp", "metro", "auto",
-             "rickshaw", "scooty", "tiffin", "paise", "pin", "app", "apps", "paytm", "phonepe", "gpay", "bhim",
-             # Indian places and brands every viewer knows, and the film's own subject words, said and shown (2026-10-21)
-             "pune", "kerala", "odisha", "nadu", "andhra", "visakhapatnam", "bajaj", "chetak", "chetaks", "scooter",
-             "scooters", "magnet", "magnets", "earths",
-             # jet engine film subject words (2026-10-22)
-             "afterburner", "kaveri", "kilonewtons", "ghatak", "ilyushin", "compressor", "hangar", "hangars", "bengaluru",
-             "kilos", "kishore"}
+# Money words every US or UK viewer knows from their own bills, though they are rare in general English text.
+SUBJECT_OK = {"hoa", "condo", "condos", "escrow", "deductible", "copay", "premium", "premiums", "leasehold", "freeholder",
+              "subscription", "subscriptions", "mortgage", "mortgages", "refund", "refunds", "itemized", "app", "apps",
+              "atm", "pin", "autopay", "surcharge", "homeowner", "homeowners", "landlord", "insurer", "insurers"}
 # Fancy words that make narration sound like a textbook; say the plain word instead.
 FANCY = {"utilize": "use", "utilise": "use", "commence": "start", "facilitate": "help", "subsequently": "then",
          "approximately": "about", "numerous": "many", "regarding": "about", "phenomenon": "thing", "conundrum": "puzzle",
@@ -36,12 +29,13 @@ FANCY = {"utilize": "use", "utilise": "use", "commence": "start", "facilitate": 
          "however": "but", "therefore": "so", "thus": "so", "hence": "so", "moreover": "also", "furthermore": "also",
          "nevertheless": "still", "whereby": "where", "wherein": "where", "erratically": "strangely",
          "exasperating": "annoying", "initiate": "start", "remitter": "your bank", "beneficiary": "their bank",
-         "transaction": "payment", "transactions": "payments",
+         "transaction": "payment", "transactions": "payments", "remit": "pay", "expenditure": "spending",
          "delve": "look at", "harnessing": "using", "harness": "use", "imperative": "important", "testament": "proof",
          "notwithstanding": "despite", "aforementioned": "this", "consequently": "so", "promulgated": "made",
          "optimize": "speed up", "seamless": "smooth", "leverage": "use", "paradigm": "model"}
-# Phrases from the owner's blueprint (Part H): formal AI phrases and foreign slang that clash with an Indian voice.
-BANNED_PHRASES = ["in conclusion", "it is imperative", "testament to", "in accordance with", "y'all", "stoked",
+# Formal filler, tired finance-channel phrases and slang (PLAYBOOK §7.3).
+BANNED_PHRASES = ["in conclusion", "it is imperative", "testament to", "in accordance with", "y'all", "stoked", "here's the kicker", "let that sink in",
+                  "they don't want you to know", "the shocking truth", "you won't believe", "wake up", "the system is rigged",
                   "no cap", "buckle up", "fam", "touch base", "rent-free", "rent free", "ballpark", "bite the bullet",
                   "hello friends", "welcome back", "in this video", "let us understand", "smash that", "hit the bell"]
 YOU = {"you", "your", "you're", "you'll", "you've", "yours", "yourself"}
@@ -81,7 +75,7 @@ def main():
     ap.add_argument("--max-words", type=int, default=440)
     ap.add_argument("--story", action="store_true", help="story-film targets (PLAYBOOK §7.8)")
     ap.add_argument("--terms", help="a film's glossary (one term per line): technical words the film shows and "
-                                    "explains on screen, so they don't count as rare (The Mechanical Paradox, PLAYBOOK §7.3)")
+                                    "explains on screen, so they don't count as rare (PLAYBOOK §7.3)")
     a = ap.parse_args()
     min_q, min_you = (0.08, 1.0) if a.story else (0.10, 3)
     text = load(a.path)
@@ -122,7 +116,7 @@ def main():
         fails.append(f"{checks} check-ins (right? / see, / imagine / tell me …), want >= 2")
     for p in BANNED_PHRASES:
         if re.search(r"\b" + re.escape(p) + r"\b", low):
-            fails.append(f"banned phrase '{p}' (Part H)")
+            fails.append(f"banned phrase '{p}' (PLAYBOOK §7.3)")
     if ";" in text:
         fails.append("semicolon: TTS collapses it; use a full stop or a spaced dash")
     fancy = sorted({w for w in ws if w in FANCY})
@@ -138,7 +132,7 @@ def main():
     terms = set()
     if a.terms:
         terms = {t.strip().lower() for t in open(a.terms, encoding="utf-8") if t.strip() and not t.startswith("#")}
-    content = [w for w in ws if len(w) > 3 and w not in INDIAN_OK | acronyms | names | terms and not w.endswith("'s")]
+    content = [w for w in ws if len(w) > 3 and w not in SUBJECT_OK | acronyms | names | terms and not w.endswith("'s")]
     rare = sorted({w for w in content if zipf_frequency(w, "en") < 3.5})
     rare_pct = 100 * sum(w in rare for w in content) / max(1, len(content))
     if rare_pct > 4:
