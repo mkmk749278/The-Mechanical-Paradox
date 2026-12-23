@@ -327,7 +327,7 @@ fees; Where $100,000 Goes; health insurance denials. 4. Docs, brand and repo fir
 Earlier and still standing: renders on Modal only; no fixed length; polished only; the newest Eleven vN model.
 
 ### 17.2 Open
-- The three earlier films: unlist (recommended) or leave public. Reversible either way.
+- Done 23 DEC 2026: name, handle, picture, banner, description and keywords live; the three earlier films unlisted (owner).
 - Trademark search for the name: not done. YouTube handle and `theitemizedbill.com` looked free on 23 DEC 2026.
 - The commercial licence of the owner's ElevenLabs plan; Modal tokens in the environment.
 - **After three films:** compare impressions, click-through and minutes watched, then keep, adjust or stop.
@@ -335,7 +335,7 @@ Earlier and still standing: renders on Modal only; no fixed length; polished onl
 ### 17.3 The first three films
 Everything here is a **lead**. Open the record before using any of it. Demand is from `yt_demand.py`, US, 23 DEC 2026.
 
-**1. HOA fees.** Demand: 580K views in 7 months, 542K in 2 weeks, 437K in 10 days for the strongest recent long videos.
+**1. HOA fees.** (Current brief: `films/hoa-fees/brief.md`; it replaces the case lead below.) Demand: 580K views in 7 months, 542K in 2 weeks, 437K in 10 days for the strongest recent long videos.
 - Opened: Census Bureau, 2024 ACS: 21.6M of 86.6M owner households pay a condo or HOA fee; median $135 a month; 26% pay under $50;
   about 3M pay over $500 (census.gov/library/stories/2025/09/condo-hoa-fees.html).
 - Opened: Arizona A.R.S. 33-1807: foreclosure only after 18 months or $10,000 of delinquency; the board must offer a reasonable
