@@ -4,7 +4,7 @@
   {
    "block": 1,
    "start": 0.0,
-   "end": 442.389,
+   "end": 442.387,
    "startFrame": 0,
    "endFrame": 26543
   }
@@ -17,11 +17,11 @@
    "text": "Two thousand five hundred dollars a month.",
    "tagged": "Two thousand five hundred dollars a month.",
    "start": 0.0,
-   "end": 2.708,
+   "end": 2.719,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 0,
-   "endFrame": 162
+   "endFrame": 163
   },
   {
    "id": 1,
@@ -29,8 +29,8 @@
    "chapter": null,
    "text": "No, that isn't the mortgage.",
    "tagged": "No, that isn't the mortgage.",
-   "start": 3.302,
-   "end": 4.842,
+   "start": 3.299,
+   "end": 4.845,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 198,
@@ -42,8 +42,8 @@
    "chapter": null,
    "text": "It's the H.O.A. fee.",
    "tagged": "It's the H.O.A. fee.",
-   "start": 5.412,
-   "end": 6.615,
+   "start": 5.421,
+   "end": 6.617,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 325,
@@ -55,8 +55,8 @@
    "chapter": null,
    "text": "About five years ago, one resident says, it was a hundred and fifty-eight.",
    "tagged": "About five years ago, one resident says, it was a hundred and fifty-eight.",
-   "start": 7.55,
-   "end": 11.844,
+   "start": 7.552,
+   "end": 11.842,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 453,
@@ -68,8 +68,8 @@
    "chapter": null,
    "text": "There are eighty house lots in this neighborhood.",
    "tagged": "There are eighty house lots in this neighborhood.",
-   "start": 12.671,
-   "end": 14.766,
+   "start": 12.667,
+   "end": 14.771,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 760,
@@ -81,8 +81,8 @@
    "chapter": null,
    "text": "Guess how many are listed to one company?",
    "tagged": "Guess how many are listed to one company?",
-   "start": 15.381,
-   "end": 17.386,
+   "start": 15.383,
+   "end": 17.387,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 923,
@@ -94,11 +94,11 @@
    "chapter": null,
    "text": "Fifty-six.",
    "tagged": "Fifty-six.",
-   "start": 18.197,
-   "end": 19.262,
+   "start": 18.163,
+   "end": 19.274,
    "ratio": 1.0,
    "margin": 9.9,
-   "startFrame": 1092,
+   "startFrame": 1090,
    "endFrame": 1156
   },
   {
@@ -107,8 +107,8 @@
    "chapter": null,
    "text": "And there's a line in the rules that says what that company owns doesn't pay the fee.",
    "tagged": "And there's a line in the rules that says what that company owns doesn't pay the fee.",
-   "start": 20.527,
-   "end": 25.246,
+   "start": 20.528,
+   "end": 25.25,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 1232,
@@ -120,8 +120,8 @@
    "chapter": null,
    "text": "Call it an H.O.A. fee, a condo fee, or a service charge.",
    "tagged": "Call it an H.O.A. fee, a condo fee, or a service charge.",
-   "start": 26.145,
-   "end": 30.068,
+   "start": 26.143,
+   "end": 30.075,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 1569,
@@ -133,12 +133,12 @@
    "chapter": null,
    "text": "If you pay one, there's a long document behind it.",
    "tagged": "If you pay one, there's a long document behind it.",
-   "start": 30.568,
-   "end": 33.231,
+   "start": 30.564,
+   "end": 33.304,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 1834,
-   "endFrame": 1994
+   "endFrame": 1998
   },
   {
    "id": 10,
@@ -146,12 +146,12 @@
    "chapter": null,
    "text": "You may have agreed to one yourself, with a pen in one hand and the keys almost in the other.",
    "tagged": "You may have agreed to one yourself, with a pen in one hand and the keys almost in the other.",
-   "start": 33.853,
-   "end": 38.75,
+   "start": 33.852,
+   "end": 38.772,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 2031,
-   "endFrame": 2325
+   "endFrame": 2326
   },
   {
    "id": 11,
@@ -159,12 +159,12 @@
    "chapter": null,
    "text": "So we opened this one.",
    "tagged": "So we opened this one.",
-   "start": 39.638,
-   "end": 40.981,
+   "start": 39.64,
+   "end": 41.001,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 2378,
-   "endFrame": 2459
+   "endFrame": 2460
   },
   {
    "id": 12,
@@ -172,7 +172,7 @@
    "chapter": null,
    "text": "And we did the sum.",
    "tagged": "And we did the sum.",
-   "start": 41.566,
+   "start": 41.565,
    "end": 42.661,
    "ratio": 1.0,
    "margin": 9.9,
@@ -185,12 +185,12 @@
    "chapter": null,
    "text": "This is Magnolia Cove, in North Carolina.",
    "tagged": "This is Magnolia Cove, in North Carolina.",
-   "start": 43.776,
-   "end": 46.462,
+   "start": 43.773,
+   "end": 46.486,
    "ratio": 1.0,
    "margin": 9.9,
-   "startFrame": 2627,
-   "endFrame": 2788
+   "startFrame": 2626,
+   "endFrame": 2789
   },
   {
    "id": 14,
@@ -199,7 +199,7 @@
    "text": "Last summer the fee was already twelve hundred and fifty dollars.",
    "tagged": "Last summer the fee was already twelve hundred and fifty dollars.",
    "start": 47.083,
-   "end": 50.646,
+   "end": 50.648,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 2825,
@@ -211,12 +211,12 @@
    "chapter": null,
    "text": "Across the country, the middle fee is a hundred thirty-five.",
    "tagged": "Across the country, the middle fee is a hundred thirty-five.",
-   "start": 51.219,
-   "end": 54.258,
+   "start": 51.217,
+   "end": 54.355,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 3073,
-   "endFrame": 3255
+   "endFrame": 3261
   },
   {
    "id": 16,
@@ -224,11 +224,11 @@
    "chapter": null,
    "text": "Then, in October, the board sent out a number for the new year.",
    "tagged": "Then, in October, the board sent out a number for the new year.",
-   "start": 55.192,
-   "end": 58.667,
+   "start": 55.19,
+   "end": 58.675,
    "ratio": 1.0,
    "margin": 9.9,
-   "startFrame": 3312,
+   "startFrame": 3311,
    "endFrame": 3520
   },
   {
@@ -237,8 +237,8 @@
    "chapter": null,
    "text": "Seven thousand five hundred dollars, a month.",
    "tagged": "Seven thousand five hundred dollars, a month.",
-   "start": 59.257,
-   "end": 62.561,
+   "start": 59.251,
+   "end": 62.566,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 3555,
@@ -251,11 +251,11 @@
    "text": "That one didn't last.",
    "tagged": "That one didn't last.",
    "start": 63.954,
-   "end": 65.091,
+   "end": 65.093,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 3837,
-   "endFrame": 3905
+   "endFrame": 3906
   },
   {
    "id": 19,
@@ -263,8 +263,8 @@
    "chapter": null,
    "text": "At the meeting, the H.O.A. voted for two thousand five hundred instead.",
    "tagged": "At the meeting, the H.O.A. voted for two thousand five hundred instead.",
-   "start": 65.636,
-   "end": 69.652,
+   "start": 65.635,
+   "end": 69.651,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 3938,
@@ -276,8 +276,8 @@
    "chapter": null,
    "text": "We haven't seen the math behind that second number, and it may be split another way.",
    "tagged": "We haven't seen the math behind that second number, and it may be split another way.",
-   "start": 70.269,
-   "end": 74.354,
+   "start": 70.27,
+   "end": 74.353,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 4216,
@@ -289,12 +289,12 @@
    "chapter": null,
    "text": "But the board did explain the first one, and it shows you how a fee like this gets built.",
    "tagged": "But the board did explain the first one, and it shows you how a fee like this gets built.",
-   "start": 74.929,
-   "end": 79.592,
+   "start": 74.932,
+   "end": 79.589,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 4496,
-   "endFrame": 4776
+   "endFrame": 4775
   },
   {
    "id": 22,
@@ -302,8 +302,8 @@
    "chapter": null,
    "text": "It's just two figures.",
    "tagged": "It's just two figures.",
-   "start": 80.398,
-   "end": 81.804,
+   "start": 80.397,
+   "end": 81.805,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 4824,
@@ -315,12 +315,12 @@
    "chapter": null,
    "text": "The total to collect from owners, two million, seventy thousand dollars.",
    "tagged": "The total to collect from owners, two million, seventy thousand dollars.",
-   "start": 82.362,
-   "end": 86.278,
+   "start": 82.366,
+   "end": 86.271,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 4942,
-   "endFrame": 5177
+   "endFrame": 5176
   },
   {
    "id": 24,
@@ -341,8 +341,8 @@
    "chapter": null,
    "text": "So put one over the other.",
    "tagged": "So put one over the other.",
-   "start": 90.701,
-   "end": 92.25,
+   "start": 90.7,
+   "end": 92.256,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 5442,
@@ -354,8 +354,8 @@
    "chapter": null,
    "text": "What do you get?",
    "tagged": "What do you get?",
-   "start": 92.784,
-   "end": 93.316,
+   "start": 92.78,
+   "end": 93.312,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 5567,
@@ -367,12 +367,12 @@
    "chapter": null,
    "text": "Twenty-three.",
    "tagged": "Twenty-three.",
-   "start": 94.16,
-   "end": 94.882,
+   "start": 94.165,
+   "end": 94.903,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 5650,
-   "endFrame": 5693
+   "endFrame": 5694
   },
   {
    "id": 28,
@@ -380,8 +380,8 @@
    "chapter": null,
    "text": "But there are eighty house lots.",
    "tagged": "But there are eighty house lots.",
-   "start": 96.511,
-   "end": 98.122,
+   "start": 96.509,
+   "end": 98.114,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 5791,
@@ -393,7 +393,7 @@
    "chapter": null,
    "text": "So where are the other fifty-seven?",
    "tagged": "So where are the other fifty-seven?",
-   "start": 98.569,
+   "start": 98.573,
    "end": 100.284,
    "ratio": 1.0,
    "margin": 9.9,
@@ -407,7 +407,7 @@
    "text": "We haven't seen the board's own list.",
    "tagged": "We haven't seen the board's own list.",
    "start": 101.14,
-   "end": 103.015,
+   "end": 103.012,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 6068,
@@ -419,12 +419,12 @@
    "chapter": null,
    "text": "So we went to the county's property records, and we counted.",
    "tagged": "So we went to the county's property records, and we counted.",
-   "start": 103.472,
-   "end": 106.613,
+   "start": 103.476,
+   "end": 106.686,
    "ratio": 1.0,
    "margin": 9.9,
-   "startFrame": 6208,
-   "endFrame": 6397
+   "startFrame": 6209,
+   "endFrame": 6401
   },
   {
    "id": 32,
@@ -432,7 +432,7 @@
    "chapter": null,
    "text": "One lot is listed to the association.",
    "tagged": "One lot is listed to the association.",
-   "start": 107.267,
+   "start": 107.263,
    "end": 109.391,
    "ratio": 1.0,
    "margin": 9.9,
@@ -445,12 +445,12 @@
    "chapter": null,
    "text": "Twenty-three belong to everybody else.",
    "tagged": "Twenty-three belong to everybody else.",
-   "start": 110.002,
-   "end": 112.226,
+   "start": 110.005,
+   "end": 112.224,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 6600,
-   "endFrame": 6734
+   "endFrame": 6733
   },
   {
    "id": 34,
@@ -458,8 +458,8 @@
    "chapter": null,
    "text": "And fifty-six are listed to the developer's company.",
    "tagged": "And fifty-six are listed to the developer's company.",
-   "start": 113.003,
-   "end": 115.796,
+   "start": 113.002,
+   "end": 115.804,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 6780,
@@ -471,7 +471,7 @@
    "chapter": null,
    "text": "Now here's the line.",
    "tagged": "Now here's the line.",
-   "start": 117.452,
+   "start": 117.451,
    "end": 118.724,
    "ratio": 1.0,
    "margin": 9.9,
@@ -485,7 +485,7 @@
    "text": "It's a short list of property that doesn't pay.",
    "tagged": "It's a short list of property that doesn't pay.",
    "start": 119.348,
-   "end": 121.801,
+   "end": 121.796,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 7161,
@@ -497,8 +497,8 @@
    "chapter": null,
    "text": "The common areas.",
    "tagged": "The common areas.",
-   "start": 122.439,
-   "end": 123.503,
+   "start": 122.431,
+   "end": 123.508,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 7346,
@@ -510,8 +510,8 @@
    "chapter": null,
    "text": "Makes sense, right?",
    "tagged": "Makes sense, right?",
-   "start": 124.052,
-   "end": 124.817,
+   "start": 124.048,
+   "end": 124.816,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 7443,
@@ -523,12 +523,12 @@
    "chapter": null,
    "text": "Anything handed over to the government or a utility.",
    "tagged": "Anything handed over to the government or a utility.",
-   "start": 125.513,
-   "end": 128.09,
+   "start": 125.512,
+   "end": 128.093,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 7531,
-   "endFrame": 7685
+   "endFrame": 7686
   },
   {
    "id": 40,
@@ -536,12 +536,12 @@
    "chapter": null,
    "text": "And then, any and all property owned by the declarant.",
    "tagged": "And then, any and all property owned by the declarant.",
-   "start": 128.693,
-   "end": 132.072,
+   "start": 128.691,
+   "end": 132.077,
    "ratio": 1.0,
    "margin": 9.9,
-   "startFrame": 7722,
-   "endFrame": 7924
+   "startFrame": 7721,
+   "endFrame": 7925
   },
   {
    "id": 41,
@@ -549,8 +549,8 @@
    "chapter": null,
    "text": "The declarant is the developer.",
    "tagged": "The declarant is the developer.",
-   "start": 132.903,
-   "end": 134.347,
+   "start": 132.904,
+   "end": 134.345,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 7974,
@@ -562,11 +562,11 @@
    "chapter": null,
    "text": "As we read it, that covers all fifty-six.",
    "tagged": "As we read it, that covers all fifty-six.",
-   "start": 134.957,
-   "end": 137.823,
+   "start": 134.959,
+   "end": 137.822,
    "ratio": 1.0,
    "margin": 9.9,
-   "startFrame": 8097,
+   "startFrame": 8098,
    "endFrame": 8269
   },
   {
@@ -575,12 +575,12 @@
    "chapter": null,
    "text": "There's a second line, too.",
    "tagged": "There's a second line, too.",
-   "start": 138.685,
-   "end": 139.882,
+   "start": 138.684,
+   "end": 139.924,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 8321,
-   "endFrame": 8393
+   "endFrame": 8395
   },
   {
    "id": 44,
@@ -588,11 +588,11 @@
    "chapter": null,
    "text": "A house doesn't owe the fee until somebody first lives in it.",
    "tagged": "A house doesn't owe the fee until somebody first lives in it.",
-   "start": 140.528,
-   "end": 143.728,
+   "start": 140.522,
+   "end": 143.731,
    "ratio": 1.0,
    "margin": 9.9,
-   "startFrame": 8432,
+   "startFrame": 8431,
    "endFrame": 8624
   },
   {
@@ -601,12 +601,12 @@
    "chapter": null,
    "text": "So some of those lots might not pay for that reason either.",
    "tagged": "So some of those lots might not pay for that reason either.",
-   "start": 144.287,
-   "end": 147.258,
+   "start": 144.284,
+   "end": 147.282,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 8657,
-   "endFrame": 8835
+   "endFrame": 8837
   },
   {
    "id": 46,
@@ -614,11 +614,11 @@
    "chapter": null,
    "text": "And hold on, because this part matters.",
    "tagged": "And hold on, because this part matters.",
-   "start": 148.176,
-   "end": 150.468,
+   "start": 148.156,
+   "end": 150.462,
    "ratio": 1.0,
    "margin": 9.9,
-   "startFrame": 8891,
+   "startFrame": 8889,
    "endFrame": 9028
   },
   {
@@ -627,12 +627,12 @@
    "chapter": null,
    "text": "Not paying the fee isn't the same as paying nothing.",
    "tagged": "Not paying the fee isn't the same as paying nothing.",
-   "start": 151.04,
-   "end": 154.018,
+   "start": 151.036,
+   "end": 154.057,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 9062,
-   "endFrame": 9241
+   "endFrame": 9243
   },
   {
    "id": 48,
@@ -640,11 +640,11 @@
    "chapter": null,
    "text": "In June, the association's lawyer told a local news station that the developer had paid the costs for years.",
    "tagged": "In June, the association's lawyer told a local news station that the developer had paid the costs for years.",
-   "start": 154.659,
-   "end": 160.793,
+   "start": 154.648,
+   "end": 160.795,
    "ratio": 1.0,
    "margin": 9.9,
-   "startFrame": 9280,
+   "startFrame": 9279,
    "endFrame": 9648
   },
   {
@@ -653,12 +653,12 @@
    "chapter": null,
    "text": "He said that's because so many owners weren't paying.",
    "tagged": "He said that's because so many owners weren't paying.",
-   "start": 161.357,
-   "end": 164.163,
+   "start": 161.358,
+   "end": 164.179,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 9681,
-   "endFrame": 9850
+   "endFrame": 9851
   },
   {
    "id": 50,
@@ -666,8 +666,8 @@
    "chapter": null,
    "text": "The report gives no figure, and we haven't seen the full budget.",
    "tagged": "The report gives no figure, and we haven't seen the full budget.",
-   "start": 164.815,
-   "end": 167.951,
+   "start": 164.813,
+   "end": 167.953,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 9889,
@@ -679,11 +679,11 @@
    "chapter": null,
    "text": "And we found no ruling that this exemption breaks a rule.",
    "tagged": "And we found no ruling that this exemption breaks a rule.",
-   "start": 168.525,
-   "end": 171.696,
+   "start": 168.504,
+   "end": 171.702,
    "ratio": 1.0,
    "margin": 9.9,
-   "startFrame": 10112,
+   "startFrame": 10110,
    "endFrame": 10302
   },
   {
@@ -692,8 +692,8 @@
    "chapter": null,
    "text": "So what would that do to your bill?",
    "tagged": "So what would that do to your bill?",
-   "start": 172.709,
-   "end": 174.354,
+   "start": 172.71,
+   "end": 174.353,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 10363,
@@ -705,8 +705,8 @@
    "chapter": null,
    "text": "Take that first total.",
    "tagged": "Take that first total.",
-   "start": 174.895,
-   "end": 176.027,
+   "start": 174.898,
+   "end": 176.029,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 10494,
@@ -718,8 +718,8 @@
    "chapter": null,
    "text": "Spread it over all eighty lots, and it's about twenty-one hundred and fifty a month each.",
    "tagged": "Spread it over all eighty lots, and it's about twenty-one hundred and fifty a month each.",
-   "start": 176.467,
-   "end": 181.368,
+   "start": 176.474,
+   "end": 181.369,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 10588,
@@ -731,12 +731,12 @@
    "chapter": null,
    "text": "You'd still stare at that bill.",
    "tagged": "You'd still stare at that bill.",
-   "start": 181.805,
-   "end": 183.343,
+   "start": 181.798,
+   "end": 183.381,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 10908,
-   "endFrame": 11001
+   "endFrame": 11003
   },
   {
    "id": 56,
@@ -744,8 +744,8 @@
    "chapter": null,
    "text": "Spread it over twenty-three, and it's seventy-five hundred.",
    "tagged": "Spread it over twenty-three, and it's seventy-five hundred.",
-   "start": 183.801,
-   "end": 186.813,
+   "start": 183.798,
+   "end": 186.812,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 11028,
@@ -757,11 +757,11 @@
    "chapter": null,
    "text": "Same total.",
    "tagged": "Same total.",
-   "start": 188.012,
-   "end": 188.735,
+   "start": 188.003,
+   "end": 188.737,
    "ratio": 1.0,
    "margin": 9.9,
-   "startFrame": 11281,
+   "startFrame": 11280,
    "endFrame": 11324
   },
   {
@@ -770,12 +770,12 @@
    "chapter": null,
    "text": "In our sum, all you've changed is the number at the bottom.",
    "tagged": "In our sum, all you've changed is the number at the bottom.",
-   "start": 189.25,
-   "end": 192.336,
+   "start": 189.253,
+   "end": 192.374,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 11355,
-   "endFrame": 11540
+   "endFrame": 11542
   },
   {
    "id": 59,
@@ -783,8 +783,8 @@
    "chapter": null,
    "text": "But why is the total so big in the first place?",
    "tagged": "But why is the total so big in the first place?",
-   "start": 193.382,
-   "end": 195.871,
+   "start": 193.381,
+   "end": 195.869,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 11603,
@@ -797,7 +797,7 @@
    "text": "The board has explained that, and you should hear it properly.",
    "tagged": "The board has explained that, and you should hear it properly.",
    "start": 196.493,
-   "end": 199.169,
+   "end": 199.165,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 11790,
@@ -809,8 +809,8 @@
    "chapter": null,
    "text": "The association says more than twenty owners sued it, and that it didn't start that fight.",
    "tagged": "The association says more than twenty owners sued it, and that it didn't start that fight.",
-   "start": 199.883,
-   "end": 204.286,
+   "start": 199.882,
+   "end": 204.285,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 11993,
@@ -822,8 +822,8 @@
    "chapter": null,
    "text": "Reports say the owners sued over promises they felt weren't kept, and not being told enough about the money.",
    "tagged": "Reports say the owners sued over promises they felt weren't kept, and not being told enough about the money.",
-   "start": 204.774,
-   "end": 210.215,
+   "start": 204.775,
+   "end": 210.221,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 12286,
@@ -835,12 +835,12 @@
    "chapter": null,
    "text": "The association says none of their claims ever reached a jury.",
    "tagged": "The association says none of their claims ever reached a jury.",
-   "start": 210.75,
-   "end": 214.036,
+   "start": 210.749,
+   "end": 214.078,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 12645,
-   "endFrame": 12842
+   "endFrame": 12845
   },
   {
    "id": 64,
@@ -848,11 +848,11 @@
    "chapter": null,
    "text": "They were dropped, it says, or dismissed.",
    "tagged": "They were dropped, it says, or dismissed.",
-   "start": 214.564,
-   "end": 216.9,
+   "start": 214.553,
+   "end": 216.896,
    "ratio": 1.0,
    "margin": 9.9,
-   "startFrame": 12874,
+   "startFrame": 12873,
    "endFrame": 13014
   },
   {
@@ -861,12 +861,12 @@
    "chapter": null,
    "text": "Then two board members brought claims of their own, and a jury, it says, found against some of those owners for defamation.",
    "tagged": "Then two board members brought claims of their own, and a jury, it says, found against some of those owners for defamation.",
-   "start": 217.353,
-   "end": 223.76,
+   "start": 217.351,
+   "end": 223.791,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 13041,
-   "endFrame": 13426
+   "endFrame": 13427
   },
   {
    "id": 66,
@@ -874,12 +874,12 @@
    "chapter": null,
    "text": "Another trial is set for twenty twenty-seven, it says, only to decide the amount of some of the damages.",
    "tagged": "Another trial is set for twenty twenty-seven, it says, only to decide the amount of some of the damages.",
-   "start": 224.38,
-   "end": 229.789,
+   "start": 224.377,
+   "end": 229.798,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 13463,
-   "endFrame": 13787
+   "endFrame": 13788
   },
   {
    "id": 67,
@@ -887,12 +887,12 @@
    "chapter": null,
    "text": "So there were lawyers to pay.",
    "tagged": "So there were lawyers to pay.",
-   "start": 230.574,
-   "end": 232.042,
+   "start": 230.561,
+   "end": 232.021,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 13834,
-   "endFrame": 13923
+   "endFrame": 13921
   },
   {
    "id": 68,
@@ -900,8 +900,8 @@
    "chapter": null,
    "text": "In that first budget, the site Realtor dot com reported, over half of the money was to pay for lawyers.",
    "tagged": "In that first budget, the site Realtor dot com reported, over half of the money was to pay for lawyers.",
-   "start": 232.545,
-   "end": 238.165,
+   "start": 232.543,
+   "end": 238.175,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 13953,
@@ -914,7 +914,7 @@
    "text": "For the landscaping?",
    "tagged": "For the landscaping?",
    "start": 238.664,
-   "end": 239.562,
+   "end": 239.57,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 14320,
@@ -926,12 +926,12 @@
    "chapter": null,
    "text": "Less than a tenth.",
    "tagged": "Less than a tenth.",
-   "start": 240.224,
-   "end": 241.19,
+   "start": 240.194,
+   "end": 241.159,
    "ratio": 1.0,
    "margin": 9.9,
-   "startFrame": 14413,
-   "endFrame": 14471
+   "startFrame": 14412,
+   "endFrame": 14470
   },
   {
    "id": 71,
@@ -939,12 +939,12 @@
    "chapter": null,
    "text": "And the association says most lots are behind on their fees, so the owners who do pay are carrying the cost.",
    "tagged": "And the association says most lots are behind on their fees, so the owners who do pay are carrying the cost.",
-   "start": 241.678,
-   "end": 247.694,
+   "start": 241.68,
+   "end": 247.691,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 14501,
-   "endFrame": 14862
+   "endFrame": 14861
   },
   {
    "id": 72,
@@ -952,8 +952,8 @@
    "chapter": null,
    "text": "Some owners point to something else.",
    "tagged": "Some owners point to something else.",
-   "start": 248.405,
-   "end": 250.182,
+   "start": 248.403,
+   "end": 250.179,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 14904,
@@ -965,12 +965,12 @@
    "chapter": null,
    "text": "They told the same news station that the developer runs the board.",
    "tagged": "They told the same news station that the developer runs the board.",
-   "start": 250.619,
-   "end": 253.956,
+   "start": 250.624,
+   "end": 253.929,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 15037,
-   "endFrame": 15237
+   "endFrame": 15236
   },
   {
    "id": 74,
@@ -978,12 +978,12 @@
    "chapter": null,
    "text": "They said they can't afford the fee, and with a fee like that, they can't sell either.",
    "tagged": "They said they can't afford the fee, and with a fee like that, they can't sell either.",
-   "start": 254.419,
-   "end": 258.611,
+   "start": 254.421,
+   "end": 258.639,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 15265,
-   "endFrame": 15517
+   "endFrame": 15518
   },
   {
    "id": 75,
@@ -991,12 +991,12 @@
    "chapter": null,
    "text": "You'd think your rules would have a limit, wouldn't you?",
    "tagged": "You'd think your rules would have a limit, wouldn't you?",
-   "start": 259.611,
-   "end": 261.835,
+   "start": 259.595,
+   "end": 261.849,
    "ratio": 1.0,
    "margin": 9.9,
-   "startFrame": 15577,
-   "endFrame": 15710
+   "startFrame": 15576,
+   "endFrame": 15711
   },
   {
    "id": 76,
@@ -1005,11 +1005,11 @@
    "text": "And there is one.",
    "tagged": "And there is one.",
    "start": 262.489,
-   "end": 263.138,
+   "end": 263.121,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 15749,
-   "endFrame": 15788
+   "endFrame": 15787
   },
   {
    "id": 77,
@@ -1017,12 +1017,12 @@
    "chapter": null,
    "text": "Twenty percent a year, in writing.",
    "tagged": "Twenty percent a year, in writing.",
-   "start": 263.663,
-   "end": 265.597,
+   "start": 263.65,
+   "end": 265.577,
    "ratio": 1.0,
    "margin": 9.9,
-   "startFrame": 15820,
-   "endFrame": 15936
+   "startFrame": 15819,
+   "endFrame": 15935
   },
   {
    "id": 78,
@@ -1030,8 +1030,8 @@
    "chapter": null,
    "text": "On twelve hundred and fifty, that's fifteen hundred at most.",
    "tagged": "On twelve hundred and fifty, that's fifteen hundred at most.",
-   "start": 266.122,
-   "end": 269.336,
+   "start": 266.117,
+   "end": 269.34,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 15967,
@@ -1043,8 +1043,8 @@
    "chapter": null,
    "text": "So where did the limit go?",
    "tagged": "So where did the limit go?",
-   "start": 269.812,
-   "end": 271.188,
+   "start": 269.822,
+   "end": 271.187,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 16189,
@@ -1056,12 +1056,12 @@
    "chapter": null,
    "text": "Here's how that sentence starts, in the rules on file with the county.",
    "tagged": "Here's how that sentence starts, in the rules on file with the county.",
-   "start": 272.048,
-   "end": 275.304,
+   "start": 272.044,
+   "end": 275.341,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 16323,
-   "endFrame": 16518
+   "endFrame": 16520
   },
   {
    "id": 81,
@@ -1069,8 +1069,8 @@
    "chapter": null,
    "text": "After the declarant control period terminates.",
    "tagged": "After the declarant control period terminates.",
-   "start": 275.835,
-   "end": 278.531,
+   "start": 275.829,
+   "end": 278.533,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 16550,
@@ -1082,8 +1082,8 @@
    "chapter": null,
    "text": "After.",
    "tagged": "After.",
-   "start": 279.231,
-   "end": 279.682,
+   "start": 279.233,
+   "end": 279.681,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 16754,
@@ -1095,8 +1095,8 @@
    "chapter": null,
    "text": "So as long as the developer is in control, the limit is asleep.",
    "tagged": "So as long as the developer is in control, the limit is asleep.",
-   "start": 280.61,
-   "end": 284.307,
+   "start": 280.614,
+   "end": 284.303,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 16837,
@@ -1108,7 +1108,7 @@
    "chapter": null,
    "text": "And when does that end?",
    "tagged": "And when does that end?",
-   "start": 285.054,
+   "start": 285.052,
    "end": 286.029,
    "ratio": 1.0,
    "margin": 9.9,
@@ -1121,7 +1121,7 @@
    "chapter": null,
    "text": "Not until the developer has let go of every piece of the land, no matter how small.",
    "tagged": "Not until the developer has let go of every piece of the land, no matter how small.",
-   "start": 286.667,
+   "start": 286.665,
    "end": 291.21,
    "ratio": 1.0,
    "margin": 9.9,
@@ -1134,12 +1134,12 @@
    "chapter": null,
    "text": "One lot is enough.",
    "tagged": "One lot is enough.",
-   "start": 291.722,
-   "end": 292.948,
+   "start": 291.72,
+   "end": 292.934,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 17503,
-   "endFrame": 17577
+   "endFrame": 17576
   },
   {
    "id": 87,
@@ -1147,8 +1147,8 @@
    "chapter": null,
    "text": "Okay, so you get your neighbors together, and you all vote it down.",
    "tagged": "Okay, so you get your neighbors together, and you all vote it down.",
-   "start": 294.169,
-   "end": 297.434,
+   "start": 294.166,
+   "end": 297.436,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 17650,
@@ -1160,8 +1160,8 @@
    "chapter": null,
    "text": "You can do that, right?",
    "tagged": "You can do that, right?",
-   "start": 297.957,
-   "end": 298.902,
+   "start": 297.955,
+   "end": 298.907,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 17877,
@@ -1173,8 +1173,8 @@
    "chapter": null,
    "text": "Under this state's law for planned neighborhoods, a budget doesn't need a yes.",
    "tagged": "Under this state's law for planned neighborhoods, a budget doesn't need a yes.",
-   "start": 299.67,
-   "end": 303.814,
+   "start": 299.671,
+   "end": 303.818,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 17980,
@@ -1186,8 +1186,8 @@
    "chapter": null,
    "text": "It passes unless a majority of all the lot owners reject it.",
    "tagged": "It passes unless a majority of all the lot owners reject it.",
-   "start": 304.246,
-   "end": 307.732,
+   "start": 304.247,
+   "end": 307.736,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 18255,
@@ -1199,8 +1199,8 @@
    "chapter": null,
    "text": "Not just the people in the room.",
    "tagged": "Not just the people in the room.",
-   "start": 308.207,
-   "end": 309.484,
+   "start": 308.206,
+   "end": 309.487,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 18492,
@@ -1212,12 +1212,12 @@
    "chapter": null,
    "text": "So if you stay home, your empty chair has just helped it through.",
    "tagged": "So if you stay home, your empty chair has just helped it through.",
-   "start": 310.037,
-   "end": 313.689,
+   "start": 310.042,
+   "end": 313.712,
    "ratio": 1.0,
    "margin": 9.9,
-   "startFrame": 18602,
-   "endFrame": 18821
+   "startFrame": 18603,
+   "endFrame": 18823
   },
   {
    "id": 93,
@@ -1225,11 +1225,11 @@
    "chapter": null,
    "text": "So is that exemption always a bad sign for you?",
    "tagged": "So is that exemption always a bad sign for you?",
-   "start": 314.731,
-   "end": 317.393,
+   "start": 314.722,
+   "end": 317.395,
    "ratio": 1.0,
    "margin": 9.9,
-   "startFrame": 18884,
+   "startFrame": 18883,
    "endFrame": 19044
   },
   {
@@ -1238,8 +1238,8 @@
    "chapter": null,
    "text": "No, and you should hear why.",
    "tagged": "No, and you should hear why.",
-   "start": 318.033,
-   "end": 319.571,
+   "start": 318.032,
+   "end": 319.564,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 19082,
@@ -1251,12 +1251,12 @@
    "chapter": null,
    "text": "When a neighborhood is new, somebody has to build it before there's anyone to share the cost.",
    "tagged": "When a neighborhood is new, somebody has to build it before there's anyone to share the cost.",
-   "start": 320.071,
-   "end": 324.474,
+   "start": 320.073,
+   "end": 324.484,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 19204,
-   "endFrame": 19468
+   "endFrame": 19469
   },
   {
    "id": 96,
@@ -1264,12 +1264,12 @@
    "chapter": null,
    "text": "Florida has it written into state law.",
    "tagged": "Florida has it written into state law.",
-   "start": 324.949,
-   "end": 326.973,
+   "start": 324.944,
+   "end": 326.981,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 19497,
-   "endFrame": 19618
+   "endFrame": 19619
   },
   {
    "id": 97,
@@ -1277,8 +1277,8 @@
    "chapter": null,
    "text": "But look at the string Florida attaches.",
    "tagged": "But look at the string Florida attaches.",
-   "start": 327.689,
-   "end": 329.943,
+   "start": 327.688,
+   "end": 329.946,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 19661,
@@ -1290,11 +1290,11 @@
    "chapter": null,
    "text": "There, a developer can skip its share if it has promised to cover whatever the budget comes up short.",
    "tagged": "There, a developer can skip its share if it has promised to cover whatever the budget comes up short.",
-   "start": 330.412,
-   "end": 335.814,
+   "start": 330.408,
+   "end": 335.816,
    "ratio": 1.0,
    "margin": 9.9,
-   "startFrame": 19825,
+   "startFrame": 19824,
    "endFrame": 20149
   },
   {
@@ -1303,12 +1303,12 @@
    "chapter": null,
    "text": "Here, the rules say the developer may cover a gap, even as a loan.",
    "tagged": "Here, the rules say the developer may cover a gap, even as a loan.",
-   "start": 336.421,
-   "end": 340.639,
+   "start": 336.419,
+   "end": 340.663,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 20185,
-   "endFrame": 20438
+   "endFrame": 20440
   },
   {
    "id": 100,
@@ -1316,12 +1316,12 @@
    "chapter": null,
    "text": "But it doesn't have to.",
    "tagged": "But it doesn't have to.",
-   "start": 341.288,
-   "end": 342.234,
+   "start": 341.285,
+   "end": 342.265,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 20477,
-   "endFrame": 20534
+   "endFrame": 20536
   },
   {
    "id": 101,
@@ -1329,12 +1329,12 @@
    "chapter": null,
    "text": "And in California?",
    "tagged": "And in California?",
-   "start": 343.129,
-   "end": 344.012,
+   "start": 343.124,
+   "end": 344.029,
    "ratio": 1.0,
    "margin": 9.9,
-   "startFrame": 20588,
-   "endFrame": 20641
+   "startFrame": 20587,
+   "endFrame": 20642
   },
   {
    "id": 102,
@@ -1342,8 +1342,8 @@
    "chapter": null,
    "text": "The state's rules for new developments count the developer as one more owner.",
    "tagged": "The state's rules for new developments count the developer as one more owner.",
-   "start": 344.722,
-   "end": 348.726,
+   "start": 344.72,
+   "end": 348.728,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 20683,
@@ -1356,7 +1356,7 @@
    "text": "With a few exceptions, it pays on the lots it still holds, just like you pay on yours.",
    "tagged": "With a few exceptions, it pays on the lots it still holds, just like you pay on yours.",
    "start": 349.323,
-   "end": 354.02,
+   "end": 354.024,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 20959,
@@ -1368,11 +1368,11 @@
    "chapter": null,
    "text": "And your state?",
    "tagged": "And your state?",
-   "start": 354.849,
-   "end": 355.459,
+   "start": 354.835,
+   "end": 355.473,
    "ratio": 1.0,
    "margin": 9.9,
-   "startFrame": 21291,
+   "startFrame": 21290,
    "endFrame": 21328
   },
   {
@@ -1382,7 +1382,7 @@
    "text": "In Arizona, going up more than twenty percent in a year takes a yes from most of the members.",
    "tagged": "In Arizona, going up more than twenty percent in a year takes a yes from most of the members.",
    "start": 356.273,
-   "end": 361.386,
+   "end": 361.388,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 21376,
@@ -1395,7 +1395,7 @@
    "text": "An actual yes.",
    "tagged": "An actual yes.",
    "start": 361.949,
-   "end": 363.142,
+   "end": 363.148,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 21717,
@@ -1408,7 +1408,7 @@
    "text": "California has a limit like that, too, with an easier vote.",
    "tagged": "California has a limit like that, too, with an easier vote.",
    "start": 363.762,
-   "end": 366.779,
+   "end": 366.777,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 21826,
@@ -1420,12 +1420,12 @@
    "chapter": null,
    "text": "Yours may be different, and so may your own document.",
    "tagged": "Yours may be different, and so may your own document.",
-   "start": 367.468,
-   "end": 370.224,
+   "start": 367.466,
+   "end": 370.297,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 22048,
-   "endFrame": 22213
+   "endFrame": 22218
   },
   {
    "id": 109,
@@ -1434,11 +1434,11 @@
    "text": "And the association says this isn't forever.",
    "tagged": "And the association says this isn't forever.",
    "start": 371.157,
-   "end": 373.513,
+   "end": 373.538,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 22269,
-   "endFrame": 22411
+   "endFrame": 22412
   },
   {
    "id": 110,
@@ -1446,7 +1446,7 @@
    "chapter": null,
    "text": "When the court cases stop costing money, and the late accounts are paid, it says the fee can come down.",
    "tagged": "When the court cases stop costing money, and the late accounts are paid, it says the fee can come down.",
-   "start": 374.147,
+   "start": 374.146,
    "end": 379.231,
    "ratio": 1.0,
    "margin": 9.9,
@@ -1459,12 +1459,12 @@
    "chapter": null,
    "text": "So before you sign for a house with a fee, or tonight, if you already have one, open your long document.",
    "tagged": "So before you sign for a house with a fee, or tonight, if you already have one, open your long document.",
-   "start": 380.345,
-   "end": 386.447,
+   "start": 380.34,
+   "end": 386.552,
    "ratio": 1.0,
    "margin": 9.9,
-   "startFrame": 22821,
-   "endFrame": 23187
+   "startFrame": 22820,
+   "endFrame": 23193
   },
   {
    "id": 112,
@@ -1472,7 +1472,7 @@
    "chapter": null,
    "text": "You don't have to read the whole thing.",
    "tagged": "You don't have to read the whole thing.",
-   "start": 387.162,
+   "start": 387.159,
    "end": 388.37,
    "ratio": 1.0,
    "margin": 9.9,
@@ -1485,12 +1485,12 @@
    "chapter": null,
    "text": "Just search it for three words, and you'll know what to ask.",
    "tagged": "Just search it for three words, and you'll know what to ask.",
-   "start": 388.89,
-   "end": 391.646,
+   "start": 388.888,
+   "end": 391.593,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 23333,
-   "endFrame": 23499
+   "endFrame": 23496
   },
   {
    "id": 114,
@@ -1499,7 +1499,7 @@
    "text": "If yours is a scan, ask for a copy you can search.",
    "tagged": "If yours is a scan, ask for a copy you can search.",
    "start": 392.277,
-   "end": 395.285,
+   "end": 395.281,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 23537,
@@ -1511,12 +1511,12 @@
    "chapter": null,
    "text": "The first is declarant.",
    "tagged": "The first is declarant.",
-   "start": 396.146,
-   "end": 397.658,
+   "start": 396.141,
+   "end": 397.659,
    "ratio": 1.0,
    "margin": 9.9,
-   "startFrame": 23769,
-   "endFrame": 23859
+   "startFrame": 23768,
+   "endFrame": 23860
   },
   {
    "id": 116,
@@ -1524,8 +1524,8 @@
    "chapter": null,
    "text": "Some documents just say developer.",
    "tagged": "Some documents just say developer.",
-   "start": 398.301,
-   "end": 400.213,
+   "start": 398.297,
+   "end": 400.215,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 23898,
@@ -1537,7 +1537,7 @@
    "chapter": null,
    "text": "That tells you who's in control, and until when.",
    "tagged": "That tells you who's in control, and until when.",
-   "start": 400.817,
+   "start": 400.812,
    "end": 403.313,
    "ratio": 1.0,
    "margin": 9.9,
@@ -1550,8 +1550,8 @@
    "chapter": null,
    "text": "The second is exempt.",
    "tagged": "The second is exempt.",
-   "start": 404.214,
-   "end": 405.836,
+   "start": 404.218,
+   "end": 405.833,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 24253,
@@ -1577,7 +1577,7 @@
    "text": "And the third is increase.",
    "tagged": "And the third is increase.",
    "start": 408.835,
-   "end": 410.581,
+   "end": 410.579,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 24530,
@@ -1589,7 +1589,7 @@
    "chapter": null,
    "text": "That tells you if there's a limit, and whether it has started yet.",
    "tagged": "That tells you if there's a limit, and whether it has started yet.",
-   "start": 411.139,
+   "start": 411.14,
    "end": 414.112,
    "ratio": 1.0,
    "margin": 9.9,
@@ -1602,8 +1602,8 @@
    "chapter": null,
    "text": "If you're in the U.K., your lease will use other words.",
    "tagged": "If you're in the U.K., your lease will use other words.",
-   "start": 414.969,
-   "end": 417.646,
+   "start": 414.967,
+   "end": 417.647,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 24898,
@@ -1615,12 +1615,12 @@
    "chapter": null,
    "text": "But the last question is worth asking anywhere.",
    "tagged": "But the last question is worth asking anywhere.",
-   "start": 418.225,
-   "end": 420.686,
+   "start": 418.223,
+   "end": 420.709,
    "ratio": 1.0,
    "margin": 9.9,
-   "startFrame": 25094,
-   "endFrame": 25241
+   "startFrame": 25093,
+   "endFrame": 25243
   },
   {
    "id": 124,
@@ -1628,12 +1628,12 @@
    "chapter": null,
    "text": "How many homes is this bill divided by, and is it split equally?",
    "tagged": "How many homes is this bill divided by, and is it split equally?",
-   "start": 421.328,
-   "end": 425.128,
+   "start": 421.327,
+   "end": 425.159,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 25280,
-   "endFrame": 25508
+   "endFrame": 25510
   },
   {
    "id": 125,
@@ -1641,8 +1641,8 @@
    "chapter": null,
    "text": "Because everybody looks at the top of that sum.",
    "tagged": "Because everybody looks at the top of that sum.",
-   "start": 426.204,
-   "end": 428.565,
+   "start": 426.201,
+   "end": 428.567,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 25572,
@@ -1654,12 +1654,12 @@
    "chapter": null,
    "text": "The lawyers, the roof, the grass.",
    "tagged": "The lawyers, the roof, the grass.",
-   "start": 429.167,
-   "end": 431.323,
+   "start": 429.157,
+   "end": 431.328,
    "ratio": 1.0,
    "margin": 9.9,
-   "startFrame": 25750,
-   "endFrame": 25879
+   "startFrame": 25749,
+   "endFrame": 25880
   },
   {
    "id": 127,
@@ -1668,7 +1668,7 @@
    "text": "But look at the bottom, too.",
    "tagged": "But look at the bottom, too.",
    "start": 431.932,
-   "end": 433.134,
+   "end": 433.131,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 25916,
@@ -1680,12 +1680,12 @@
    "chapter": null,
    "text": "You need both to make your bill.",
    "tagged": "You need both to make your bill.",
-   "start": 433.784,
-   "end": 435.205,
+   "start": 433.781,
+   "end": 435.248,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 26027,
-   "endFrame": 26112
+   "endFrame": 26115
   },
   {
    "id": 129,
@@ -1693,12 +1693,12 @@
    "chapter": null,
    "text": "Next time, a bill you get every month.",
    "tagged": "Next time, a bill you get every month.",
-   "start": 436.58,
-   "end": 438.936,
+   "start": 436.579,
+   "end": 438.966,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 26195,
-   "endFrame": 26336
+   "endFrame": 26338
   },
   {
    "id": 130,
@@ -1706,12 +1706,12 @@
    "chapter": null,
    "text": "And a charge on it that isn't for the power you used.",
    "tagged": "And a charge on it that isn't for the power you used.",
-   "start": 439.546,
-   "end": 442.224,
+   "start": 439.543,
+   "end": 442.227,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 26373,
-   "endFrame": 26533
+   "endFrame": 26534
   }
  ],
  "words": [
@@ -1767,14 +1767,14 @@
    "s": 0,
    "w": "month.",
    "start": 2.18,
-   "end": 2.708,
+   "end": 2.719,
    "startFrame": 131,
-   "endFrame": 162
+   "endFrame": 163
   },
   {
    "s": 1,
    "w": "No,",
-   "start": 3.302,
+   "start": 3.299,
    "end": 3.58,
    "startFrame": 198,
    "endFrame": 215
@@ -1807,14 +1807,14 @@
    "s": 1,
    "w": "mortgage.",
    "start": 4.38,
-   "end": 4.842,
+   "end": 4.845,
    "startFrame": 263,
    "endFrame": 291
   },
   {
    "s": 2,
    "w": "It's",
-   "start": 5.412,
+   "start": 5.421,
    "end": 5.6,
    "startFrame": 325,
    "endFrame": 336
@@ -1839,14 +1839,14 @@
    "s": 2,
    "w": "fee.",
    "start": 6.26,
-   "end": 6.615,
+   "end": 6.617,
    "startFrame": 376,
    "endFrame": 397
   },
   {
    "s": 3,
    "w": "About",
-   "start": 7.55,
+   "start": 7.552,
    "end": 7.78,
    "startFrame": 453,
    "endFrame": 467
@@ -1943,14 +1943,14 @@
    "s": 3,
    "w": "fifty-eight.",
    "start": 10.96,
-   "end": 11.844,
+   "end": 11.842,
    "startFrame": 658,
    "endFrame": 711
   },
   {
    "s": 4,
    "w": "There",
-   "start": 12.671,
+   "start": 12.667,
    "end": 12.77,
    "startFrame": 760,
    "endFrame": 766
@@ -2007,14 +2007,14 @@
    "s": 4,
    "w": "neighborhood.",
    "start": 14.31,
-   "end": 14.766,
+   "end": 14.771,
    "startFrame": 859,
    "endFrame": 886
   },
   {
    "s": 5,
    "w": "Guess",
-   "start": 15.381,
+   "start": 15.383,
    "end": 15.53,
    "startFrame": 923,
    "endFrame": 932
@@ -2071,22 +2071,22 @@
    "s": 5,
    "w": "company?",
    "start": 16.87,
-   "end": 17.386,
+   "end": 17.387,
    "startFrame": 1012,
    "endFrame": 1043
   },
   {
    "s": 6,
    "w": "Fifty-six.",
-   "start": 18.197,
-   "end": 19.262,
-   "startFrame": 1092,
+   "start": 18.163,
+   "end": 19.274,
+   "startFrame": 1090,
    "endFrame": 1156
   },
   {
    "s": 7,
    "w": "And",
-   "start": 20.527,
+   "start": 20.528,
    "end": 20.8,
    "startFrame": 1232,
    "endFrame": 1248
@@ -2215,14 +2215,14 @@
    "s": 7,
    "w": "fee.",
    "start": 24.96,
-   "end": 25.246,
+   "end": 25.25,
    "startFrame": 1498,
    "endFrame": 1515
   },
   {
    "s": 8,
    "w": "Call",
-   "start": 26.145,
+   "start": 26.143,
    "end": 26.33,
    "startFrame": 1569,
    "endFrame": 1580
@@ -2311,14 +2311,14 @@
    "s": 8,
    "w": "charge.",
    "start": 29.55,
-   "end": 30.068,
+   "end": 30.075,
    "startFrame": 1773,
    "endFrame": 1804
   },
   {
    "s": 9,
    "w": "If",
-   "start": 30.568,
+   "start": 30.564,
    "end": 30.67,
    "startFrame": 1834,
    "endFrame": 1840
@@ -2391,14 +2391,14 @@
    "s": 9,
    "w": "it.",
    "start": 33.05,
-   "end": 33.231,
+   "end": 33.304,
    "startFrame": 1983,
-   "endFrame": 1994
+   "endFrame": 1998
   },
   {
    "s": 10,
    "w": "You",
-   "start": 33.853,
+   "start": 33.852,
    "end": 33.97,
    "startFrame": 2031,
    "endFrame": 2038
@@ -2551,14 +2551,14 @@
    "s": 10,
    "w": "other.",
    "start": 38.47,
-   "end": 38.75,
+   "end": 38.772,
    "startFrame": 2308,
-   "endFrame": 2325
+   "endFrame": 2326
   },
   {
    "s": 11,
    "w": "So",
-   "start": 39.638,
+   "start": 39.64,
    "end": 39.9,
    "startFrame": 2378,
    "endFrame": 2394
@@ -2591,14 +2591,14 @@
    "s": 11,
    "w": "one.",
    "start": 40.74,
-   "end": 40.981,
+   "end": 41.001,
    "startFrame": 2444,
-   "endFrame": 2459
+   "endFrame": 2460
   },
   {
    "s": 12,
    "w": "And",
-   "start": 41.566,
+   "start": 41.565,
    "end": 41.76,
    "startFrame": 2494,
    "endFrame": 2506
@@ -2638,9 +2638,9 @@
   {
    "s": 13,
    "w": "This",
-   "start": 43.776,
+   "start": 43.773,
    "end": 44.04,
-   "startFrame": 2627,
+   "startFrame": 2626,
    "endFrame": 2642
   },
   {
@@ -2687,9 +2687,9 @@
    "s": 13,
    "w": "Carolina.",
    "start": 45.86,
-   "end": 46.462,
+   "end": 46.486,
    "startFrame": 2752,
-   "endFrame": 2788
+   "endFrame": 2789
   },
   {
    "s": 14,
@@ -2775,14 +2775,14 @@
    "s": 14,
    "w": "dollars.",
    "start": 49.85,
-   "end": 50.646,
+   "end": 50.648,
    "startFrame": 2991,
    "endFrame": 3039
   },
   {
    "s": 15,
    "w": "Across",
-   "start": 51.219,
+   "start": 51.217,
    "end": 51.48,
    "startFrame": 3073,
    "endFrame": 3089
@@ -2855,16 +2855,16 @@
    "s": 15,
    "w": "thirty-five.",
    "start": 53.48,
-   "end": 54.258,
+   "end": 54.355,
    "startFrame": 3209,
-   "endFrame": 3255
+   "endFrame": 3261
   },
   {
    "s": 16,
    "w": "Then,",
-   "start": 55.192,
+   "start": 55.19,
    "end": 55.51,
-   "startFrame": 3312,
+   "startFrame": 3311,
    "endFrame": 3331
   },
   {
@@ -2959,14 +2959,14 @@
    "s": 16,
    "w": "year.",
    "start": 58.33,
-   "end": 58.667,
+   "end": 58.675,
    "startFrame": 3500,
    "endFrame": 3520
   },
   {
    "s": 17,
    "w": "Seven",
-   "start": 59.257,
+   "start": 59.251,
    "end": 59.63,
    "startFrame": 3555,
    "endFrame": 3578
@@ -3015,7 +3015,7 @@
    "s": 17,
    "w": "month.",
    "start": 61.99,
-   "end": 62.561,
+   "end": 62.566,
    "startFrame": 3719,
    "endFrame": 3754
   },
@@ -3047,14 +3047,14 @@
    "s": 18,
    "w": "last.",
    "start": 64.59,
-   "end": 65.091,
+   "end": 65.093,
    "startFrame": 3875,
-   "endFrame": 3905
+   "endFrame": 3906
   },
   {
    "s": 19,
    "w": "At",
-   "start": 65.636,
+   "start": 65.635,
    "end": 65.77,
    "startFrame": 3938,
    "endFrame": 3946
@@ -3143,14 +3143,14 @@
    "s": 19,
    "w": "instead.",
    "start": 68.99,
-   "end": 69.652,
+   "end": 69.651,
    "startFrame": 4139,
    "endFrame": 4179
   },
   {
    "s": 20,
    "w": "We",
-   "start": 70.269,
+   "start": 70.27,
    "end": 70.39,
    "startFrame": 4216,
    "endFrame": 4223
@@ -3271,14 +3271,14 @@
    "s": 20,
    "w": "way.",
    "start": 74.07,
-   "end": 74.354,
+   "end": 74.353,
    "startFrame": 4444,
    "endFrame": 4461
   },
   {
    "s": 21,
    "w": "But",
-   "start": 74.929,
+   "start": 74.932,
    "end": 75.03,
    "startFrame": 4496,
    "endFrame": 4502
@@ -3423,14 +3423,14 @@
    "s": 21,
    "w": "built.",
    "start": 79.15,
-   "end": 79.592,
+   "end": 79.589,
    "startFrame": 4749,
-   "endFrame": 4776
+   "endFrame": 4775
   },
   {
    "s": 22,
    "w": "It's",
-   "start": 80.398,
+   "start": 80.397,
    "end": 80.64,
    "startFrame": 4824,
    "endFrame": 4838
@@ -3455,14 +3455,14 @@
    "s": 22,
    "w": "figures.",
    "start": 81.22,
-   "end": 81.804,
+   "end": 81.805,
    "startFrame": 4873,
    "endFrame": 4908
   },
   {
    "s": 23,
    "w": "The",
-   "start": 82.362,
+   "start": 82.366,
    "end": 82.5,
    "startFrame": 4942,
    "endFrame": 4950
@@ -3543,9 +3543,9 @@
    "s": 23,
    "w": "dollars.",
    "start": 85.876,
-   "end": 86.278,
+   "end": 86.271,
    "startFrame": 5153,
-   "endFrame": 5177
+   "endFrame": 5176
   },
   {
    "s": 24,
@@ -3614,7 +3614,7 @@
   {
    "s": 25,
    "w": "So",
-   "start": 90.701,
+   "start": 90.7,
    "end": 90.91,
    "startFrame": 5442,
    "endFrame": 5455
@@ -3655,14 +3655,14 @@
    "s": 25,
    "w": "other.",
    "start": 91.99,
-   "end": 92.25,
+   "end": 92.256,
    "startFrame": 5519,
    "endFrame": 5535
   },
   {
    "s": 26,
    "w": "What",
-   "start": 92.784,
+   "start": 92.78,
    "end": 92.91,
    "startFrame": 5567,
    "endFrame": 5575
@@ -3687,22 +3687,22 @@
    "s": 26,
    "w": "get?",
    "start": 93.07,
-   "end": 93.316,
+   "end": 93.312,
    "startFrame": 5584,
    "endFrame": 5599
   },
   {
    "s": 27,
    "w": "Twenty-three.",
-   "start": 94.16,
-   "end": 94.882,
+   "start": 94.165,
+   "end": 94.903,
    "startFrame": 5650,
-   "endFrame": 5693
+   "endFrame": 5694
   },
   {
    "s": 28,
    "w": "But",
-   "start": 96.511,
+   "start": 96.509,
    "end": 96.6,
    "startFrame": 5791,
    "endFrame": 5796
@@ -3743,14 +3743,14 @@
    "s": 28,
    "w": "lots.",
    "start": 97.62,
-   "end": 98.122,
+   "end": 98.114,
    "startFrame": 5857,
    "endFrame": 5887
   },
   {
    "s": 29,
    "w": "So",
-   "start": 98.569,
+   "start": 98.573,
    "end": 98.76,
    "startFrame": 5914,
    "endFrame": 5926
@@ -3847,16 +3847,16 @@
    "s": 30,
    "w": "list.",
    "start": 102.57,
-   "end": 103.015,
+   "end": 103.012,
    "startFrame": 6154,
    "endFrame": 6181
   },
   {
    "s": 31,
    "w": "So",
-   "start": 103.472,
+   "start": 103.476,
    "end": 103.71,
-   "startFrame": 6208,
+   "startFrame": 6209,
    "endFrame": 6223
   },
   {
@@ -3935,14 +3935,14 @@
    "s": 31,
    "w": "counted.",
    "start": 106.29,
-   "end": 106.613,
+   "end": 106.686,
    "startFrame": 6377,
-   "endFrame": 6397
+   "endFrame": 6401
   },
   {
    "s": 32,
    "w": "One",
-   "start": 107.267,
+   "start": 107.263,
    "end": 107.55,
    "startFrame": 6436,
    "endFrame": 6453
@@ -3998,7 +3998,7 @@
   {
    "s": 33,
    "w": "Twenty-three",
-   "start": 110.002,
+   "start": 110.005,
    "end": 110.61,
    "startFrame": 6600,
    "endFrame": 6637
@@ -4031,14 +4031,14 @@
    "s": 33,
    "w": "else.",
    "start": 111.71,
-   "end": 112.226,
+   "end": 112.224,
    "startFrame": 6703,
-   "endFrame": 6734
+   "endFrame": 6733
   },
   {
    "s": 34,
    "w": "And",
-   "start": 113.003,
+   "start": 113.002,
    "end": 113.14,
    "startFrame": 6780,
    "endFrame": 6788
@@ -4095,14 +4095,14 @@
    "s": 34,
    "w": "company.",
    "start": 115.48,
-   "end": 115.796,
+   "end": 115.804,
    "startFrame": 6929,
    "endFrame": 6948
   },
   {
    "s": 35,
    "w": "Now",
-   "start": 117.452,
+   "start": 117.451,
    "end": 117.68,
    "startFrame": 7047,
    "endFrame": 7061
@@ -4199,14 +4199,14 @@
    "s": 36,
    "w": "pay.",
    "start": 121.48,
-   "end": 121.801,
+   "end": 121.796,
    "startFrame": 7289,
    "endFrame": 7308
   },
   {
    "s": 37,
    "w": "The",
-   "start": 122.439,
+   "start": 122.431,
    "end": 122.58,
    "startFrame": 7346,
    "endFrame": 7355
@@ -4223,14 +4223,14 @@
    "s": 37,
    "w": "areas.",
    "start": 122.94,
-   "end": 123.503,
+   "end": 123.508,
    "startFrame": 7376,
    "endFrame": 7410
   },
   {
    "s": 38,
    "w": "Makes",
-   "start": 124.052,
+   "start": 124.048,
    "end": 124.22,
    "startFrame": 7443,
    "endFrame": 7453
@@ -4247,14 +4247,14 @@
    "s": 38,
    "w": "right?",
    "start": 124.52,
-   "end": 124.817,
+   "end": 124.816,
    "startFrame": 7471,
    "endFrame": 7489
   },
   {
    "s": 39,
    "w": "Anything",
-   "start": 125.513,
+   "start": 125.512,
    "end": 125.79,
    "startFrame": 7531,
    "endFrame": 7547
@@ -4319,16 +4319,16 @@
    "s": 39,
    "w": "utility.",
    "start": 127.61,
-   "end": 128.09,
+   "end": 128.093,
    "startFrame": 7657,
-   "endFrame": 7685
+   "endFrame": 7686
   },
   {
    "s": 40,
    "w": "And",
-   "start": 128.693,
+   "start": 128.691,
    "end": 128.83,
-   "startFrame": 7722,
+   "startFrame": 7721,
    "endFrame": 7730
   },
   {
@@ -4399,14 +4399,14 @@
    "s": 40,
    "w": "declarant.",
    "start": 131.59,
-   "end": 132.072,
+   "end": 132.077,
    "startFrame": 7895,
-   "endFrame": 7924
+   "endFrame": 7925
   },
   {
    "s": 41,
    "w": "The",
-   "start": 132.903,
+   "start": 132.904,
    "end": 133.0,
    "startFrame": 7974,
    "endFrame": 7980
@@ -4439,16 +4439,16 @@
    "s": 41,
    "w": "developer.",
    "start": 133.88,
-   "end": 134.347,
+   "end": 134.345,
    "startFrame": 8033,
    "endFrame": 8061
   },
   {
    "s": 42,
    "w": "As",
-   "start": 134.957,
+   "start": 134.959,
    "end": 135.1,
-   "startFrame": 8097,
+   "startFrame": 8098,
    "endFrame": 8106
   },
   {
@@ -4503,14 +4503,14 @@
    "s": 42,
    "w": "fifty-six.",
    "start": 136.86,
-   "end": 137.823,
+   "end": 137.822,
    "startFrame": 8212,
    "endFrame": 8269
   },
   {
    "s": 43,
    "w": "There's",
-   "start": 138.685,
+   "start": 138.684,
    "end": 138.83,
    "startFrame": 8321,
    "endFrame": 8330
@@ -4543,16 +4543,16 @@
    "s": 43,
    "w": "too.",
    "start": 139.51,
-   "end": 139.882,
+   "end": 139.924,
    "startFrame": 8371,
-   "endFrame": 8393
+   "endFrame": 8395
   },
   {
    "s": 44,
    "w": "A",
-   "start": 140.528,
+   "start": 140.522,
    "end": 140.63,
-   "startFrame": 8432,
+   "startFrame": 8431,
    "endFrame": 8438
   },
   {
@@ -4639,14 +4639,14 @@
    "s": 44,
    "w": "it.",
    "start": 143.57,
-   "end": 143.728,
+   "end": 143.731,
    "startFrame": 8614,
    "endFrame": 8624
   },
   {
    "s": 45,
    "w": "So",
-   "start": 144.287,
+   "start": 144.284,
    "end": 144.49,
    "startFrame": 8657,
    "endFrame": 8669
@@ -4735,16 +4735,16 @@
    "s": 45,
    "w": "either.",
    "start": 146.87,
-   "end": 147.258,
+   "end": 147.282,
    "startFrame": 8812,
-   "endFrame": 8835
+   "endFrame": 8837
   },
   {
    "s": 46,
    "w": "And",
-   "start": 148.176,
+   "start": 148.156,
    "end": 148.33,
-   "startFrame": 8891,
+   "startFrame": 8889,
    "endFrame": 8900
   },
   {
@@ -4791,14 +4791,14 @@
    "s": 46,
    "w": "matters.",
    "start": 149.87,
-   "end": 150.468,
+   "end": 150.462,
    "startFrame": 8992,
    "endFrame": 9028
   },
   {
    "s": 47,
    "w": "Not",
-   "start": 151.04,
+   "start": 151.036,
    "end": 151.29,
    "startFrame": 9062,
    "endFrame": 9077
@@ -4871,16 +4871,16 @@
    "s": 47,
    "w": "nothing.",
    "start": 153.57,
-   "end": 154.018,
+   "end": 154.057,
    "startFrame": 9214,
-   "endFrame": 9241
+   "endFrame": 9243
   },
   {
    "s": 48,
    "w": "In",
-   "start": 154.659,
+   "start": 154.648,
    "end": 154.77,
-   "startFrame": 9280,
+   "startFrame": 9279,
    "endFrame": 9286
   },
   {
@@ -5023,14 +5023,14 @@
    "s": 48,
    "w": "years.",
    "start": 160.23,
-   "end": 160.793,
+   "end": 160.795,
    "startFrame": 9614,
    "endFrame": 9648
   },
   {
    "s": 49,
    "w": "He",
-   "start": 161.357,
+   "start": 161.358,
    "end": 161.47,
    "startFrame": 9681,
    "endFrame": 9688
@@ -5095,14 +5095,14 @@
    "s": 49,
    "w": "paying.",
    "start": 163.83,
-   "end": 164.163,
+   "end": 164.179,
    "startFrame": 9830,
-   "endFrame": 9850
+   "endFrame": 9851
   },
   {
    "s": 50,
    "w": "The",
-   "start": 164.815,
+   "start": 164.813,
    "end": 164.89,
    "startFrame": 9889,
    "endFrame": 9893
@@ -5191,16 +5191,16 @@
    "s": 50,
    "w": "budget.",
    "start": 167.53,
-   "end": 167.951,
+   "end": 167.953,
    "startFrame": 10052,
    "endFrame": 10077
   },
   {
    "s": 51,
    "w": "And",
-   "start": 168.525,
+   "start": 168.504,
    "end": 168.73,
-   "startFrame": 10112,
+   "startFrame": 10110,
    "endFrame": 10124
   },
   {
@@ -5279,14 +5279,14 @@
    "s": 51,
    "w": "rule.",
    "start": 171.41,
-   "end": 171.696,
+   "end": 171.702,
    "startFrame": 10285,
    "endFrame": 10302
   },
   {
    "s": 52,
    "w": "So",
-   "start": 172.709,
+   "start": 172.71,
    "end": 172.95,
    "startFrame": 10363,
    "endFrame": 10377
@@ -5343,14 +5343,14 @@
    "s": 52,
    "w": "bill?",
    "start": 174.07,
-   "end": 174.354,
+   "end": 174.353,
    "startFrame": 10444,
    "endFrame": 10461
   },
   {
    "s": 53,
    "w": "Take",
-   "start": 174.895,
+   "start": 174.898,
    "end": 175.1,
    "startFrame": 10494,
    "endFrame": 10506
@@ -5375,14 +5375,14 @@
    "s": 53,
    "w": "total.",
    "start": 175.68,
-   "end": 176.027,
+   "end": 176.029,
    "startFrame": 10541,
    "endFrame": 10562
   },
   {
    "s": 54,
    "w": "Spread",
-   "start": 176.467,
+   "start": 176.474,
    "end": 176.82,
    "startFrame": 10588,
    "endFrame": 10609
@@ -5503,14 +5503,14 @@
    "s": 54,
    "w": "each.",
    "start": 180.8,
-   "end": 181.368,
+   "end": 181.369,
    "startFrame": 10848,
    "endFrame": 10882
   },
   {
    "s": 55,
    "w": "You'd",
-   "start": 181.805,
+   "start": 181.798,
    "end": 182.18,
    "startFrame": 10908,
    "endFrame": 10931
@@ -5551,14 +5551,14 @@
    "s": 55,
    "w": "bill.",
    "start": 183.08,
-   "end": 183.343,
+   "end": 183.381,
    "startFrame": 10985,
-   "endFrame": 11001
+   "endFrame": 11003
   },
   {
    "s": 56,
    "w": "Spread",
-   "start": 183.801,
+   "start": 183.798,
    "end": 184.08,
    "startFrame": 11028,
    "endFrame": 11045
@@ -5615,30 +5615,30 @@
    "s": 56,
    "w": "hundred.",
    "start": 186.55,
-   "end": 186.813,
+   "end": 186.812,
    "startFrame": 11193,
    "endFrame": 11209
   },
   {
    "s": 57,
    "w": "Same",
-   "start": 188.012,
+   "start": 188.003,
    "end": 188.34,
-   "startFrame": 11281,
+   "startFrame": 11280,
    "endFrame": 11300
   },
   {
    "s": 57,
    "w": "total.",
    "start": 188.34,
-   "end": 188.735,
+   "end": 188.737,
    "startFrame": 11300,
    "endFrame": 11324
   },
   {
    "s": 58,
    "w": "In",
-   "start": 189.25,
+   "start": 189.253,
    "end": 189.36,
    "startFrame": 11355,
    "endFrame": 11362
@@ -5727,14 +5727,14 @@
    "s": 58,
    "w": "bottom.",
    "start": 192.06,
-   "end": 192.336,
+   "end": 192.374,
    "startFrame": 11524,
-   "endFrame": 11540
+   "endFrame": 11542
   },
   {
    "s": 59,
    "w": "But",
-   "start": 193.382,
+   "start": 193.381,
    "end": 193.5,
    "startFrame": 11603,
    "endFrame": 11610
@@ -5815,7 +5815,7 @@
    "s": 59,
    "w": "place?",
    "start": 195.36,
-   "end": 195.871,
+   "end": 195.869,
    "startFrame": 11722,
    "endFrame": 11752
   },
@@ -5903,14 +5903,14 @@
    "s": 60,
    "w": "properly.",
    "start": 198.71,
-   "end": 199.169,
+   "end": 199.165,
    "startFrame": 11923,
    "endFrame": 11950
   },
   {
    "s": 61,
    "w": "The",
-   "start": 199.883,
+   "start": 199.882,
    "end": 199.98,
    "startFrame": 11993,
    "endFrame": 11999
@@ -6031,14 +6031,14 @@
    "s": 61,
    "w": "fight.",
    "start": 204.04,
-   "end": 204.286,
+   "end": 204.285,
    "startFrame": 12242,
    "endFrame": 12257
   },
   {
    "s": 62,
    "w": "Reports",
-   "start": 204.774,
+   "start": 204.775,
    "end": 205.12,
    "startFrame": 12286,
    "endFrame": 12307
@@ -6183,14 +6183,14 @@
    "s": 62,
    "w": "money.",
    "start": 209.96,
-   "end": 210.215,
+   "end": 210.221,
    "startFrame": 12598,
    "endFrame": 12613
   },
   {
    "s": 63,
    "w": "The",
-   "start": 210.75,
+   "start": 210.749,
    "end": 210.88,
    "startFrame": 12645,
    "endFrame": 12653
@@ -6271,16 +6271,16 @@
    "s": 63,
    "w": "jury.",
    "start": 213.76,
-   "end": 214.036,
+   "end": 214.078,
    "startFrame": 12826,
-   "endFrame": 12842
+   "endFrame": 12845
   },
   {
    "s": 64,
    "w": "They",
-   "start": 214.564,
+   "start": 214.553,
    "end": 214.64,
-   "startFrame": 12874,
+   "startFrame": 12873,
    "endFrame": 12878
   },
   {
@@ -6327,14 +6327,14 @@
    "s": 64,
    "w": "dismissed.",
    "start": 216.18,
-   "end": 216.9,
+   "end": 216.896,
    "startFrame": 12971,
    "endFrame": 13014
   },
   {
    "s": 65,
    "w": "Then",
-   "start": 217.353,
+   "start": 217.351,
    "end": 217.64,
    "startFrame": 13041,
    "endFrame": 13058
@@ -6503,14 +6503,14 @@
    "s": 65,
    "w": "defamation.",
    "start": 223.14,
-   "end": 223.76,
+   "end": 223.791,
    "startFrame": 13388,
-   "endFrame": 13426
+   "endFrame": 13427
   },
   {
    "s": 66,
    "w": "Another",
-   "start": 224.38,
+   "start": 224.377,
    "end": 224.66,
    "startFrame": 13463,
    "endFrame": 13480
@@ -6655,14 +6655,14 @@
    "s": 66,
    "w": "damages.",
    "start": 229.24,
-   "end": 229.789,
+   "end": 229.798,
    "startFrame": 13754,
-   "endFrame": 13787
+   "endFrame": 13788
   },
   {
    "s": 67,
    "w": "So",
-   "start": 230.574,
+   "start": 230.561,
    "end": 230.84,
    "startFrame": 13834,
    "endFrame": 13850
@@ -6703,14 +6703,14 @@
    "s": 67,
    "w": "pay.",
    "start": 231.78,
-   "end": 232.042,
+   "end": 232.021,
    "startFrame": 13907,
-   "endFrame": 13923
+   "endFrame": 13921
   },
   {
    "s": 68,
    "w": "In",
-   "start": 232.545,
+   "start": 232.543,
    "end": 232.64,
    "startFrame": 13953,
    "endFrame": 13958
@@ -6863,7 +6863,7 @@
    "s": 68,
    "w": "lawyers.",
    "start": 237.64,
-   "end": 238.165,
+   "end": 238.175,
    "startFrame": 14258,
    "endFrame": 14290
   },
@@ -6887,16 +6887,16 @@
    "s": 69,
    "w": "landscaping?",
    "start": 238.94,
-   "end": 239.562,
+   "end": 239.57,
    "startFrame": 14336,
    "endFrame": 14374
   },
   {
    "s": 70,
    "w": "Less",
-   "start": 240.224,
+   "start": 240.194,
    "end": 240.43,
-   "startFrame": 14413,
+   "startFrame": 14412,
    "endFrame": 14426
   },
   {
@@ -6919,14 +6919,14 @@
    "s": 70,
    "w": "tenth.",
    "start": 240.87,
-   "end": 241.19,
+   "end": 241.159,
    "startFrame": 14452,
-   "endFrame": 14471
+   "endFrame": 14470
   },
   {
    "s": 71,
    "w": "And",
-   "start": 241.678,
+   "start": 241.68,
    "end": 241.79,
    "startFrame": 14501,
    "endFrame": 14507
@@ -7087,14 +7087,14 @@
    "s": 71,
    "w": "cost.",
    "start": 247.27,
-   "end": 247.694,
+   "end": 247.691,
    "startFrame": 14836,
-   "endFrame": 14862
+   "endFrame": 14861
   },
   {
    "s": 72,
    "w": "Some",
-   "start": 248.405,
+   "start": 248.403,
    "end": 248.66,
    "startFrame": 14904,
    "endFrame": 14920
@@ -7135,14 +7135,14 @@
    "s": 72,
    "w": "else.",
    "start": 249.72,
-   "end": 250.182,
+   "end": 250.179,
    "startFrame": 14983,
    "endFrame": 15011
   },
   {
    "s": 73,
    "w": "They",
-   "start": 250.619,
+   "start": 250.624,
    "end": 250.72,
    "startFrame": 15037,
    "endFrame": 15043
@@ -7231,14 +7231,14 @@
    "s": 73,
    "w": "board.",
    "start": 253.6,
-   "end": 253.956,
+   "end": 253.929,
    "startFrame": 15216,
-   "endFrame": 15237
+   "endFrame": 15236
   },
   {
    "s": 74,
    "w": "They",
-   "start": 254.419,
+   "start": 254.421,
    "end": 254.54,
    "startFrame": 15265,
    "endFrame": 15272
@@ -7367,16 +7367,16 @@
    "s": 74,
    "w": "either.",
    "start": 258.22,
-   "end": 258.611,
+   "end": 258.639,
    "startFrame": 15493,
-   "endFrame": 15517
+   "endFrame": 15518
   },
   {
    "s": 75,
    "w": "You'd",
-   "start": 259.611,
+   "start": 259.595,
    "end": 259.87,
-   "startFrame": 15577,
+   "startFrame": 15576,
    "endFrame": 15592
   },
   {
@@ -7447,9 +7447,9 @@
    "s": 75,
    "w": "you?",
    "start": 261.59,
-   "end": 261.835,
+   "end": 261.849,
    "startFrame": 15695,
-   "endFrame": 15710
+   "endFrame": 15711
   },
   {
    "s": 76,
@@ -7479,16 +7479,16 @@
    "s": 76,
    "w": "one.",
    "start": 262.92,
-   "end": 263.138,
+   "end": 263.121,
    "startFrame": 15775,
-   "endFrame": 15788
+   "endFrame": 15787
   },
   {
    "s": 77,
    "w": "Twenty",
-   "start": 263.663,
+   "start": 263.65,
    "end": 264.02,
-   "startFrame": 15820,
+   "startFrame": 15819,
    "endFrame": 15841
   },
   {
@@ -7527,14 +7527,14 @@
    "s": 77,
    "w": "writing.",
    "start": 265.22,
-   "end": 265.597,
+   "end": 265.577,
    "startFrame": 15913,
-   "endFrame": 15936
+   "endFrame": 15935
   },
   {
    "s": 78,
    "w": "On",
-   "start": 266.122,
+   "start": 266.117,
    "end": 266.28,
    "startFrame": 15967,
    "endFrame": 15977
@@ -7607,14 +7607,14 @@
    "s": 78,
    "w": "most.",
    "start": 268.88,
-   "end": 269.336,
+   "end": 269.34,
    "startFrame": 16133,
    "endFrame": 16160
   },
   {
    "s": 79,
    "w": "So",
-   "start": 269.812,
+   "start": 269.822,
    "end": 270.08,
    "startFrame": 16189,
    "endFrame": 16205
@@ -7655,14 +7655,14 @@
    "s": 79,
    "w": "go?",
    "start": 270.86,
-   "end": 271.188,
+   "end": 271.187,
    "startFrame": 16252,
    "endFrame": 16271
   },
   {
    "s": 80,
    "w": "Here's",
-   "start": 272.048,
+   "start": 272.044,
    "end": 272.3,
    "startFrame": 16323,
    "endFrame": 16338
@@ -7759,14 +7759,14 @@
    "s": 80,
    "w": "county.",
    "start": 275.08,
-   "end": 275.304,
+   "end": 275.341,
    "startFrame": 16505,
-   "endFrame": 16518
+   "endFrame": 16520
   },
   {
    "s": 81,
    "w": "After",
-   "start": 275.835,
+   "start": 275.829,
    "end": 276.16,
    "startFrame": 16550,
    "endFrame": 16570
@@ -7807,22 +7807,22 @@
    "s": 81,
    "w": "terminates.",
    "start": 277.74,
-   "end": 278.531,
+   "end": 278.533,
    "startFrame": 16664,
    "endFrame": 16712
   },
   {
    "s": 82,
    "w": "After.",
-   "start": 279.231,
-   "end": 279.682,
+   "start": 279.233,
+   "end": 279.681,
    "startFrame": 16754,
    "endFrame": 16781
   },
   {
    "s": 83,
    "w": "So",
-   "start": 280.61,
+   "start": 280.614,
    "end": 280.83,
    "startFrame": 16837,
    "endFrame": 16850
@@ -7919,14 +7919,14 @@
    "s": 83,
    "w": "asleep.",
    "start": 283.73,
-   "end": 284.307,
+   "end": 284.303,
    "startFrame": 17024,
    "endFrame": 17058
   },
   {
    "s": 84,
    "w": "And",
-   "start": 285.054,
+   "start": 285.052,
    "end": 285.16,
    "startFrame": 17103,
    "endFrame": 17110
@@ -7966,7 +7966,7 @@
   {
    "s": 85,
    "w": "Not",
-   "start": 286.667,
+   "start": 286.665,
    "end": 286.87,
    "startFrame": 17200,
    "endFrame": 17212
@@ -8102,7 +8102,7 @@
   {
    "s": 86,
    "w": "One",
-   "start": 291.722,
+   "start": 291.72,
    "end": 292.01,
    "startFrame": 17503,
    "endFrame": 17521
@@ -8127,14 +8127,14 @@
    "s": 86,
    "w": "enough.",
    "start": 292.51,
-   "end": 292.948,
+   "end": 292.934,
    "startFrame": 17551,
-   "endFrame": 17577
+   "endFrame": 17576
   },
   {
    "s": 87,
    "w": "Okay,",
-   "start": 294.169,
+   "start": 294.166,
    "end": 294.47,
    "startFrame": 17650,
    "endFrame": 17668
@@ -8231,14 +8231,14 @@
    "s": 87,
    "w": "down.",
    "start": 297.17,
-   "end": 297.434,
+   "end": 297.436,
    "startFrame": 17830,
    "endFrame": 17846
   },
   {
    "s": 88,
    "w": "You",
-   "start": 297.957,
+   "start": 297.955,
    "end": 298.05,
    "startFrame": 17877,
    "endFrame": 17883
@@ -8271,14 +8271,14 @@
    "s": 88,
    "w": "right?",
    "start": 298.63,
-   "end": 298.902,
+   "end": 298.907,
    "startFrame": 17918,
    "endFrame": 17934
   },
   {
    "s": 89,
    "w": "Under",
-   "start": 299.67,
+   "start": 299.671,
    "end": 299.86,
    "startFrame": 17980,
    "endFrame": 17992
@@ -8375,14 +8375,14 @@
    "s": 89,
    "w": "yes.",
    "start": 303.42,
-   "end": 303.814,
+   "end": 303.818,
    "startFrame": 18205,
    "endFrame": 18229
   },
   {
    "s": 90,
    "w": "It",
-   "start": 304.246,
+   "start": 304.247,
    "end": 304.38,
    "startFrame": 18255,
    "endFrame": 18263
@@ -8471,14 +8471,14 @@
    "s": 90,
    "w": "it.",
    "start": 307.58,
-   "end": 307.732,
+   "end": 307.736,
    "startFrame": 18455,
    "endFrame": 18464
   },
   {
    "s": 91,
    "w": "Not",
-   "start": 308.207,
+   "start": 308.206,
    "end": 308.4,
    "startFrame": 18492,
    "endFrame": 18504
@@ -8527,16 +8527,16 @@
    "s": 91,
    "w": "room.",
    "start": 309.3,
-   "end": 309.484,
+   "end": 309.487,
    "startFrame": 18558,
    "endFrame": 18569
   },
   {
    "s": 92,
    "w": "So",
-   "start": 310.037,
+   "start": 310.042,
    "end": 310.26,
-   "startFrame": 18602,
+   "startFrame": 18603,
    "endFrame": 18616
   },
   {
@@ -8631,16 +8631,16 @@
    "s": 92,
    "w": "through.",
    "start": 313.38,
-   "end": 313.689,
+   "end": 313.712,
    "startFrame": 18803,
-   "endFrame": 18821
+   "endFrame": 18823
   },
   {
    "s": 93,
    "w": "So",
-   "start": 314.731,
+   "start": 314.722,
    "end": 314.92,
-   "startFrame": 18884,
+   "startFrame": 18883,
    "endFrame": 18895
   },
   {
@@ -8711,14 +8711,14 @@
    "s": 93,
    "w": "you?",
    "start": 317.22,
-   "end": 317.393,
+   "end": 317.395,
    "startFrame": 19033,
    "endFrame": 19044
   },
   {
    "s": 94,
    "w": "No,",
-   "start": 318.033,
+   "start": 318.032,
    "end": 318.31,
    "startFrame": 19082,
    "endFrame": 19099
@@ -8759,14 +8759,14 @@
    "s": 94,
    "w": "why.",
    "start": 319.21,
-   "end": 319.571,
+   "end": 319.564,
    "startFrame": 19153,
    "endFrame": 19174
   },
   {
    "s": 95,
    "w": "When",
-   "start": 320.071,
+   "start": 320.073,
    "end": 320.19,
    "startFrame": 19204,
    "endFrame": 19211
@@ -8895,14 +8895,14 @@
    "s": 95,
    "w": "cost.",
    "start": 324.05,
-   "end": 324.474,
+   "end": 324.484,
    "startFrame": 19443,
-   "endFrame": 19468
+   "endFrame": 19469
   },
   {
    "s": 96,
    "w": "Florida",
-   "start": 324.949,
+   "start": 324.944,
    "end": 325.29,
    "startFrame": 19497,
    "endFrame": 19517
@@ -8951,14 +8951,14 @@
    "s": 96,
    "w": "law.",
    "start": 326.59,
-   "end": 326.973,
+   "end": 326.981,
    "startFrame": 19595,
-   "endFrame": 19618
+   "endFrame": 19619
   },
   {
    "s": 97,
    "w": "But",
-   "start": 327.689,
+   "start": 327.688,
    "end": 327.8,
    "startFrame": 19661,
    "endFrame": 19668
@@ -9007,16 +9007,16 @@
    "s": 97,
    "w": "attaches.",
    "start": 329.16,
-   "end": 329.943,
+   "end": 329.946,
    "startFrame": 19750,
    "endFrame": 19797
   },
   {
    "s": 98,
    "w": "There,",
-   "start": 330.412,
+   "start": 330.408,
    "end": 330.84,
-   "startFrame": 19825,
+   "startFrame": 19824,
    "endFrame": 19850
   },
   {
@@ -9159,14 +9159,14 @@
    "s": 98,
    "w": "short.",
    "start": 335.4,
-   "end": 335.814,
+   "end": 335.816,
    "startFrame": 20124,
    "endFrame": 20149
   },
   {
    "s": 99,
    "w": "Here,",
-   "start": 336.421,
+   "start": 336.419,
    "end": 336.76,
    "startFrame": 20185,
    "endFrame": 20206
@@ -9271,14 +9271,14 @@
    "s": 99,
    "w": "loan.",
    "start": 340.4,
-   "end": 340.639,
+   "end": 340.663,
    "startFrame": 20424,
-   "endFrame": 20438
+   "endFrame": 20440
   },
   {
    "s": 100,
    "w": "But",
-   "start": 341.288,
+   "start": 341.285,
    "end": 341.34,
    "startFrame": 20477,
    "endFrame": 20480
@@ -9311,16 +9311,16 @@
    "s": 100,
    "w": "to.",
    "start": 341.96,
-   "end": 342.234,
+   "end": 342.265,
    "startFrame": 20518,
-   "endFrame": 20534
+   "endFrame": 20536
   },
   {
    "s": 101,
    "w": "And",
-   "start": 343.129,
+   "start": 343.124,
    "end": 343.23,
-   "startFrame": 20588,
+   "startFrame": 20587,
    "endFrame": 20594
   },
   {
@@ -9335,14 +9335,14 @@
    "s": 101,
    "w": "California?",
    "start": 343.37,
-   "end": 344.012,
+   "end": 344.029,
    "startFrame": 20602,
-   "endFrame": 20641
+   "endFrame": 20642
   },
   {
    "s": 102,
    "w": "The",
-   "start": 344.722,
+   "start": 344.72,
    "end": 344.86,
    "startFrame": 20683,
    "endFrame": 20692
@@ -9439,7 +9439,7 @@
    "s": 102,
    "w": "owner.",
    "start": 348.36,
-   "end": 348.726,
+   "end": 348.728,
    "startFrame": 20902,
    "endFrame": 20924
   },
@@ -9583,16 +9583,16 @@
    "s": 103,
    "w": "yours.",
    "start": 353.6,
-   "end": 354.02,
+   "end": 354.024,
    "startFrame": 21216,
    "endFrame": 21241
   },
   {
    "s": 104,
    "w": "And",
-   "start": 354.849,
+   "start": 354.835,
    "end": 354.97,
-   "startFrame": 21291,
+   "startFrame": 21290,
    "endFrame": 21298
   },
   {
@@ -9607,7 +9607,7 @@
    "s": 104,
    "w": "state?",
    "start": 355.13,
-   "end": 355.459,
+   "end": 355.473,
    "startFrame": 21308,
    "endFrame": 21328
   },
@@ -9759,7 +9759,7 @@
    "s": 105,
    "w": "members.",
    "start": 360.96,
-   "end": 361.386,
+   "end": 361.388,
    "startFrame": 21658,
    "endFrame": 21683
   },
@@ -9783,7 +9783,7 @@
    "s": 106,
    "w": "yes.",
    "start": 362.6,
-   "end": 363.142,
+   "end": 363.148,
    "startFrame": 21756,
    "endFrame": 21789
   },
@@ -9871,14 +9871,14 @@
    "s": 107,
    "w": "vote.",
    "start": 366.46,
-   "end": 366.779,
+   "end": 366.777,
    "startFrame": 21988,
    "endFrame": 22007
   },
   {
    "s": 108,
    "w": "Yours",
-   "start": 367.468,
+   "start": 367.466,
    "end": 367.84,
    "startFrame": 22048,
    "endFrame": 22070
@@ -9951,9 +9951,9 @@
    "s": 108,
    "w": "document.",
    "start": 369.8,
-   "end": 370.224,
+   "end": 370.297,
    "startFrame": 22188,
-   "endFrame": 22213
+   "endFrame": 22218
   },
   {
    "s": 109,
@@ -10007,14 +10007,14 @@
    "s": 109,
    "w": "forever.",
    "start": 373.07,
-   "end": 373.513,
+   "end": 373.538,
    "startFrame": 22384,
-   "endFrame": 22411
+   "endFrame": 22412
   },
   {
    "s": 110,
    "w": "When",
-   "start": 374.147,
+   "start": 374.146,
    "end": 374.25,
    "startFrame": 22449,
    "endFrame": 22455
@@ -10174,9 +10174,9 @@
   {
    "s": 111,
    "w": "So",
-   "start": 380.345,
+   "start": 380.34,
    "end": 380.56,
-   "startFrame": 22821,
+   "startFrame": 22820,
    "endFrame": 22834
   },
   {
@@ -10335,14 +10335,14 @@
    "s": 111,
    "w": "document.",
    "start": 385.96,
-   "end": 386.447,
+   "end": 386.552,
    "startFrame": 23158,
-   "endFrame": 23187
+   "endFrame": 23193
   },
   {
    "s": 112,
    "w": "You",
-   "start": 387.162,
+   "start": 387.159,
    "end": 387.24,
    "startFrame": 23230,
    "endFrame": 23234
@@ -10406,7 +10406,7 @@
   {
    "s": 113,
    "w": "Just",
-   "start": 388.89,
+   "start": 388.888,
    "end": 389.06,
    "startFrame": 23333,
    "endFrame": 23344
@@ -10495,9 +10495,9 @@
    "s": 113,
    "w": "ask.",
    "start": 391.3,
-   "end": 391.646,
+   "end": 391.593,
    "startFrame": 23478,
-   "endFrame": 23499
+   "endFrame": 23496
   },
   {
    "s": 114,
@@ -10591,16 +10591,16 @@
    "s": 114,
    "w": "search.",
    "start": 394.9,
-   "end": 395.285,
+   "end": 395.281,
    "startFrame": 23694,
    "endFrame": 23717
   },
   {
    "s": 115,
    "w": "The",
-   "start": 396.146,
+   "start": 396.141,
    "end": 396.29,
-   "startFrame": 23769,
+   "startFrame": 23768,
    "endFrame": 23777
   },
   {
@@ -10623,14 +10623,14 @@
    "s": 115,
    "w": "declarant.",
    "start": 396.93,
-   "end": 397.658,
+   "end": 397.659,
    "startFrame": 23816,
-   "endFrame": 23859
+   "endFrame": 23860
   },
   {
    "s": 116,
    "w": "Some",
-   "start": 398.301,
+   "start": 398.297,
    "end": 398.51,
    "startFrame": 23898,
    "endFrame": 23911
@@ -10663,14 +10663,14 @@
    "s": 116,
    "w": "developer.",
    "start": 399.57,
-   "end": 400.213,
+   "end": 400.215,
    "startFrame": 23974,
    "endFrame": 24013
   },
   {
    "s": 117,
    "w": "That",
-   "start": 400.817,
+   "start": 400.812,
    "end": 400.93,
    "startFrame": 24049,
    "endFrame": 24056
@@ -10742,7 +10742,7 @@
   {
    "s": 118,
    "w": "The",
-   "start": 404.214,
+   "start": 404.218,
    "end": 404.36,
    "startFrame": 24253,
    "endFrame": 24262
@@ -10767,7 +10767,7 @@
    "s": 118,
    "w": "exempt.",
    "start": 405.08,
-   "end": 405.836,
+   "end": 405.833,
    "startFrame": 24305,
    "endFrame": 24350
   },
@@ -10855,14 +10855,14 @@
    "s": 120,
    "w": "increase.",
    "start": 409.77,
-   "end": 410.581,
+   "end": 410.579,
    "startFrame": 24586,
    "endFrame": 24635
   },
   {
    "s": 121,
    "w": "That",
-   "start": 411.139,
+   "start": 411.14,
    "end": 411.31,
    "startFrame": 24668,
    "endFrame": 24679
@@ -10966,7 +10966,7 @@
   {
    "s": 122,
    "w": "If",
-   "start": 414.969,
+   "start": 414.967,
    "end": 415.08,
    "startFrame": 24898,
    "endFrame": 24905
@@ -11047,16 +11047,16 @@
    "s": 122,
    "w": "words.",
    "start": 417.16,
-   "end": 417.646,
+   "end": 417.647,
    "startFrame": 25030,
    "endFrame": 25059
   },
   {
    "s": 123,
    "w": "But",
-   "start": 418.225,
+   "start": 418.223,
    "end": 418.32,
-   "startFrame": 25094,
+   "startFrame": 25093,
    "endFrame": 25099
   },
   {
@@ -11111,14 +11111,14 @@
    "s": 123,
    "w": "anywhere.",
    "start": 420.08,
-   "end": 420.686,
+   "end": 420.709,
    "startFrame": 25205,
-   "endFrame": 25241
+   "endFrame": 25243
   },
   {
    "s": 124,
    "w": "How",
-   "start": 421.328,
+   "start": 421.327,
    "end": 421.5,
    "startFrame": 25280,
    "endFrame": 25290
@@ -11215,14 +11215,14 @@
    "s": 124,
    "w": "equally?",
    "start": 424.6,
-   "end": 425.128,
+   "end": 425.159,
    "startFrame": 25476,
-   "endFrame": 25508
+   "endFrame": 25510
   },
   {
    "s": 125,
    "w": "Because",
-   "start": 426.204,
+   "start": 426.201,
    "end": 426.42,
    "startFrame": 25572,
    "endFrame": 25585
@@ -11287,16 +11287,16 @@
    "s": 125,
    "w": "sum.",
    "start": 428.22,
-   "end": 428.565,
+   "end": 428.567,
    "startFrame": 25693,
    "endFrame": 25714
   },
   {
    "s": 126,
    "w": "The",
-   "start": 429.167,
+   "start": 429.157,
    "end": 429.32,
-   "startFrame": 25750,
+   "startFrame": 25749,
    "endFrame": 25759
   },
   {
@@ -11335,9 +11335,9 @@
    "s": 126,
    "w": "grass.",
    "start": 430.84,
-   "end": 431.323,
+   "end": 431.328,
    "startFrame": 25850,
-   "endFrame": 25879
+   "endFrame": 25880
   },
   {
    "s": 127,
@@ -11383,14 +11383,14 @@
    "s": 127,
    "w": "too.",
    "start": 432.7,
-   "end": 433.134,
+   "end": 433.131,
    "startFrame": 25962,
    "endFrame": 25988
   },
   {
    "s": 128,
    "w": "You",
-   "start": 433.784,
+   "start": 433.781,
    "end": 433.9,
    "startFrame": 26027,
    "endFrame": 26034
@@ -11439,14 +11439,14 @@
    "s": 128,
    "w": "bill.",
    "start": 435.0,
-   "end": 435.205,
+   "end": 435.248,
    "startFrame": 26100,
-   "endFrame": 26112
+   "endFrame": 26115
   },
   {
    "s": 129,
    "w": "Next",
-   "start": 436.58,
+   "start": 436.579,
    "end": 436.8,
    "startFrame": 26195,
    "endFrame": 26208
@@ -11503,14 +11503,14 @@
    "s": 129,
    "w": "month.",
    "start": 438.52,
-   "end": 438.936,
+   "end": 438.966,
    "startFrame": 26311,
-   "endFrame": 26336
+   "endFrame": 26338
   },
   {
    "s": 130,
    "w": "And",
-   "start": 439.546,
+   "start": 439.543,
    "end": 439.64,
    "startFrame": 26373,
    "endFrame": 26378
@@ -11599,12 +11599,12 @@
    "s": 130,
    "w": "used.",
    "start": 441.8,
-   "end": 442.224,
+   "end": 442.227,
    "startFrame": 26508,
-   "endFrame": 26533
+   "endFrame": 26534
   }
  ],
  "chapters": [],
- "duration": 442.389,
+ "duration": 442.387,
  "durationInFrames": 26543
 }
