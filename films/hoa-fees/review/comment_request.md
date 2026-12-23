@@ -1,4 +1,4 @@
-# Request for comment: DRAFT, not sent. The owner approves it first
+# Request for comment: NOT SENT. The owner decided on 23 DEC 2026 not to send it; the film rests on the public records and never says anyone declined to answer
 **To:** magnoliacovehoa@outlook.com (the address on the association's own site). **Reply by:** Tuesday 5 January 2027.
 **Subject:** Request for comment: Magnolia Cove assessments
 
