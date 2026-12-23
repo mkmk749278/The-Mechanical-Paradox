@@ -138,12 +138,27 @@ const useAerial = (file: string): THREE.Texture | null => {
 	return tex;
 };
 
+// 12 x 12 tiles, not two triangles: at one exact camera angle the software renderer stretched the photo across a whole triangle
+// for a single frame (4K master, frame 6168, 23 DEC 2026).
 const groundGeometry = (k: number): THREE.BufferGeometry => {
+	const tiles = 12;
+	const pos: number[] = [];
+	const uv: number[] = [];
+	const index: number[] = [];
+	for (let i = 0; i <= tiles; i++) {
+		for (let j = 0; j <= tiles; j++) {
+			// north runs down from 18 to -18, east up from -32 to 32; the photo's own u = east, v = north
+			pos.push((18 - (36 * i) / tiles) * k, 0, (-32 + (64 * j) / tiles) * k);
+			uv.push(j / tiles, 1 - i / tiles);
+			if (i === tiles || j === tiles) continue;
+			const a = i * (tiles + 1) + j;
+			index.push(a, a + tiles + 1, a + 1, a + 1, a + tiles + 1, a + tiles + 2);
+		}
+	}
 	const g = new THREE.BufferGeometry();
-	// corners as [north, east] in units, with the photo's own [u = east, v = north]
-	g.setAttribute('position', new THREE.Float32BufferAttribute([18, 0, -32, 18, 0, 32, -18, 0, -32, -18, 0, 32].map((v) => v * k), 3));
-	g.setAttribute('uv', new THREE.Float32BufferAttribute([0, 1, 1, 1, 0, 0, 1, 0], 2));
-	g.setIndex([0, 2, 1, 1, 2, 3]);
+	g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+	g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2));
+	g.setIndex(index);
 	return g;
 };
 
