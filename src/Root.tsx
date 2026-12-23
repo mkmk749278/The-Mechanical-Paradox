@@ -1,9 +1,10 @@
 import React from 'react';
-import {Composition, Folder} from 'remotion';
+import {Composition, Folder, Still} from 'remotion';
 import {video} from '../lib/remotion/brand';
 import {loadBrandFonts} from '../lib/remotion/fonts';
 import {ChannelSting, OUTRO_FRAMES, STING_FRAMES} from './channel/ChannelSting';
 import {EngineCheck} from './dev/EngineCheck';
+import {ThumbCap, ThumbHouse, ThumbJump} from '../films/hoa-fees/remotion/Thumbs';
 
 loadBrandFonts();
 
@@ -15,6 +16,11 @@ export const Root: React.FC = () => (
 		<Folder name="Channel">
 			<Composition id="ChannelSting" component={ChannelSting} durationInFrames={STING_FRAMES} defaultProps={{endScreen: false}} {...size} />
 			<Composition id="ChannelOutro" component={ChannelSting} durationInFrames={OUTRO_FRAMES} defaultProps={{endScreen: true}} {...size} />
+		</Folder>
+		<Folder name="HoaFees">
+			<Still id="HoaThumbHouse" component={ThumbHouse} width={1920} height={1080} />
+			<Still id="HoaThumbCap" component={ThumbCap} width={1920} height={1080} />
+			<Still id="HoaThumbJump" component={ThumbJump} width={1920} height={1080} />
 		</Folder>
 		<Folder name="Dev">
 			<Composition id="EngineCheck" component={EngineCheck} durationInFrames={240} {...size} />
