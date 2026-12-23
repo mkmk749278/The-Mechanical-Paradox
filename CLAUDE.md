@@ -94,11 +94,12 @@ voice never is. Say "you" and "your bill". Short spoken sentences. State the wor
   1920×1080; 720p review (`--scale 2/3`), 4K master (`--scale 2`) only after the cut is approved (Your role).
 - Every animation is a pure function of the frame. No CSS keyframes, `Math.random`, `Date.now` or network.
 - Loop: `npx tsc --noEmit` → `node scripts/stills.mjs` at key words → look at every image → fix.
-- **Full renders run on Modal, never on GitHub's runners** (owner, 22 NOV 2026). The job is `scripts/modal_render.py`
-  (PLAYBOOK §10.5): `--test` first. State the expected cost before going past the free credit.
+- **Renders, 720p and 4K, run on GitHub's runners, at most 18 at once** (owner, 23 DEC 2026; replaces the Modal-only rule of 22 NOV):
+  `.github/workflows/remotion-render.yml` (PLAYBOOK §10.5). 4K only after the cut is approved. **The voice goes through Resemble Enhance
+  on Modal** (`modal-enhance.yml`, §7.6). 3D is three.js; this channel doesn't use Blender.
 
 ## Owner and workflow
-- The owner works **only from an Android phone**. Everything runs in cloud sessions or on Modal; every result opens on a
+- The owner works **only from an Android phone**. Everything runs in cloud sessions, on GitHub's runners or on Modal; every result opens on a
   phone; anything to paste is a click-to-copy block.
 - **Times in chat are IST**, written "11:00 AM IST".
 - **Polished only:** the owner never receives a test, draft, sample or placeholder.

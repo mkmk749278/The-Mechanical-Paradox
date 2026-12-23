@@ -165,6 +165,8 @@ from the word timings: about half a second after a dry line, 1.5–2.5 seconds a
 Eleven v4 ignores its speed setting, and never time-stretch.
 
 ### 7.6 The voice
+**Every take goes through Resemble Enhance on Modal** (owner, 23 DEC 2026): raw take in Drive `<slug>/vo/raw/`, run `modal-enhance.yml`, result in
+`<slug>/vo/enhanced/` (about $0.05). It is used only if it is at least as good: same words, same length, no new noise. Then level and time it.
 "Dave - Coach, American Male", `config/voice.yaml`. Measured times come from the heard words (`takes/bNN.words.json`, §10.4). The whole narration goes in as one block (v4 takes 10,000 characters),
 split only at a chapter turn when longer. Two takes. Measure each with `vo_review.py`: every word and number as written, pace,
 drift, loudness. A mispronounced name is respelled for the voice only, in `script/say.json`.
@@ -238,11 +240,10 @@ A film's own pauses go in `vo/pauses.json`. `provisional_timing.py` gives a stan
 ten cuts missed it because every check read the same wrong clock. Check against the audio itself.
 
 ### 10.5 Rendering
-- **Modal, never GitHub's runners** (owner, 22 NOV 2026): GitHub removed another repo over video rendering.
-- **`scripts/modal_render.py`** (built 23 DEC 2026; its first real run is still to come): many machines render 5-second shards, one joins them
-  under the mix, the film comes back to the session and goes to Drive with `upload_gdrive.sh`. Run `--test` first: it renders one shard and
-  prints the most the whole film can cost. The Modal keys are repo secrets, so `.github/workflows/modal-render.yml`
-  starts it (no frame is rendered on GitHub). Media goes to Drive `<slug>/render-media/` and the mix to `<slug>/mix/mix.wav` first.
+- **GitHub's runners, at most 18 at once, for 720p and 4K** (owner, 23 DEC 2026; replaces Modal-only). `.github/workflows/remotion-render.yml`
+  plans the shards, renders them, joins them under the mix and puts the film in Drive `<slug>/renders/`. Before it: media in Drive
+  `<slug>/render-media/`, the mix in `<slug>/mix/mix.wav`, and a look at what else is running. *Known risk:* GitHub removed another repo
+  over video rendering, so keep every film's media, mix and masters in Drive, and don't render what a still can answer.
 - **Time a few frames of every kind of 3D shot before a full render.** Stacked full-screen layers are the cost under software GL: 45 pages in a
   pile took 1.9 seconds a frame, eight pages and a block 0.8 (HOA film).
 - `--scale 2/3` as a fraction; a decimal gives a non-integer frame and fails. 3D uses `swangle`. Mount a 3D canvas only with its textures loaded, and only while it
@@ -355,12 +356,12 @@ YouTube · `upload_gdrive.sh`, `gdrive_pull.sh`, `termux_fetch_to_drive.sh` file
 ### 17.1 The owner's (23 DEC 2026)
 0. Claude is the channel admin and decides with Gemini (§14.2, `CLAUDE.md`). 1. The channel becomes The Itemized Bill: household bills and money math. 2. Voice: Dave. 3. First three films, in order: HOA
 fees; Where $100,000 Goes; health insurance denials. 4. Docs, brand and repo first, then the film.
-Earlier and still standing: renders on Modal only; no fixed length; polished only; the newest Eleven vN model.
+Earlier and still standing: renders on GitHub's runners (18 at most); no fixed length; polished only; the newest Eleven vN model.
 
 ### 17.2 Open
 - Done 23 DEC 2026: name, handle, picture, banner, description and keywords live; the three earlier films unlisted (owner).
 - Trademark search for the name: not done. YouTube handle and `theitemizedbill.com` looked free on 23 DEC 2026.
-- The commercial licence of the owner's ElevenLabs plan; Modal tokens in the environment.
+- The commercial licence of the owner's ElevenLabs plan.
 - **After three films:** compare impressions, click-through and minutes watched, then keep, adjust or stop.
 
 ### 17.3 The first three films
