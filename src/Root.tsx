@@ -5,6 +5,7 @@ import {loadBrandFonts} from '../lib/remotion/fonts';
 import {ChannelSting, OUTRO_FRAMES, STING_FRAMES} from './channel/ChannelSting';
 import {EngineCheck} from './dev/EngineCheck';
 import {EXEMPT_FRAMES, ExemptPage} from '../films/hoa-fees/remotion/ExemptPage';
+import {Opening, OPENING_FRAMES} from '../films/hoa-fees/remotion/Opening';
 import {PLACE_FRAMES, PlaceIntro} from '../films/hoa-fees/remotion/PlaceIntro';
 import {Split, SPLIT_FRAMES} from '../films/hoa-fees/remotion/Split';
 import {LOT_COUNT_FRAMES, LotCount} from '../films/hoa-fees/remotion/LotCount';
@@ -22,6 +23,7 @@ export const Root: React.FC = () => (
 			<Composition id="ChannelOutro" component={ChannelSting} durationInFrames={OUTRO_FRAMES} defaultProps={{endScreen: true}} {...size} />
 		</Folder>
 		<Folder name="HoaFees">
+			<Composition id="HoaOpening" component={Opening} durationInFrames={OPENING_FRAMES} {...size} />
 			<Composition id="HoaPlace" component={PlaceIntro} durationInFrames={PLACE_FRAMES} {...size} />
 			<Composition id="HoaLotCount" component={LotCount} durationInFrames={LOT_COUNT_FRAMES} {...size} />
 			<Composition id="HoaExempt" component={ExemptPage} durationInFrames={EXEMPT_FRAMES} {...size} />
