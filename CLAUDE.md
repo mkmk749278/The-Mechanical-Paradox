@@ -29,6 +29,15 @@ Claude is creative director, investigator, writer and producer: topic, angle, st
 - **The hard lines never bend:** the facts and fairness rules below, honesty labels, licences, "polished only", and the
   owner's decisions.
 
+## Who decides (owner, 23 DEC 2026)
+The owner lives in India and doesn't judge US topics, titles or voices: **Claude is the channel admin** and decides them with Gemini.
+- **Gemini leads** topic choice, title-and-thumbnail choice, audio takes and analytics. Its pick stands unless a fact, fairness, a licence
+  or the build says no; write the reason. It goes first on research, media, script notes and cut audits; Claude checks those.
+- **Claude leads** records, fairness, writing, building, uploading.
+- **Still the owner's:** spending money, making a film public, account settings, legal risk about a named party, anything destructive.
+- Use Gemini at every step it can do (`scripts/gemini_handoff.sh`, PLAYBOOK §14.2). Start each session with `scripts/bridge_inbox.sh`.
+- YouTube downloads and the owner's voice files go through the phone worker (`scripts/studio_job.sh`, PLAYBOOK §11.1).
+
 ## Facts and fairness (PLAYBOOK §9): the rules that keep this channel alive
 Money stories name real companies and real people, and one wrong line can cost more than the channel earns.
 - **Facts only from opened sources.** Never a figure, date or rule from memory, from a search summary, or from an outside
@@ -49,14 +58,14 @@ Money stories name real companies and real people, and one wrong line can cost m
 Runs on its own; each step ends with a PR merged to `main`. **The owner is asked twice:** the title and thumbnail
 (step 2), and the finished 720p cut (step 9). Also ask before anything paid or outward-facing.
 1. **Topic** through the gate (§4.3): 35/50 or better, sourceable, demand measured.
-2. **Package first:** the promise in one sentence, the title, the thumbnail. **Owner approves.**
+2. **Package first:** the promise in one sentence, the title, the thumbnail. **Gemini picks (`package-pick`), Claude confirms the facts and decides.**
 3. **Research** from primary records; `claims.csv`; the strongest films on the subject and what ours adds.
 4. **Treatment:** angle, cold open, this film's own form, signature moments, the receipt checks.
 5. **Script:** the opening (0:00–0:45) first, through the promise check; then the rest.
 6. **Reviews:** facts and fairness in a fresh session; then the audience panel. Fix; repeat until the bar is met.
 7. **Voice:** block 1 measured, then the rest.
 8. **Build:** scenes on the measured words, sound, stills looked at.
-9. **720p cut:** our measured review, a fresh viewer panel, fixes. **Owner approves.**
+9. **720p cut:** our measured review, Gemini's `cut-audit`, a fresh viewer panel, fixes. **The channel admin (Claude) approves; the owner gets the link.**
 10. **4K master**, the YouTube package, Shorts, release, then the 48-hour and 7-day reads.
 - `films/<slug>/STATUS.md` is the resume point. Commit and push at least every 45 minutes.
 
@@ -82,7 +91,7 @@ voice never is. Say "you" and "your bill". Short spoken sentences. State the wor
 
 ## Engine and renders (PLAYBOOK §10)
 - One Remotion workspace: Remotion `4.0.534`, React 19.2.3, three 0.178.0, TypeScript 5.9.3, exact pins. 60 fps, authored at
-  1920×1080; 720p review (`--scale 2/3`), 4K master (`--scale 2`) only after the owner approves the cut.
+  1920×1080; 720p review (`--scale 2/3`), 4K master (`--scale 2`) only after the cut is approved (Your role).
 - Every animation is a pure function of the frame. No CSS keyframes, `Math.random`, `Date.now` or network.
 - Loop: `npx tsc --noEmit` → `node scripts/stills.mjs` at key words → look at every image → fix.
 - **Full renders run on Modal, never on GitHub's runners** (owner, 22 NOV 2026). **The Modal render job is not built yet**;
