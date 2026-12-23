@@ -48,6 +48,7 @@ WSOC-TV, June and October 2026: https://www.wsoctv.com/news/local/hoa-fees-jump-
 Realtor.com, October 2026: https://www.realtor.com/news/trends/hoa-fees-magnolia-cove-north-carolina-foreclosure/
 
 The $7,500 figure was a first proposal and was not adopted. The split over 23 and 80 lots is our own arithmetic. The houses shown in 3D are illustrations on the real lot outlines.
+The exemption is our reading of Article Eight, Section 12(c). Section 2 also says no owner may "waive or otherwise be exempt"; both have been in the rules since 2020, and we know of no ruling on how they fit together. The association's lawyer says the developer paid the association's costs for years. The court results are given as the association describes them.
 Aerial photo: NC OneMap, NC CGIA, NC 911 Board.
 
 This video is general information, not financial or legal advice. Found a mistake? Tell us and we'll correct it here.
@@ -86,3 +87,4 @@ General information, not financial or legal advice.
 - Read the latest news on the court case and the fee, that week.
 - Check the chapter times against the final film.
 - The owner says when it goes public.
+- Settled 23 DEC 2026: the voice is licensed for commercial use (owner); no outside legal read (owner), so the sensitive lines were checked again against the records: `review/final_record_check.md`.
