@@ -217,6 +217,10 @@ for line in text.splitlines()[:20]:
     m = re.match(r"^[\s*•-]*\**(\w+)\**:\**\s*(.+?)\s*$", line)
     if m and m.group(1) in KEYS and m.group(1) not in fm:
         fm[m.group(1)] = m.group(2).strip("* ")
+# Drive's Markdown import can also join the whole block into one heading line: "## repo: X slug: Y ... verdict: Z"
+for line in text.splitlines()[:20]:
+    for m in re.finditer(r"\b(%s):\s*(.+?)(?=\s+(?:%s):|\s*$)" % (("|".join(KEYS),) * 2), line):
+        fm.setdefault(m.group(1), m.group(2).strip("* "))
 task = fm.get("task_type", "reply").split("#")[0].strip()
 out = dest or os.path.join(local, "review", f"gemini_{task}.md")
 os.makedirs(os.path.dirname(out), exist_ok=True)

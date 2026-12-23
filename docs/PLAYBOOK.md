@@ -257,7 +257,8 @@ addresses and account numbers of private people in every document. What the clou
 A worker on the owner's phone runs jobs from Drive `Studio-Queue/pending/`: `scripts/studio_job.sh fetch_media | fetch_transcript |
 fetch_clip | upload_vo | ping`. Use it first for anything on YouTube: the phone isn't blocked. Results land in the film's Drive folder; status in
 `Studio-Queue/running|done|failed/`, logs in `logs/`. A job still pending after 10 minutes means the worker is off: tell the owner once,
-never queue it twice. This channel's route is in the worker's private list on Drive (added 23 DEC 2026, under the old and new repo names).
+never queue it twice. This channel's route is in the worker's private list (added 23 DEC 2026, under the old and new repo names). The phone reads **its own copy**,
+`~/.studio_worker/routes.tsv`; a restart does not refresh it from Drive, only the installer does. "REJECTED: unknown repo" means the phone's copy lacks the line.
 
 ## 12. Sound
 - −14 LUFS, −1 dBTP in the final file, measured. Music at least 14 dB under the voice; effects never cover a word.
