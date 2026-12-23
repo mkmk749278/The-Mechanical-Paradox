@@ -332,7 +332,7 @@ Keep `GEMINI.md` and its Drive copy in step.
 
 ## 15. Tools
 `claims_check.py` facts and fairness · `spoken_english_check.py` script · `eleven_tts.py`, `vo_review.py`, `vo_timing.py`, `vo_sync.py`
-voice · `stills.mjs`, `render_shards.mjs`, `contact_sheet.py` picture · `export_cues.mjs`, `score_mix.py`, `music_pull.sh` sound ·
+voice · `stills.mjs`, `render_shards.mjs`, `cut_check.py`, `contact_sheet.py` picture · `export_cues.mjs`, `score_mix.py`, `music_pull.sh` sound ·
 `yt_demand.py` demand (about 100 searches a day, shared by every project on the same key) · `yt_channel.py`, `yt_upload.py`
 YouTube · `upload_gdrive.sh`, `gdrive_pull.sh`, `termux_fetch_to_drive.sh` files · `radar.sh` leads · `gemini_handoff.sh`, `bridge_inbox.sh`, `studio_job.sh` Gemini and the phone · `brand/build_art.py` art.
 
