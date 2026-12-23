@@ -1,42 +1,40 @@
-Here's a month of electricity for an average home in New Jersey. Six hundred and fifty kilowatt-hours. The bill is a hundred and fifty-six dollars.
+Two electric bills, from New Jersey. Same utility, same amount of power. A hundred and fifty-six dollars. And a hundred and eighty-three.
 
-And here's the next one. Same utility. Same six hundred and fifty. A hundred and eighty-three.
+Nobody left a light on. These are the state's own figures for an average home, before and after June first, twenty twenty-five. Twenty-seven dollars more a month. And the main reason doesn't get a line of its own.
 
-Nobody left a light on. The state worked out both numbers itself, for the summer of twenty twenty-five. Same power, twenty-seven dollars more.
-
-So which line went up? You can read this bill top to bottom, and it won't tell you. The supply price is higher. But the main reason the state gave is a charge that sits inside that price, and it doesn't get a line of its own.
-
-It's a charge for power plants to be ready. And across thirteen states, or parts of them, it's set at an auction most people have never heard of.
-
-Live outside that area? Power plants still have to be ready for you, too. So you probably pay for it, just in a different line. We'll get to yours.
+You can read the bill top to bottom, and it won't tell you. You'll see that the supply price went up. But the state says the biggest push came from a charge sitting inside that price. It isn't all of the twenty-seven. The state didn't say how much of it was. And neither does the bill.
 
 So let's open the line.
 
-This is the utility's own guide to its bill. Page three, in the small print, note five. It lists the charges inside the supply price. The energy, the capacity, the cost of moving it. And then one quiet little phrase. Combined, on customer bills.
+This is the utility's own guide to its bill. Page three, in the small print, note five. It lists what's inside the supply price. The energy, the capacity, the cost of moving it. All of it, combined on customer bills. To be fair, the state says the utility makes no profit on that power. It just passes the cost on.
 
 Capacity. That's the word we're looking for. So what is it?
 
 Think of a fire station. You don't only pay when there's a fire. You pay for the crew to be there, all night, in case. Capacity is that, for power plants. The grid operator calls it an insurance policy. And honestly, you want it. It's there for the hottest afternoon of the year, when everybody's air conditioning is on.
 
-So what does the insurance cost?
+Now, how you pay for it depends on where you live.
 
-The grid operator is called P.J.M. It runs the grid for sixty-seven million people, from New Jersey to Illinois. And it buys that promise, usually years ahead, in one big auction.
+From New Jersey, through Pennsylvania and Ohio, to Chicago, the price is set at an auction. That covers all or part of thirteen states, and Washington, D.C.
 
-The price is per day, for a block of power big enough for hundreds of homes. For eight years, it moved around. A hundred and sixty-five dollars at the top. Twenty-nine at the bottom.
+In a state like Georgia, the utility builds the plant, the state approves the cost, and it goes on your bill. It signed off the last big share of two new nuclear reactors. For a typical home, that was set to add about nine dollars a month.
 
-Then came the auction for the summer of twenty twenty-five. Two hundred and seventy.
+And in Great Britain, there's a capacity market too. Its cost is tucked inside the energy price cap.
 
-Now, don't be fooled by the size of that jump. Twenty-nine was the lowest price in all those years, so anything after it looks huge. But two hundred and seventy was still the highest of the lot. And the next two went higher.
+So one way or another, you're paying for the fire station. But that first auction is where the price took off.
 
-And that's how it reaches your kitchen. In Maryland, the state's consumer advocate put a number on two years of those auctions. Somewhere between ten and twenty-one dollars a month, depending on your utility, before any credits.
+It's run by the grid operator, P.J.M. It covers sixty-seven million people. The price is for one day, for enough power to run hundreds of homes. For eight years, it never went above a hundred and sixty-five dollars. Then, for the summer of twenty twenty-five, it hit two hundred and seventy.
+
+You might see that called a ten times jump. Almost. But only because the year before was the lowest of the lot. What matters is what came next. The next two went higher.
+
+And that's how it reaches your kitchen. In Maryland, the state's consumer advocate made a rough estimate for two years of those auctions. Ten to twenty-one dollars a month more, depending on your utility, before any credits.
 
 So why did it jump?
 
-There's an office whose whole job is to watch this market. It's independent, and it ran the auctions again on paper. Same power plants, same rules, but with the data centers taken out.
+There's an office whose whole job is to watch this market. It's independent, and it ran the auctions again on paper, with the data centers taken out.
 
 The difference, over four auctions, was twenty-nine billion dollars.
 
-That's its estimate. And it's a cost to everybody who buys power there. Not just the data centers.
+That's its estimate. And that's the auction's bill, not yours. But it's shared by everybody who buys power there. Not just the data centers.
 
 But here's the part I had to read twice.
 
@@ -44,44 +42,48 @@ Look at the auction held in July, twenty twenty-six. The forecast behind it had 
 
 About five thousand.
 
-So for every one that was there, about three more were growth still to come. Will it all be built? Maybe. But the price gets set on the forecast. And the watchdog says that without that forecast, there'd have been no shortage at all.
+So roughly three quarters of it was still to come. Will it all be built? Maybe. But the price gets set on the forecast. And the watchdog says that without the data centers in that forecast, there'd have been no shortage at all.
 
 Now, the data centers have an answer, and it's a real one.
 
-A big new customer can make your bill smaller. The poles and the wires cost about the same either way, so there's one more to split them with. And that has happened. A national lab looked at six years of prices. In the states where demand grew the most, average prices mostly fell, after inflation. For homes, it says, the picture is less clear.
+A big new customer can make your bill smaller. The poles and the wires cost about the same either way, so there's one more to split them with. And that has happened. A national lab looked at six years of prices. In the states where demand grew the most, average prices mostly fell, after inflation.
 
-The industry paid for a study of its own, and that found no evidence that data centers have been pushing up home bills. Though even that study says the risk isn't zero.
+And the industry paid for a study of its own. It found no evidence that other customers have been subsidizing data centers.
 
-And they're not the only cause. Fuel went up. Old wires are being replaced. Storms have to be paid for. And Maryland's consumer advocate says the auction's own rules pushed the price up, too.
+But both of them single out this grid. The lab uses this auction as its example of growth pushing prices up. And the industry's own summary puts about half of the recent jump down to data centers.
+
+The other half? Old plants closing. Not enough supply. And changes to the auction's own rules.
 
 So it's not one villain. It's one question. When somebody new needs a power plant, who pays for it?
 
 On December twenty-second, P.J.M. announced its newest auction. There's a cap on the price, and it hit the cap. For the fourth time in a row. And even at that price, it came up short. The grid wants about twenty percent to spare. It got eight.
 
-And where does the money go? Not to the data centers. It goes to the power plants, for the promise to be ready. And most of those are already standing. Of everything that auction bought, brand new plants were less than one percent.
+And where does the money go? Not to the data centers. Mostly, it goes to power plants, for the promise to be ready. And most of those are already standing. Of everything that auction bought, brand new plants were less than one percent.
 
-So why not just build more? They're trying. But the grid operator says the demand is coming twice as fast as anyone can build for it.
+So why not just build more? The grid operator says the demand is coming twice as fast as anyone can build for it.
 
-The head of the grid operator said it plainly that day. Existing consumers should not bear the costs of meeting that new demand.
+That new price starts in June, twenty twenty-nine. Unless somebody stops it. Consumer advocates have filed a complaint about the forecast, and the watchdog wants the auction run again. P.J.M. says the complaint should be denied.
 
-But this price is already set. It runs until the end of May, twenty thirty.
+But the head of P.J.M. also said this. Existing consumers should not bear the costs of meeting that new demand.
 
 So is anybody changing who pays?
 
-Remember New Jersey, where we started? In August, the state finished its own investigation of the auction. It said the main driver behind the high prices was data centers growing that fast. And it said they should carry the cost of their own new demand. There's already a state law. But one state, it says, can't fix a market that covers all the others.
+Remember New Jersey, where we started? In August, the state finished its own investigation of the auction. It said the main driver behind the high prices was data centers growing that fast. And it said they should carry the cost of their own new demand.
 
-Other states are trying, too. In Virginia, from January, twenty twenty-seven, the biggest power users get a class of their own. They sign up for fourteen years. And they pay for most of the wires they asked for, whether they use them or not. But the auction is a different bill. And that one is still shared.
+Then, in December, Washington moved. There's a new federal law. When a new data center connects, the extra cost of serving it can't be passed on to other customers. The rules are still being written. And we found nothing in it that takes back an auction price that's already been set.
 
-So tonight, take out your bill. You're looking for one word, supply. It might say generation, or price to compare. That's the line this charge lives in. Then find the price per kilowatt-hour, and look at the same month last year.
+So tonight, take out your bill. Look for one word, supply. It might say generation, or price to compare. Find the price per kilowatt-hour, and look at the same month last year.
 
-If you used the same, and that number moved, it wasn't your thermostat.
+If you used the same, and that number went up, the price changed. Not you. Some of that may be capacity. Some may be fuel. But now you know what to ask your utility. How much of this is capacity?
 
-Can you get away from it by switching supplier? Not really. Whoever sells you the power has to cover the capacity, too.
+No supply line? Then it may work the way it does in Georgia, inside the rates your state approved.
 
-Not in that area? Florida's largest utility has its own version. Its guide calls it capacity cost recovery, and puts it under the non-fuel charge. In the U.K., there's a capacity market too, and its cost is built into the energy price cap.
+Can you switch away from it? Not from the charge. You might find a better price, if your state lets you shop. But whoever sells you the power has to cover capacity, too.
 
-So is it a trick? No. It's written down, in rate books and auction reports. It just isn't written on the one page they send you.
+And those New Jersey bills? A year later, for that same average home, the state's figure went down. By about three dollars.
 
-You always thought that bill was for the power you used. Part of it is for the power somebody might need.
+So is it a trick? No. It's written down, in rate books and auction reports. It just may not be on the page they send you.
+
+Most of us think of that bill as the power we used. Part of it is for the power somebody might need.
 
 Next time, your home insurance. And a photo of your roof that you never saw.

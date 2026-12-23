@@ -60,5 +60,5 @@ arithmetic). "There would have been no shortfall but for the forecast data cente
 
 ## Who pays for the wires
 - Ohio PUCO, 9 JUL 2025: AEP Ohio ordered to file data center tariffs; adopted settlement. The 85% minimum is press-reported: open the order.
-- **Virginia SCC, PUR-2025-00037, final order 25 NOV 2025: new class GS-5 for 25 MW or more and a 75% load factor, effective 1 JAN 2027**; 14-year contracts;
+- **Virginia SCC, PUR-2025-00058, final order 25 NOV 2025: new class GS-5 for 25 MW or more and a 75% load factor, effective 1 JAN 2027**; 14-year contracts;
   minimum charges of 85% (distribution), 85% (transmission) and 60% (generation) of contracted demand. Starts nine days from today: a dated hook.

@@ -1,5 +1,5 @@
 # Electric bill: treatment (23 DEC 2026, draft 1)
-**Title (locked, Gemini's pick):** Same Electricity, $27 More: The Charge Your Bill Doesn't Show. **Thumbnail:** two plain bills, both 650 kWh, $156 and $183, the second torn
+**Title (locked, Gemini's pick):** Same Electricity, $27 More: The Main Reason Isn't on the Bill. **Thumbnail:** two plain bills, both 650 kWh, $156 and $183, the second torn
 open at the supply line. No logo. **Challengers:** "Electric Bills From $156 to $183 for the Exact Same Power"; "Why Electric Bills Jumped $27 for the Exact Same Power".
 **Length:** about 7:30. **Voice:** Dave. **Never "hidden"**: the cost is in public tariffs; the bill doesn't print it.
 **What ours adds:** others filmed the data centers or explained the auction. We start on one bill, open the line, and show that most of the demand behind the price was still a forecast.
@@ -24,3 +24,11 @@ open at the supply line. No logo. **Challengers:** "Electric Bills From $156 to 
 - "Main reason the state gave", never "the cause". Data centers are never the only cause, and never "don't exist". No company is the villain; the coalition's study is named with its funder.
 - The jump is never shown without the eight years before it. The $29B is the market monitor's estimate.
 - Re-check on release day: the request to rerun the auction, Virginia's start on 1 JAN 2027, UK cap figures.
+
+
+## Changes after round 1 reviews (23 DEC 2026)
+- Title: the colon made the whole $27 equal the charge. Now: *Same Electricity, $27 More: The Main Reason Isn't on the Bill*.
+- Thumbnail: +$27 sits on the supply line, with a small "NJ average, state figures"; never the word capacity beside it.
+- New order: the "where do you live" sort (auction area, Georgia, Great Britain) comes right after the fire station. Virginia, Ohio and Florida are cut.
+- On screen, not spoken: Baltimore's own 2025/26 price ($466), 16,313 MW short, docket EL27-21.
+- **Release day:** recheck docket EL27-21 and the new law's rules.
