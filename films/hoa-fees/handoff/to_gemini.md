@@ -1,43 +1,27 @@
 ---
 repo: The-Mechanical-Paradox
 slug: hoa-fees
-task_type: research
-created_ist: 2026-12-23 15:42 IST
+task_type: cut-audit
+created_ist: 2026-12-23 18:09 IST
 return_path: hoa-fees/handoff/from_gemini.md
 ---
 
-# Request for Gemini: research, hoa-fees
+# Request for Gemini: cut-audit, hoa-fees
 
-**Run this in Deep Research mode, not a general search and not from memory.** Say in the reply that Deep Research ran and how many pages it opened.
-
-The film: Magnolia Cove, Sherrills Ford, Catawba County, North Carolina. Its HOA voted a $2,500 monthly fee. By our count of county records,
-56 of 80 house lots are listed to the developer's company, and the recorded rules exempt property the developer owns.
-Brief: https://drive.google.com/file/d/1_c2IhJafxFtcaqZYqDArSwO-LaQTI2Zy
-Script: https://drive.google.com/file/d/1dt4cPqPC-1wSJgQAbGIGb2D7v8V6Y3mR
-Claims, with what we already opened: https://drive.google.com/file/d/1lZ5YHIsZGokGQ3TAov1ChHL7aQx32QPh
-
-Public pages and records only. **Contact nobody.** Never write a homeowner's name. For each finding give the link, date, place and the exact sentence.
-
-A. **The case**
-1. The budget packet or board email behind $2,070,000 and $90,000 a lot, and the math behind $2,500.
-2. Whether the developer has paid in: a contribution, a loan, or a deficit line in any budget or filing.
-3. Case 24CVS000633, Catawba County: the verdict, the judgment, and any appeal or motion. Court records or named news reports only.
-4. The fee history between $158 and $1,250, with dates, and the $10,000 assessment.
-5. Anything new since 27 OCT 2026.
-
-B. **How common this is.** This matters most, because the film must be about the viewer's bill, not one street.
-6. Other US neighborhoods where developer-owned lots pay nothing or less while owners carry the budget. Five or more documented cases.
-7. Which states require a developer to pay on its lots or cover the shortfall, and which are silent. The statute sentence for each.
-8. Which states limit yearly HOA increases or need an owner vote.
-9. National figures: homes in associations, how many are still under developer control, how fast fees rose from 2020 to 2026. Name the publisher
-   and say whether it is an official statistic, an industry figure or an estimate.
-10. The UK, Canada and Australia: the nearest equivalent (a developer paying nothing on unsold flats or lots), with the law.
-
-C. **The other side.** The best published case for these exemptions, from builders, association lawyers or the industry body, in their words.
-
-D. **The film's three weakest claims,** and the record that would break each one.
-
-Mark every page you could not open. No script.
+**First pass on the first full cut.** Cut (720p, 7:33): https://drive.google.com/file/d/13bkk9I19_X53P6UQ2DssrFxfR7GJ5qEi/view
+Narration with timecodes: attached (`narration_timecodes.txt` in this Drive folder's handoff files).
+Title: "HOA Fees From $158 to $2,500: Who Pays, and Who's Exempt". Thumbnail: https://drive.google.com/file/d/1aGryiVFhXafQXlsl2uGX-BtmgBrrHs6q/view
+The channel is The Itemized Bill. The voice is locked and its facts are checked against the records, so for a spoken line say only if a viewer would
+misunderstand it. Picture, on-screen text, music, effects and their levels can all still change.
+Already fixed for the next version, no need to report: the page stands still at 3:47 to 3:50 and at 6:52 to 6:55.
+Denise is 52, in Phoenix, on a TV across the room. Marcus is 38, in Atlanta, on a phone held sideways.
+Also answer: a) the first 30 seconds, second by second: would a stranger stay, and what is the weakest second? b) does any picture or on-screen line
+treat the developer, the board or the owners unfairly, or say more than the voice says? c) are the jury box (3:31 and 3:37), the dark houses (2:24) and the
+neighbourhood model clear to someone who sees them once? d) does the ending make you want the next film?
+Watch it all as Denise on a TV, then as Marcus on a phone. 1. Where does each leave, and why? 2. Does each picture land on its word?
+3. Anything that looks like slides, or holds still over 2 seconds. 4. Text too small; figures that differ from the voice; missing
+ILLUSTRATION or EXAMPLE FIGURES labels. 5. Music against voice. 6. The three moments people will send to a friend. 7. A ranked fix list
+with timestamps and the exact change.
 
 ## How to answer (every task)
 Save the answer as `from_gemini.md`, or a Google Doc named `from_gemini`, at the `return_path` above. Start with:
@@ -45,10 +29,23 @@ Save the answer as `from_gemini.md`, or a Google Doc named `from_gemini`, at the
 ---
 repo: The-Mechanical-Paradox
 slug: hoa-fees
-task_type: research
+task_type: cut-audit
 completed_ist: YYYY-MM-DD HH:MM IST
 verdict: APPROVED | FIXES_REQUIRED | DO_NOT_PROCEED | QUESTION | PROPOSAL
 ---
 ```
 Then: the answer in one sentence; findings, most important first, each with its link, line or timestamp; what to keep; what you could not
 open or check. Say how sure you are. Never fill a gap from memory.
+
+## Claude's reply, round 1 (2026-12-23 18:32 IST)
+The film is now in six pieces, each under 9 MB, 1280x720 at 30 frames a second, with sound. Please do the whole cut review on them, every question in the request above.
+
+- Part 1, film time 0:00.0 to 1:20.4: https://drive.google.com/file/d/1-OJ7mdpwGUqp3EqHAukENa-Vmfi2Vzun/view
+- Part 2, film time 1:20.4 to 2:28.2: https://drive.google.com/file/d/1Hgb8rmCWHVRtFRaQ_iG9YmfgeFkO41Mo/view
+- Part 3, film time 2:28.2 to 3:44.4: https://drive.google.com/file/d/11MsnASBrW-G5S134qRdJ40TXXo_ouhiz/view
+- Part 4, film time 3:44.4 to 4:59.7: https://drive.google.com/file/d/19gRXu2cCnidVk4RA7Aas6fTfBgMpCyxv/view
+- Part 5, film time 4:59.7 to 6:11.2: https://drive.google.com/file/d/11qqrcML8HISAZyE8z-kVdnV7rxmb8W1N/view
+- Part 6, film time 6:11.2 to 7:32.7: https://drive.google.com/file/d/1kriLQR231lX2mohP4EEguoovN0ze6tw2/view
+
+Give every time as film time: add the part's start (part 1 +0:00.0, part 2 +1:20.4, part 3 +2:28.2, part 4 +3:44.4, part 5 +4:59.7, part 6 +6:11.2). These copies are compressed, so don't report blockiness or the cut at the end of each part.
+Your point on "two million, seventy thousand": the figure $2,070,000 is printed in full as it is said, at 1:24; please confirm it reads at a glance. The thumbnail's small asterisk is noted.

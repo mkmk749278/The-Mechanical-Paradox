@@ -31,6 +31,12 @@ on:
       tail_frames:
         description: "picture after the voice ends, in frames (hoa-fees: 620)"
         default: "0"
+      frames:
+        description: "the composition's own length in frames, for a Short (0 = the film: the voice plus tail_frames)"
+        default: "0"
+      mix:
+        description: "the sound file in Drive <film>/mix/"
+        default: "mix.wav"
       seconds:
         description: "shard length in s (30 for review cuts; 5 for the 4K master, dealt round-robin over the runners)"
         default: "30"
@@ -57,12 +63,14 @@ jobs:
           FILM: ${{ inputs.film }}
           RUNNERS: ${{ inputs.runners }}
           TAIL: ${{ inputs.tail_frames }}
+          FRAMES: ${{ inputs.frames }}
           SECONDS_PER: ${{ inputs.seconds }}
         run: |
           python3 - <<'EOF' >> "$GITHUB_OUTPUT"
           import json, os
           t = json.load(open(f"films/{os.environ['FILM']}/vo/timing.json"))
-          total, per = t["durationInFrames"] + int(os.environ.get("TAIL") or 0), int(float(os.environ["SECONDS_PER"]) * t["fps"])
+          total = int(os.environ.get("FRAMES") or 0) or t["durationInFrames"] + int(os.environ.get("TAIL") or 0)
+          per = int(float(os.environ["SECONDS_PER"]) * t["fps"])
           starts = list(range(0, total, per))
           n = int(os.environ["RUNNERS"])
           if not 1 <= n <= 18:
@@ -148,7 +156,7 @@ jobs:
         shell: bash
         run: |
           node scripts/render_shards.mjs . ${{ inputs.comp }} out --seconds ${{ inputs.seconds }} --join-only \
-            --audio mix/mix.wav --out "${{ inputs.name }}" 2>&1 | grep -vE "differing memory|CGroup|MemAvailable|--memory flag|lower amount of memory"
+            --audio "mix/${{ inputs.mix }}" --out "${{ inputs.name }}" 2>&1 | grep -vE "differing memory|CGroup|MemAvailable|--memory flag|lower amount of memory"
           rm -rf out
           ffprobe -v error -show_entries format=duration,bit_rate:stream=codec_name,width,height,r_frame_rate -of compact "${{ inputs.name }}"
       - name: Film to Drive

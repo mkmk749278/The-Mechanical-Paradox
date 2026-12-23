@@ -220,9 +220,9 @@ export const ThumbJump: React.FC = () => (
 		<div style={{position: 'absolute', left: 215, top: 110, whiteSpace: 'nowrap', fontFamily: fontStacks.display, fontWeight: 900, fontSize: 104, letterSpacing: '-0.02em', color: colors.ink, transform: 'rotate(2deg)'}}>MONTHLY HOA FEE</div>
 		<div style={{position: 'absolute', left: 230, top: 280, fontFamily: fontStacks.display, fontWeight: 900, fontSize: 240, color: colors.ink, transform: 'rotate(2deg)'}}>$158</div>
 		<div style={{position: 'absolute', left: 205, top: 414, width: 680, height: 30, borderRadius: 6, background: colors.charge, transform: 'rotate(-5deg)'}} />
-		<div style={{position: 'absolute', left: 230, top: 610, width: 1560, height: 350, background: colors.marker, transform: 'rotate(-2deg)', boxShadow: '0 40px 70px rgba(0,0,0,0.45)', display: 'flex', alignItems: 'center', paddingLeft: 60, fontFamily: fontStacks.display, fontWeight: 900, fontSize: 380, letterSpacing: '-0.04em', color: colors.ink}}>
+		<div style={{position: 'absolute', left: 230, top: 610, width: 1610, height: 350, background: colors.marker, transform: 'rotate(-2deg)', boxShadow: '0 40px 70px rgba(0,0,0,0.45)', display: 'flex', alignItems: 'center', paddingLeft: 60, fontFamily: fontStacks.display, fontWeight: 900, fontSize: 380, letterSpacing: '-0.04em', color: colors.ink}}>
 			$2,500
-			<span style={{position: 'absolute', right: 24, top: -18, fontSize: 300, lineHeight: 1, color: colors.charge}}>*</span>
+			<span style={{position: 'absolute', right: 26, top: -34, fontSize: 460, lineHeight: 1, color: colors.charge}}>*</span>
 		</div>
 	</Table>
 );

@@ -1,0 +1,13 @@
+file,what,source,licence,credit,note
+aerial.jpg,"Aerial photo of the neighbourhood, flown 10 MAR 2026",https://services.nconemap.gov/secure/rest/services/Imagery/Orthoimagery_Latest/ImageServer,Free and unrestricted use (nconemap.gov/pages/terms),"NC OneMap, NC CGIA, NC 911 Board","640 x 360 m, EPSG:32119, centred on the lots; shown unaltered except for dimming"
+aerial_wide.jpg,"The same photo, 1920 x 1080 m around the lots",https://services.nconemap.gov/secure/rest/services/Imagery/Orthoimagery_Latest/ImageServer,Free and unrestricted use (nconemap.gov/pages/terms),"NC OneMap, NC CGIA, NC 911 Board",Background around aerial.jpg
+decl_03.jpg,"Declaration, Book 3617 Page 339: Declarant Control Period",https://magnoliacovehoa.com/documents,"Recorded public document, shown for reporting",Catawba County Register of Deeds,PDF page 3
+decl_18.jpg,"Declaration, Book 3617 Page 354: the 20% limit",https://magnoliacovehoa.com/documents,"Recorded public document, shown for reporting",Catawba County Register of Deeds,PDF page 18
+decl_23.jpg,"Declaration, Book 3617 Page 359: exempt property",https://magnoliacovehoa.com/documents,"Recorded public document, shown for reporting",Catawba County Register of Deeds,PDF page 23
+decl_19.jpg,"Declaration, Book 3617 Page 355: fee starts when first occupied",https://magnoliacovehoa.com/documents,"Recorded public document, shown for reporting",Catawba County Register of Deeds,PDF page 19
+decl_22.jpg,"Declaration, Book 3617 Page 358: budget deficits",https://magnoliacovehoa.com/documents,"Recorded public document, shown for reporting",Catawba County Register of Deeds,PDF page 22
+page_statement.jpg,"The association's public statement",https://magnoliacovehoa.com/statement,Shown for reporting and comment,Magnolia Cove HOA,Captured 23 DEC 2026; cropped
+page_nc.jpg,"N.C. Gen. Stat. 47F-3-103",https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_47F/GS_47F-3-103.html,State law, public record,North Carolina General Assembly,Captured 23 DEC 2026; cropped
+page_az.jpg,"A.R.S. 33-1803",https://www.azleg.gov/ars/33/01803.htm,State law, public record,Arizona State Legislature,Captured 23 DEC 2026; cropped
+page_ca.jpg,"Cal. Code Regs. tit. 10, 2792.16",https://www.law.cornell.edu/regulations/california/10-CCR-2792.16,State regulation text, shown for reporting,Cornell LII,Captured 23 DEC 2026; cropped
+page_fl.jpg,"Florida Statutes 720.308 (2026)",https://www.flsenate.gov/Laws/Statutes/2026/0720.308,State law, public record,The Florida Senate,Captured 23 DEC 2026; cropped

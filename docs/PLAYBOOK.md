@@ -165,7 +165,9 @@ from the word timings: about half a second after a dry line, 1.5–2.5 seconds a
 Eleven v4 ignores its speed setting, and never time-stretch.
 
 ### 7.6 The voice
-"Dave - Coach, American Male", `config/voice.yaml`. The whole narration goes in as one block (v4 takes 10,000 characters),
+**Every take goes through Resemble Enhance on Modal** (owner, 23 DEC 2026): raw take in Drive `<slug>/vo/raw/`, run `modal-enhance.yml`, result in
+`<slug>/vo/enhanced/` (about $0.05). It is used only if it is at least as good: same words, same length, no new noise. Then level and time it.
+"Dave - Coach, American Male", `config/voice.yaml`. Measured times come from the heard words (`takes/bNN.words.json`, §10.4). The whole narration goes in as one block (v4 takes 10,000 characters),
 split only at a chapter turn when longer. Two takes. Measure each with `vo_review.py`: every word and number as written, pace,
 drift, loudness. A mispronounced name is respelled for the voice only, in `script/say.json`.
 **The session's API key is on the free tier.** Final narration comes from the owner's paid account: give the blocks as
@@ -234,16 +236,17 @@ Strict TypeScript, no `any`. Everything from `useCurrentFrame()`. Assets through
 
 ### 10.4 Timing
 `vo_timing.py` joins the takes and times every word; `vo_sync.py films/<slug> --wav …` must pass before every render.
-`provisional_timing.py` gives a stand-in so scenes can start early. *Why:* a voice once slid 2.3 seconds behind its picture, and
+A film's own pauses go in `vo/pauses.json`. `provisional_timing.py` gives a stand-in so scenes can start early. *Why:* a voice once slid 2.3 seconds behind its picture, and
 ten cuts missed it because every check read the same wrong clock. Check against the audio itself.
 
 ### 10.5 Rendering
-- **Modal, never GitHub's runners** (owner, 22 NOV 2026): GitHub removed another repo over video rendering.
-- **To build before film 1's first cut:** a Modal job that bundles once, renders 5-second shards in parallel, joins, lays the
-  mix, uploads to Drive. `scripts/render_shards.mjs` already does the sharding, the flash check and the join; the retired workflow
-  in history (`bca2ea1`, `.github/workflows-retired/remotion-render.yml`) shows the order. Modal tokens are **not** in the
-  session's environment (checked 23 DEC 2026), so the owner adds them.
-- `--scale 2/3` as a fraction; a decimal gives a non-integer frame and fails. 3D uses `swangle`. Mount a 3D canvas only while it
+- **GitHub's runners, at most 18 at once, for 720p and 4K** (owner, 23 DEC 2026; replaces Modal-only). `.github/workflows/remotion-render.yml`
+  plans the shards, renders them, joins them under the mix and puts the film in Drive `<slug>/renders/`. Before it: media in Drive
+  `<slug>/render-media/`, the mix in `<slug>/mix/mix.wav`, and a look at what else is running. *Known risk:* GitHub removed another repo
+  over video rendering, so keep every film's media, mix and masters in Drive, and don't render what a still can answer.
+- **Time a few frames of every kind of 3D shot before a full render.** Stacked full-screen layers are the cost under software GL: 45 pages in a
+  pile took 1.9 seconds a frame, eight pages and a block 0.8 (HOA film).
+- `--scale 2/3` as a fraction; a decimal gives a non-integer frame and fails. 3D uses `swangle`. Mount a 3D canvas only with its textures loaded, and only while it
   is visible. Hold the frame until every image has loaded.
 
 ## 11. Assets
@@ -293,7 +296,9 @@ addresses. Replies use facts from `claims.csv`, give no advice, and never accuse
 ### 13.5 The package, every film
 Three thumbnails; title and description as click-to-copy blocks (what it covers, chapters, the main records with links, "not
 financial, legal or medical advice"); English subtitles from the script; pinned question; end screen; two or three Shorts, each
-one surprising line that works alone. Saved in `films/<slug>/youtube/`. Upload with `scripts/yt_upload.py` as private first;
+one surprising line that works alone, built upright (1080x1920) from the film's own 3D and never cropped from the wide cut. `films/<slug>/shorts.json`
+lists the sentences; `scripts/short_mix.py` cuts the sound from it; render with `remotion-render.yml` and its `frames` and `mix` inputs.
+Facts stay inside x 60-940, y 200-1550. Saved in `films/<slug>/youtube/`. Upload with `scripts/yt_upload.py` as private first;
 making it public is the owner's word.
 
 ## 14. Gates before the owner sees a cut
@@ -326,14 +331,23 @@ dispatcher wakes a free Gemini within about 10 minutes (`status <slug>` shows a 
 one check-in after 45 minutes in case it doesn't. `pull <slug>` → `review/gemini_<task>_check.md`: for a task it leads, record the decision
 and any overrule with its reason; otherwise CONFIRMED / PARTLY / NOT CONFIRMED. No answer in 90 minutes: decide without it and say so.
 Keep `GEMINI.md` and its Drive copy in step.
+**Gemini opens Drive files under 10 MB only** (23 DEC 2026: it couldn't open a 262 MB cut, and a round was lost). Send a cut as pieces of about 75 s,
+720p30 at about 720 kb/s, split where the film cuts, with each piece's start time; audio as MP3.
 
 ## 15. Tools
 `claims_check.py` facts and fairness · `spoken_english_check.py` script · `eleven_tts.py`, `vo_review.py`, `vo_timing.py`, `vo_sync.py`
-voice · `stills.mjs`, `render_shards.mjs`, `contact_sheet.py` picture · `export_cues.mjs`, `score_mix.py`, `music_pull.sh` sound ·
+voice · `stills.mjs`, `render_shards.mjs`, `cut_check.py`, `glitch_scan.py`, `contact_sheet.py` picture · `export_cues.mjs`, `score_mix.py`, `music_pull.sh` sound ·
 `yt_demand.py` demand (about 100 searches a day, shared by every project on the same key) · `yt_channel.py`, `yt_upload.py`
 YouTube · `upload_gdrive.sh`, `gdrive_pull.sh`, `termux_fetch_to_drive.sh` files · `radar.sh` leads · `gemini_handoff.sh`, `bridge_inbox.sh`, `studio_job.sh` Gemini and the phone · `brand/build_art.py` art.
 
 ## 16. Lessons (newest first)
+**23 DEC 2026, first cuts of film 1**
+- *One bad frame in the 4K.* At one camera angle the renderer stretched a photo over its whole triangle for a frame; the brightness test barely saw
+  it. **Rule:** `glitch_scan.py` on every master and Short; big textured planes are tiled. A single bad frame is patched (its shard only), not a new render.
+- *Shots froze near their end.* Shot-long moves used an in-out curve that dies away. **Rule:** `ease.drift` for any move as long as its shot;
+  `cut_check.py` lists every hold.
+- *Long runs of documents.* 37 seconds of one page. **Rule:** a page shows the words, then the picture shows what they do; no run over about 12 seconds.
+
 **23 DEC 2026, before film 1**
 - *An outside script can sound perfect and be false.* The voice-test text said an average HOA fee is $420. The Census Bureau's
   2024 figure is a **median of $135 a month** among owners who pay one. **Rule:** no line from any review or AI enters a script
@@ -353,12 +367,12 @@ YouTube · `upload_gdrive.sh`, `gdrive_pull.sh`, `termux_fetch_to_drive.sh` file
 ### 17.1 The owner's (23 DEC 2026)
 0. Claude is the channel admin and decides with Gemini (§14.2, `CLAUDE.md`). 1. The channel becomes The Itemized Bill: household bills and money math. 2. Voice: Dave. 3. First three films, in order: HOA
 fees; Where $100,000 Goes; health insurance denials. 4. Docs, brand and repo first, then the film.
-Earlier and still standing: renders on Modal only; no fixed length; polished only; the newest Eleven vN model.
+Earlier and still standing: renders on GitHub's runners (18 at most); no fixed length; polished only; the newest Eleven vN model.
 
 ### 17.2 Open
 - Done 23 DEC 2026: name, handle, picture, banner, description and keywords live; the three earlier films unlisted (owner).
 - Trademark search for the name: not done. YouTube handle and `theitemizedbill.com` looked free on 23 DEC 2026.
-- The commercial licence of the owner's ElevenLabs plan; Modal tokens in the environment.
+- The commercial licence of the owner's ElevenLabs plan.
 - **After three films:** compare impressions, click-through and minutes watched, then keep, adjust or stop.
 
 ### 17.3 The first three films

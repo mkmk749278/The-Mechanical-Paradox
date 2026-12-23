@@ -55,12 +55,15 @@ def main() -> None:
     path = Path(a.film) / "vo" / "timing.json"
     t = json.loads(path.read_text())
     fps, S = t["fps"], t["sentences"]
+    own = Path(a.film) / "vo" / "pauses.json"  # the film's own pauses (vo_timing.py)
+    p = json.loads(own.read_text()) if own.exists() else {}
+    gaps = {*GAPS, *p.get("breath", {}).values(), *p.get("after", {}).values()}
     runs, total, sr = zero_runs(Path(a.wav))
     if len(runs) != len(S) - 1:
         sys.exit(f"{len(runs)} silences for {len(S)} sentences: not a vo_timing.py join")
     for r0, r1 in runs:
-        if min(abs((r1 - r0) - g) for g in GAPS) > 0.002:
-            print(f"silence of {r1 - r0:.4f} s at {r0:.3f} s is not one of {GAPS}", file=sys.stderr)
+        if min(abs((r1 - r0) - g) for g in gaps) > 0.002:
+            print(f"silence of {r1 - r0:.4f} s at {r0:.3f} s is not one of {sorted(gaps)}", file=sys.stderr)
             sys.exit(2)
     if abs(total - t["duration"]) > 0.002:
         sys.exit(f"wav is {total:.3f} s, timing.json says {t['duration']} s: different files")
