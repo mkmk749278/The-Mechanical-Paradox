@@ -12,7 +12,12 @@ export type SfxName =
 	| 'torque_whine' // load rising in a drive
 	| 'transformer_rise' // heat building (50 → 120 Hz buzz)
 	| 'flow_sweep' // filtered pink noise as a boundary layer clings or lets go
-	| 'whoosh';
+	| 'whoosh'
+	| 'stamp' // a rubber stamp on paper
+	| 'coin' // a coin set down on the counter
+	| 'counter_land' // a big number landing
+	| 'paper_tear'
+	| 'paper_turn'; // a page turned or slid onto the table
 
 export type SfxCue = {frame: number; sfx: SfxName; gainDb: number; pan?: number};
 

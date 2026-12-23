@@ -1,0 +1,129 @@
+{
+ "note": "music only from the channel's library; it stops for the three reveals and steps back for the dispute",
+ "music_db": -7.6,
+ "sfx_db": -4,
+ "slots": [
+  {
+   "track": "Curious Pulse",
+   "from": 0,
+   "to": "s:6-0.1",
+   "fade_in": 0.4,
+   "fade_out": 0.3,
+   "why": "cold open, up to the first reveal"
+  },
+  {
+   "track": "Curious Pulse",
+   "from": "s:6+1.2",
+   "to": "s:16+0.5",
+   "offset": 22,
+   "fade_in": 0.8,
+   "fade_out": 1.5,
+   "why": "what the film does, the place"
+  },
+  {
+   "track": "Tolerance",
+   "from": "s:16-0.5",
+   "to": "s:27-0.15",
+   "fade_in": 1.2,
+   "fade_out": 0.25,
+   "why": "the fee ladder and the sum"
+  },
+  {
+   "track": "Tolerance",
+   "from": "s:28",
+   "to": "s:34+0.2",
+   "offset": 42,
+   "fade_in": 1.0,
+   "fade_out": 0.4,
+   "why": "the count"
+  },
+  {
+   "track": "Clockwork Mechanism",
+   "from": "s:35",
+   "to": "s:46+0.2",
+   "fade_in": 1.0,
+   "fade_out": 1.5,
+   "why": "the rules, line by line"
+  },
+  {
+   "track": "Clockwork Mechanism",
+   "from": "s:52",
+   "to": "s:59+0.5",
+   "offset": 60,
+   "fade_in": 1.0,
+   "fade_out": 1.5,
+   "why": "the split"
+  },
+  {
+   "track": "Tolerance",
+   "from": "s:59",
+   "to": "s:75+0.5",
+   "offset": 84,
+   "gain_db": -3,
+   "fade_in": 1.5,
+   "fade_out": 2.0,
+   "why": "both sides of the dispute: low and neutral"
+  },
+  {
+   "track": "Curious Pulse",
+   "from": "s:75",
+   "to": "s:82-0.15",
+   "offset": 70,
+   "fade_in": 1.2,
+   "fade_out": 0.3,
+   "why": "the limit"
+  },
+  {
+   "track": "Curious Pulse",
+   "from": "s:83",
+   "to": "s:91+1.2",
+   "offset": 105,
+   "fade_in": 1.2,
+   "fade_out": 1.5,
+   "why": "one lot, the vote"
+  },
+  {
+   "track": "The Answer",
+   "from": "s:93",
+   "to": "s:111+0.5",
+   "gain_db": -1,
+   "fade_in": 1.5,
+   "fade_out": 2.0,
+   "why": "in fairness, and the other states"
+  },
+  {
+   "track": "Clockwork Mechanism",
+   "from": "s:111",
+   "to": "s:122+0.5",
+   "offset": 20,
+   "fade_in": 1.2,
+   "fade_out": 1.5,
+   "why": "the three words"
+  },
+  {
+   "track": "The Answer",
+   "from": "s:122",
+   "to": "s:129-0.1",
+   "offset": 100,
+   "fade_in": 1.5,
+   "fade_out": 1.2,
+   "why": "the last question"
+  },
+  {
+   "track": "Landing",
+   "from": "s:129",
+   "to": "end+10.3",
+   "fade_in": 1.0,
+   "fade_out": 3.0,
+   "why": "next film and the mark"
+  }
+ ],
+ "rooms": [
+  {
+   "what": "room",
+   "from": 0,
+   "to": "end+10.3",
+   "gain_db": -34
+  }
+ ]
+}

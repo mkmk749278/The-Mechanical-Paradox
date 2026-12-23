@@ -94,8 +94,8 @@ voice never is. Say "you" and "your bill". Short spoken sentences. State the wor
   1920×1080; 720p review (`--scale 2/3`), 4K master (`--scale 2`) only after the cut is approved (Your role).
 - Every animation is a pure function of the frame. No CSS keyframes, `Math.random`, `Date.now` or network.
 - Loop: `npx tsc --noEmit` → `node scripts/stills.mjs` at key words → look at every image → fix.
-- **Full renders run on Modal, never on GitHub's runners** (owner, 22 NOV 2026). **The Modal render job is not built yet**;
-  it must exist and be tested before film 1's first cut. State the expected cost before going past the free credit.
+- **Full renders run on Modal, never on GitHub's runners** (owner, 22 NOV 2026). The job is `scripts/modal_render.py`
+  (PLAYBOOK §10.5): `--test` first. State the expected cost before going past the free credit.
 
 ## Owner and workflow
 - The owner works **only from an Android phone**. Everything runs in cloud sessions or on Modal; every result opens on a

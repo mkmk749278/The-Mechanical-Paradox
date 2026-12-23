@@ -104,6 +104,16 @@ def synth(name: str, seed: int, dur: float = 0) -> np.ndarray:
         grains = np.convolve(grains, np.hanning(120), mode="same")
         shape = np.sin(np.linspace(0, np.pi, n)) ** 0.6
         return x * (0.3 + grains * 2.5) * shape * 0.6
+    if name == "paper_turn":  # a page turned: a soft swish of paper, then a light tap as it lands
+        n = int(0.55 * SR)
+        t = np.arange(n) / SR
+        swish = _band(rng.standard_normal(n), 900, 6500) * np.exp(-((t - 0.17) / 0.085) ** 2)
+        rustle = np.abs(_low(rng.standard_normal(n), 55, 2))
+        rustle /= np.max(rustle) + 1e-9
+        k = int(0.33 * SR)
+        tap = np.zeros(n)
+        tap[k:] = _low(rng.standard_normal(n - k), 1800) * _env(n - k, 0.001, 0.02)
+        return swish * (0.35 + rustle) + tap * 0.7
     if name == "counter_land":
         n = int(1.2 * SR)
         t = np.arange(n) / SR

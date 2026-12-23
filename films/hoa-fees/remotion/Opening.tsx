@@ -169,6 +169,7 @@ const DocumentShot: React.FC = () => {
 	const away = tween(f, long - 30, long + 34, 0, 1, ease.camera);
 	const into = tween(f, open, open + 80, 0, 1, ease.camera);
 	const slow = tween(f, CUT.names, OPENING_FRAMES, 0, 1);
+	const landed = Math.max(0, Math.min(PAGES - 2, Math.floor((f - long + 16 - 26) / 2.6)));
 	return (
 		<Table light={{x: 0.52, y: 0.5}}>
 			{ready && page ? <Desk3D shot={{from: [1.6 - 2.6 * slow - 0.4 * into, 7.6 + 1.4 * away - 3.6 * into, 5 + 1.4 * away - 3.2 * into], to: [0.9 * away - 0.9 * into, 0.3, 0.1 - 0.5 * into]}}>
@@ -194,16 +195,26 @@ const DocumentShot: React.FC = () => {
 							if (f < at) return null;
 							const j = (k: string): number => random(`sheet-${k}-${i}`) - 0.5;
 							const top = i === PAGES - 1;
+							// Two landed pages above hide this one: every sixth stays as plain paper for the ragged edge, and one block
+							// stands in for the rest (45 full sheets took two seconds a frame to draw).
+							const covered = i + 2 < PAGES && f > at + 2 * 2.6 + 21;
+							if (covered && i % 6 !== 0) return null;
 							return (
-								<mesh key={i} position={[j('x') * 0.14 * (top ? 0 : 1), 0.02 + i * 0.022 + (1 - fall) * 5, j('z') * 0.14 * (top ? 0 : 1)]} rotation={[-Math.PI / 2 + (1 - fall) * 0.4, 0, j('r') * (top ? 0 : 0.05)]} castShadow receiveShadow>
+								<mesh key={`${i}-${covered}`} renderOrder={-i} position={[j('x') * 0.14 * (top ? 0 : 1), 0.02 + i * 0.022 + (1 - fall) * 5, j('z') * 0.14 * (top ? 0 : 1)]} rotation={[-Math.PI / 2 + (1 - fall) * 0.4, 0, j('r') * (top ? 0 : 0.05)]} castShadow receiveShadow={!covered}>
 									<boxGeometry args={[4.7, 6.08, 0.018]} />
-									{[0, 1, 2, 3, 4, 5].map((k) => (
+									{covered ? <meshLambertMaterial color={colors.paper_edge} /> : [0, 1, 2, 3, 4, 5].map((k) => (
 										<meshStandardMaterial key={k} attach={`material-${k}`} color={k === 4 ? '#FFFFFF' : colors.paper_edge} map={k === 4 ? page : null} roughness={0.9} />
 									))}
 								</mesh>
 							);
 						})
 					: null}
+				{landed > 0 ? (
+					<mesh position={[0, 0.01 + landed * 0.011, 0]} castShadow>
+						<boxGeometry args={[4.68, landed * 0.022, 6.06]} />
+						<meshLambertMaterial color={colors.paper_edge} />
+					</mesh>
+				) : null}
 				{pen > 0.001 ? <Pen t={pen} /> : null}
 				{keys > 0.001 ? (
 					<group position={[-4.7 - (1 - keys) * 6, 0.05, 0.9]} rotation={[-Math.PI / 2, 0, 0.9 + (1 - keys) * 2]}>
