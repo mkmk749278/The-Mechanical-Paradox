@@ -25,7 +25,7 @@ memory is worse than none.
 About two findings in three held up fully and about one in six did not. So:
 - **Timestamps:** measure twice; say "about" when unsure.
 - **Media:** the weakest area. Most rejects were real footage of the wrong event. Say what the picture shows and what it could mislead about.
-- **Research always runs in Deep Research mode,** never a general search. A claim with no openable source is a lead, not a finding. Never supply a motive.
+- **Research always runs in Deep Research mode,** never a general search; if the mode is not available, say so in the first line. A claim with no openable source is a lead, not a finding. Never supply a motive.
 - **Audio:** strong on tone and flow, weaker on single words. Listen again before you call a word wrong.
 
 ## Topic gate
