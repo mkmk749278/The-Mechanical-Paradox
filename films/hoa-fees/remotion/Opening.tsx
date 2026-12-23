@@ -36,8 +36,8 @@ const BillShot: React.FC = () => {
 	const push = tween(f, 0, CUT.lots, 0, 1);
 	return (
 		<Table light={{x: 0.5, y: 0.48}}>
-			<Desk3D shot={{from: [-0.9 + 0.8 * push, 7.1 - 0.5 * push, 3.6 + 1.7 * down], to: [0.05, 0, -0.65 + 1.55 * down]}}>
-				{ready ? (
+			{ready ? <Desk3D shot={{from: [-0.9 + 0.8 * push, 7.1 - 0.5 * push, 3.6 + 1.7 * down], to: [0.05, 0, -0.65 + 1.55 * down]}}>
+				{(
 					<Sheet
 						turn={0.05 - 0.05 * push}
 						state={Object.values(p).map((v) => v.toFixed(3)).join()}
@@ -63,8 +63,8 @@ const BillShot: React.FC = () => {
 							printed(g, p.old, () => write(g, '$158', SHEET.w - 90, 1440, {size: 220, font: 'display', align: 'right'}));
 						}}
 					/>
-				) : null}
-			</Desk3D>
+				)}
+			</Desk3D> : null}
 			<Tag x={96} y={946}>ILLUSTRATION</Tag>
 		</Table>
 	);
@@ -171,8 +171,8 @@ const DocumentShot: React.FC = () => {
 	const slow = tween(f, CUT.names, OPENING_FRAMES, 0, 1);
 	return (
 		<Table light={{x: 0.52, y: 0.5}}>
-			<Desk3D shot={{from: [1.6 - 2.6 * slow - 0.4 * into, 7.6 + 1.4 * away - 3.6 * into, 5 + 1.4 * away - 3.2 * into], to: [0.9 * away - 0.9 * into, 0.3, 0.1 - 0.5 * into]}}>
-				{ready && f < long + 40 ? (
+			{ready && page ? <Desk3D shot={{from: [1.6 - 2.6 * slow - 0.4 * into, 7.6 + 1.4 * away - 3.6 * into, 5 + 1.4 * away - 3.2 * into], to: [0.9 * away - 0.9 * into, 0.3, 0.1 - 0.5 * into]}}>
+				{f < long + 40 ? (
 					<Sheet
 						position={[-11 * away, 0, 0]}
 						state={`${now}-${mark.toFixed(3)}`}
@@ -187,7 +187,7 @@ const DocumentShot: React.FC = () => {
 						}}
 					/>
 				) : null}
-				{page && f >= long - 40
+				{f >= long - 40
 					? Array.from({length: PAGES}, (_, i) => {
 							const at = long - 16 + i * 2.6;
 							const fall = tween(f, at, at + 20, 0, 1, ease.leave);
@@ -212,7 +212,7 @@ const DocumentShot: React.FC = () => {
 						</mesh>
 					</group>
 				) : null}
-			</Desk3D>
+			</Desk3D> : null}
 			{f < long ? <Tag x={96} y={946}>ILLUSTRATION</Tag> : null}
 			<div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 380, background: `linear-gradient(0deg, ${colors.bg} 52%, transparent)`, opacity: on(f, long)}} />
 			<Label x={96} y={918} size={56} color={colors.text} weight={700} opacity={on(f, long + 40) * (1 - on(f, sum - 10))}>45 PAGES</Label>

@@ -78,8 +78,8 @@ const Sum: React.FC = () => {
 	const slow = tween(f, SUM, END, 0, 1);
 	return (
 		<Table light={{x: 0.5 - 0.15 * slide, y: 0.5}}>
-			<Desk3D shot={{from: [0.5 + 2.1 * slide - 0.7 * slow, 7.3 + 1.3 * slide, 4.0 + 1.2 * down + 0.6 * slide], to: [0.05 + 2.1 * slide, 0, -0.55 + 1.1 * down]}}>
-				{ready ? (
+			{ready ? <Desk3D shot={{from: [0.5 + 2.1 * slide - 0.7 * slow, 7.3 + 1.3 * slide, 4.0 + 1.2 * down + 0.6 * slide], to: [0.05 + 2.1 * slide, 0, -0.55 + 1.1 * down]}}>
+				{(
 					<Sheet
 						turn={-0.05 + 0.07 * slow}
 						state={Object.values(p).map((v) => v.toFixed(3)).join()}
@@ -98,8 +98,8 @@ const Sum: React.FC = () => {
 							});
 						}}
 					/>
-				) : null}
-			</Desk3D>
+				)}
+			</Desk3D> : null}
 			{/* 80 lots as 80 small houses: 23 stay lit, 57 are the question. */}
 			<div style={{position: 'absolute', left: 1170, top: 150, width: 720, opacity: on(f, eighty)}}>
 				{Array.from({length: 80}, (_, i) => {

@@ -13,10 +13,18 @@ No transcription: the locked script is the truth, so only timings are needed.
 Writes, in --out: vo_full.wav (48 kHz mono), timing.json (blocks, sentences and words with start/end in seconds and
 in frames at --fps; chapter starts), captions.en.srt (one cue per sentence) and timing.md (sentences to check by ear).
 
+A film can set its own pauses in films/<slug>/vo/pauses.json: "breath" replaces BREATH, and "after" maps the last words
+of a sentence to the seconds of silence that follow it. Every value is 0.2 s or more (vo_sync.py finds the gaps).
+
+When assets/vo/takes/bNN.words.json exists (vo_review.py's transcript of that take), sentences and words are anchored on
+where each word was heard, and only snapped to the pauses. Without it, step 2 guesses from text length, and one wrong
+guess puts a pause inside a sentence (HOA film, 23 DEC 2026: seven sentences near the end of a six-minute take).
+
 Usage: scripts/vo_timing.py films/<slug> [--fps 60]
   reads films/<slug>/assets/vo/takes/bNN.mp3, films/<slug>/script/blocks_performance.md and script/vo.txt
 """
 import argparse
+import difflib
 import json
 import re
 import subprocess
@@ -121,6 +129,68 @@ def time_sentence(sent: str, s: float, e: float, gaps: list[tuple[float, float]]
     return words
 
 
+def heard_times(sents: list[str], heard: list[dict], shift: float) -> list[list[dict]]:
+    """Every script word with the time it was heard; words written another way (numbers) share the time between neighbours."""
+    from vo_review import norm_words  # heavy import, only when a transcript is used
+    toks, owner, words = [], [], []
+    for si, sent in enumerate(sents):
+        for w in TAG.sub(" ", sent).split():
+            if re.search(r"[A-Za-z0-9]", w):
+                for t in norm_words(w):
+                    toks.append(t)
+                    owner.append(len(words))
+                words.append({"s": si, "w": w, "start": None, "end": None})
+    ht, hs = [], []
+    for h in heard:
+        ts = norm_words(h["w"])
+        step = (h["end"] - h["start"]) / max(1, len(ts))
+        for k, t in enumerate(ts):
+            ht.append(t)
+            hs.append((h["start"] + k * step - shift, h["start"] + (k + 1) * step - shift))
+    for a, b, n in difflib.SequenceMatcher(None, toks, ht, autojunk=False).get_matching_blocks():
+        for k in range(n):
+            w, (x, y) = words[owner[a + k]], hs[b + k]
+            w["start"] = x if w["start"] is None else min(w["start"], x)
+            w["end"] = y if w["end"] is None else max(w["end"], y)
+    known = [i for i, w in enumerate(words) if w["start"] is not None]
+    if len(known) < 0.9 * len(words):
+        sys.exit(f"only {len(known)} of {len(words)} words found in the transcript")
+    i = 0
+    while i < len(words):
+        if words[i]["start"] is not None:
+            i += 1
+            continue
+        j = i
+        while j < len(words) and words[j]["start"] is None:
+            j += 1
+        a = words[i - 1]["end"] if i else 0.0
+        b = words[j]["start"] if j < len(words) else hs[-1][1]
+        tot, t = sum(spoken_weight(w["w"]) for w in words[i:j]), a
+        for w in words[i:j]:
+            d = max(0.0, b - a) * spoken_weight(w["w"]) / tot
+            w["start"], w["end"], t = t, t + d, t + d
+        i = j
+    return [[w for w in words if w["s"] == k] for k in range(len(sents))]
+
+
+def anchored_spans(said: list[list[dict]], gaps: list[tuple[float, float]], length: float) -> list[tuple]:
+    """Sentence spans: each boundary is the pause nearest to where one sentence was heard to end and the next to begin."""
+    lead = gaps[0][1] if gaps and gaps[0][0] <= 0.05 else 0.0
+    trail = gaps[-1][0] if gaps and gaps[-1][1] >= length - 0.05 else length
+    edges, last = [], lead
+    for a, b in zip(said, said[1:]):
+        mid = (a[-1]["end"] + b[0]["start"]) / 2
+        near = [g for g in gaps if g[0] > last and abs((g[0] + g[1]) / 2 - mid) < 0.6]
+        if not near:
+            sys.exit(f"no pause near {mid:.2f} s, after: {' '.join(w['w'] for w in a)[-60:]}")
+        # a long pause a little further off beats a stop consonant right at the word
+        g = min(near, key=lambda g: abs((g[0] + g[1]) / 2 - mid) - 0.8 * (g[1] - g[0]))
+        edges.append(g)
+        last = g[0]
+    starts, ends = [lead, *(g[1] for g in edges)], [*(g[0] for g in edges), trail]
+    return [(round(x, 3), round(y, 3), 1.0, 9.9) for x, y in zip(starts, ends)]
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("film", type=Path)
@@ -137,6 +207,11 @@ def main() -> None:
         for real, said in json.loads(say_path.read_text()).items():
             blocks = [b.replace(said, real) for b in blocks]
     vo = (film / "script" / "vo.txt").read_text()
+    pauses = json.loads((film / "vo" / "pauses.json").read_text()) if (film / "vo" / "pauses.json").exists() else {}
+    breath, after = {**BREATH, **pauses.get("breath", {})}, dict(pauses.get("after", {}))
+    if min([*breath.values(), *after.values()]) < 0.2:
+        sys.exit("pauses.json: every pause is 0.2 s or more")
+    unused = set(after)
     # chapter of each beat, from the `## ` headers of vo.txt (beats compared without tags), in spoken order
     norm = lambda t: re.sub(r"\s+", " ", TAG.sub("", t)).strip()  # noqa: E731
     beats, chap = [], None
@@ -173,7 +248,10 @@ def main() -> None:
         gaps = [(x, y if y is not None else length) for x, y in silences(wav, -35, 0.08)]
         sents = sentences(block)
         lines = [{"te": TAG.sub("", x).strip(), "en": ""} for x in sents]
-        spans = align(length, [g for g in gaps if g[1] - g[0] >= 0.15], lines, 0.35)
+        heard = take.with_suffix(".words.json")
+        said = heard_times(sents, json.loads(heard.read_text()), s) if heard.exists() else None
+        long_gaps = [g for g in gaps if g[1] - g[0] >= 0.15]
+        spans = anchored_spans(said, long_gaps, length) if said else align(length, long_gaps, lines, 0.35)
         # chapter of each sentence: walk the script's beats in order
         chaps = []
         for sent in sents:
@@ -191,7 +269,10 @@ def main() -> None:
         for i in range(1, len(sents)):
             chapter_turn = chaps[i] != chaps[i - 1]
             cuts.append(round((spans[i - 1][1] + spans[i][0]) / 2, 3))
-            gap_after.append(CHAPTER_GAP if chapter_turn else BREATH[ends[i - 1]])
+            prior = norm(sents[i - 1])
+            hits = [k for k in after if prior == k or prior.endswith(" " + k)]
+            unused -= set(hits)
+            gap_after.append(CHAPTER_GAP if chapter_turn else max((after[k] for k in hits), default=breath[ends[i - 1]]))
         cuts.append(length)
         if n > 1:
             silence(f"gap{n:02d}", CHAPTER_GAP if chaps[0] != prev_chap else BLOCK_GAP)
@@ -213,7 +294,16 @@ def main() -> None:
                 if chaps[i] != prev_chap:
                     timing["chapters"].append({"title": chaps[i], "start": round(off + ss, 3)})
                     prev_chap = chaps[i]
-                words = time_sentence(sent, ss, se, gaps)
+                if said:
+                    # heard times, kept inside the sentence and in order
+                    t, words = ss, []
+                    for w in said[i]:
+                        x = min(max(w["start"], t), se)
+                        t = min(max(w["end"], x + 0.02), se)
+                        words.append({"w": w["w"], "start": round(x, 3), "end": round(t, 3)})
+                    words[0]["start"], words[-1]["end"] = ss, se
+                else:
+                    words = time_sentence(sent, ss, se, gaps)
                 sid = len(timing["sentences"])
                 timing["sentences"].append({
                     "id": sid, "block": n, "chapter": chaps[i], "text": norm(sent), "tagged": sent,
@@ -223,6 +313,8 @@ def main() -> None:
                                             "end": round(off + w["end"], 3)})
             t0 += c1 - c0
         timing["blocks"].append({"block": n, "start": round(block_start, 3), "end": round(t0, 3)})
+    if unused:
+        sys.exit(f"pauses.json: no sentence ends with {sorted(unused)}")
     lst = tmp / "list.txt"
     lst.write_text("".join(f"file '{p.resolve().as_posix()}'\n" for p in pieces))
     ff(["-f", "concat", "-safe", "0", "-i", lst.as_posix(), "-c:a", "pcm_s16le", (out / "vo_full.wav").as_posix()])

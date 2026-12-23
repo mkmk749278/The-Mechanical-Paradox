@@ -154,12 +154,15 @@ export const Neighborhood: React.FC<NeighborhoodProps> = ({view, look, photo = 0
 	const nearTex = useAerial('aerial.jpg');
 	const wideTex = useAerial('aerial_wide.jpg');
 	const shade = new THREE.Color(photo, photo, photo);
+	// The canvas mounts only with its textures in hand: a texture that arrives later is not always drawn before the frame is
+	// captured (23 DEC 2026: one still in eight had no photo).
+	if (!nearTex || !wideTex) return null;
 	return (
 		<ThreeCanvas width={1920} height={1080} shadows camera={{fov: 34, near: 0.5, far: 160, position: [0, 38, 27]}} gl={{antialias: true, toneMapping: THREE.NoToneMapping}}>
 			<Camera {...view} />
 			<hemisphereLight args={['#CFE8DD', '#0B1C17', 0.8 + 0.35 * day]} />
 			<directionalLight position={[-14, 20, 9]} intensity={1.4 + 0.7 * day} castShadow shadow-mapSize={[2048, 2048]} shadow-camera-left={-22} shadow-camera-right={22} shadow-camera-top={22} shadow-camera-bottom={-22} shadow-camera-far={60} shadow-radius={5} shadow-normalBias={0.04} />
-			{nearTex && wideTex && photo > 0.002 ? (
+			{photo > 0.002 ? (
 				<>
 					<mesh geometry={wide} position={[0, -0.12, 0]}>
 						<meshBasicMaterial map={wideTex} color={shade} />

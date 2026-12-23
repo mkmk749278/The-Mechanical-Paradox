@@ -165,7 +165,7 @@ from the word timings: about half a second after a dry line, 1.5–2.5 seconds a
 Eleven v4 ignores its speed setting, and never time-stretch.
 
 ### 7.6 The voice
-"Dave - Coach, American Male", `config/voice.yaml`. The whole narration goes in as one block (v4 takes 10,000 characters),
+"Dave - Coach, American Male", `config/voice.yaml`. Measured times come from the heard words (`takes/bNN.words.json`, &§10.4). The whole narration goes in as one block (v4 takes 10,000 characters),
 split only at a chapter turn when longer. Two takes. Measure each with `vo_review.py`: every word and number as written, pace,
 drift, loudness. A mispronounced name is respelled for the voice only, in `script/say.json`.
 **The session's API key is on the free tier.** Final narration comes from the owner's paid account: give the blocks as
@@ -234,7 +234,7 @@ Strict TypeScript, no `any`. Everything from `useCurrentFrame()`. Assets through
 
 ### 10.4 Timing
 `vo_timing.py` joins the takes and times every word; `vo_sync.py films/<slug> --wav …` must pass before every render.
-`provisional_timing.py` gives a stand-in so scenes can start early. *Why:* a voice once slid 2.3 seconds behind its picture, and
+A film's own pauses go in `vo/pauses.json`. `provisional_timing.py` gives a stand-in so scenes can start early. *Why:* a voice once slid 2.3 seconds behind its picture, and
 ten cuts missed it because every check read the same wrong clock. Check against the audio itself.
 
 ### 10.5 Rendering
@@ -243,7 +243,7 @@ ten cuts missed it because every check read the same wrong clock. Check against 
   mix, uploads to Drive. `scripts/render_shards.mjs` already does the sharding, the flash check and the join; the retired workflow
   in history (`bca2ea1`, `.github/workflows-retired/remotion-render.yml`) shows the order. Modal tokens are **not** in the
   session's environment (checked 23 DEC 2026), so the owner adds them.
-- `--scale 2/3` as a fraction; a decimal gives a non-integer frame and fails. 3D uses `swangle`. Mount a 3D canvas only while it
+- `--scale 2/3` as a fraction; a decimal gives a non-integer frame and fails. 3D uses `swangle`. Mount a 3D canvas only with its textures loaded, and only while it
   is visible. Hold the frame until every image has loaded.
 
 ## 11. Assets

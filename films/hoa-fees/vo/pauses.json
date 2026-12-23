@@ -1,0 +1,27 @@
+{
+ "note": "Silence added after each sentence, on top of the read's own pause (about 0.37 s). Spots: Gemini's audio-pick, 23 DEC 2026, longer on the three biggest reveals so the picture can land. The voice is never stretched.",
+ "breath": {"s": 0.2, "q": 0.35, "p": 0.45},
+ "after": {
+  "It's the H.O.A. fee.": 0.5,
+  "Fifty-six.": 0.9,
+  "And we did the sum.": 0.7,
+  "Seven thousand five hundred dollars, a month.": 1.0,
+  "two million, seventy thousand dollars.": 0.4,
+  "ninety thousand a year.": 0.45,
+  "Twenty-three.": 1.2,
+  "And fifty-six are listed to the developer's company.": 1.2,
+  "might not pay for that reason either.": 0.5,
+  "breaks a rule.": 0.6,
+  "and it's seventy-five hundred.": 0.9,
+  "is the number at the bottom.": 0.7,
+  "the amount of some of the damages.": 0.5,
+  "they can't sell either.": 0.65,
+  "So where did the limit go?": 0.5,
+  "After.": 0.6,
+  "One lot is enough.": 0.9,
+  "helped it through.": 0.7,
+  "it says the fee can come down.": 0.65,
+  "and is it split equally?": 0.6,
+  "You need both to make your bill.": 0.9
+ }
+}
