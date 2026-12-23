@@ -8,6 +8,7 @@ import {EXEMPT_FRAMES, ExemptPage} from '../films/hoa-fees/remotion/ExemptPage';
 import {Opening, OPENING_FRAMES} from '../films/hoa-fees/remotion/Opening';
 import {PLACE_FRAMES, PlaceIntro} from '../films/hoa-fees/remotion/PlaceIntro';
 import {Split, SPLIT_FRAMES} from '../films/hoa-fees/remotion/Split';
+import {FEE_SUM_FRAMES, FeeSum} from '../films/hoa-fees/remotion/FeeSum';
 import {LOT_COUNT_FRAMES, LotCount} from '../films/hoa-fees/remotion/LotCount';
 import {ThumbCap, ThumbHouse, ThumbJump} from '../films/hoa-fees/remotion/Thumbs';
 
@@ -25,6 +26,7 @@ export const Root: React.FC = () => (
 		<Folder name="HoaFees">
 			<Composition id="HoaOpening" component={Opening} durationInFrames={OPENING_FRAMES} {...size} />
 			<Composition id="HoaPlace" component={PlaceIntro} durationInFrames={PLACE_FRAMES} {...size} />
+			<Composition id="HoaFeeSum" component={FeeSum} durationInFrames={FEE_SUM_FRAMES} {...size} />
 			<Composition id="HoaLotCount" component={LotCount} durationInFrames={LOT_COUNT_FRAMES} {...size} />
 			<Composition id="HoaExempt" component={ExemptPage} durationInFrames={EXEMPT_FRAMES} {...size} />
 			<Composition id="HoaSplit" component={Split} durationInFrames={SPLIT_FRAMES} {...size} />

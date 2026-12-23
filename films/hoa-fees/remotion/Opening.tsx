@@ -94,6 +94,7 @@ const LotsShot: React.FC = () => {
 				})}
 			/>
 			<div style={{position: 'absolute', inset: 0, background: `linear-gradient(90deg, ${colors.bg}F2 0%, ${colors.bg}B3 24%, ${colors.bg}00 48%)`}} />
+			<div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 210, background: `linear-gradient(0deg, ${colors.bg}F2 35%, transparent)`}} />
 			<Label x={90} y={90} size={250} color={f < fifty ? colors.text : colors.marker} weight={700} spacing={-8} opacity={on(f, eighty)}>{f >= guess && f < fifty ? '?' : n}</Label>
 			<Label x={98} y={370} size={48} color={colors.text} opacity={on(f, eighty)}>{f < guess ? 'HOUSE LOTS' : 'LISTED TO'}</Label>
 			<Label x={98} y={430} size={48} color={colors.text} opacity={on(f, guess)}>ONE COMPANY</Label>
@@ -213,9 +214,10 @@ const DocumentShot: React.FC = () => {
 				) : null}
 			</Desk3D>
 			{f < long ? <Tag x={96} y={946}>ILLUSTRATION</Tag> : null}
-			<div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 300, background: `linear-gradient(0deg, ${colors.bg}F2 30%, transparent)`, opacity: on(f, long)}} />
+			<div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 380, background: `linear-gradient(0deg, ${colors.bg} 52%, transparent)`, opacity: on(f, long)}} />
 			<Label x={96} y={918} size={56} color={colors.text} weight={700} opacity={on(f, long + 40) * (1 - on(f, sum - 10))}>45 PAGES</Label>
-			<Label x={96} y={900} size={76} color={colors.marker} weight={700} spacing={-1} opacity={on(f, sum)}>$2,070,000 ÷ $90,000 = ?</Label>
+			<Label x={96} y={838} size={36} color={colors.text} opacity={on(f, sum)}>THE BOARD&apos;S FIRST PROPOSAL</Label>
+			<Label x={96} y={886} size={76} color={colors.marker} weight={700} spacing={-1} opacity={on(f, sum)}>$2,070,000 ÷ $90,000 = ?</Label>
 			<Label x={1824} y={984} size={28} color={colors.sub} align="right" spacing={0} opacity={on(f, long + 40)}>Declaration, Book 3617, Page 354</Label>
 		</Table>
 	);
