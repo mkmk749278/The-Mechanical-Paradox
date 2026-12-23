@@ -1,0 +1,73 @@
+# Start a film render on Modal and bring the film back to Drive (PLAYBOOK §10.5). Every frame is rendered on Modal, never here:
+# this job fetches the film's media and mix from Drive, starts scripts/modal_render.py, waits, and uploads the result.
+# Repo secrets: MODAL_TOKEN_ID, MODAL_TOKEN_SECRET (modal.com, Settings, API Tokens), GDRIVE_RCLONE_TOKEN.
+name: modal-render
+on:
+  workflow_dispatch:
+    inputs:
+      film:
+        description: "film folder, e.g. hoa-fees (Drive <film>/render-media and <film>/mix/mix.wav)"
+        required: true
+      comp:
+        description: "composition id, e.g. HoaFilm"
+        required: true
+      name:
+        description: "output name, new for every version, e.g. hoa-fees_720p_v1"
+        required: true
+      scale:
+        description: "2/3 = 720p review cut, 2 = 4K master (only after the cut is approved)"
+        default: "2/3"
+      machines:
+        description: "Modal machines at once"
+        default: "20"
+      test:
+        description: "render one shard only and print the most the whole film can cost"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: modal-render-${{ inputs.film }}
+  cancel-in-progress: false
+
+jobs:
+  start:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    env:
+      MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+      MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+      GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
+      GDRIVE_CLIENT_ID: ${{ secrets.GDRIVE_CLIENT_ID }}
+      GDRIVE_CLIENT_SECRET: ${{ secrets.GDRIVE_CLIENT_SECRET }}
+      FILM: ${{ inputs.film }}
+      COMP: ${{ inputs.comp }}
+      NAME: ${{ inputs.name }}
+      SCALE: ${{ inputs.scale }}
+      MACHINES: ${{ inputs.machines }}
+      TEST: ${{ inputs.test && '--test' || '' }}
+    steps:
+      - name: Secrets present
+        run: |
+          for s in MODAL_TOKEN_ID MODAL_TOKEN_SECRET GDRIVE_RCLONE_TOKEN; do
+            [ -n "${!s}" ] || { echo "::error::repo secret $s is missing"; miss=1; }
+          done
+          [ -z "${miss:-}" ]
+          [[ $FILM =~ ^[A-Za-z0-9-]+$ && $COMP =~ ^[A-Za-z0-9]+$ && $NAME =~ ^[A-Za-z0-9._-]+$ ]]
+      - uses: actions/checkout@v4.2.2
+      - uses: actions/setup-python@v5.3.0
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements-render.txt
+      - name: Media and mix from Drive
+        run: |
+          scripts/gdrive_pull.sh "$FILM/render-media" "public/films/$FILM" > /dev/null
+          scripts/gdrive_pull.sh "$FILM/mix" mix > /dev/null
+          ls -la "public/films/$FILM" mix
+      - name: Render on Modal
+        run: python scripts/modal_render.py "$COMP" --name "$NAME" --audio mix/mix.wav --out "out/$NAME.mp4" --scale "$SCALE" --machines "$MACHINES" $TEST
+      - name: Film to Drive
+        if: ${{ !inputs.test }}
+        run: scripts/upload_gdrive.sh --sub "$FILM/renders" "out/$NAME.mp4" > /dev/null && ls -la out
