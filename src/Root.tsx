@@ -17,7 +17,9 @@ import {States, STATES_FRAMES} from '../films/hoa-fees/remotion/States';
 import {SHORT_CHAIR_FRAMES, SHORT_SPLIT_FRAMES, ShortChair, ShortSplit} from '../films/hoa-fees/remotion/Shorts';
 import {WHY_BIG_FRAMES, WhyBig} from '../films/hoa-fees/remotion/WhyBig';
 import {LOT_COUNT_FRAMES, LotCount} from '../films/hoa-fees/remotion/LotCount';
+import {Film as BillFilm, FILM_FRAMES as BILL_FRAMES, SCENES as BILL_SCENES} from '../films/electric-bill/remotion/Film';
 import {ThumbCap, ThumbHouse, ThumbJump} from '../films/hoa-fees/remotion/Thumbs';
+
 
 loadBrandFonts();
 
@@ -48,6 +50,12 @@ export const Root: React.FC = () => (
 			<Still id="HoaThumbHouse" component={ThumbHouse} width={1920} height={1080} />
 			<Still id="HoaThumbCap" component={ThumbCap} width={1920} height={1080} />
 			<Still id="HoaThumbJump" component={ThumbJump} width={1920} height={1080} />
+		</Folder>
+		<Folder name="ElectricBill">
+			<Composition id="BillFilm" component={BillFilm} durationInFrames={BILL_FRAMES} {...size} />
+			{BILL_SCENES.map(({name, frames, Scene}) => (
+				<Composition key={name} id={`Bill${name}`} component={Scene} durationInFrames={frames} {...size} />
+			))}
 		</Folder>
 		<Folder name="Dev">
 			<Composition id="EngineCheck" component={EngineCheck} durationInFrames={240} {...size} />

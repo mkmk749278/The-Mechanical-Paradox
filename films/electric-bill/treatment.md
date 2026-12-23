@@ -6,19 +6,24 @@ open at the supply line. No logo. **Challengers:** "Electric Bills From $156 to 
 **Form:** *one line, followed upstream*: bill, small print, auction, forecast, and back to the bill. (Film 1 was one budget, divided.)
 **Look:** no paper desk this time. The bill hangs in the dark, and the camera goes *into* the supply line, which becomes a power line across real country.
 
+**Set (draft 6):** one small town in 3D plays every part. The fire station is the power plant kept ready; the houses pay; the big dark buildings are the new neighbour. The real pages prove each step. All of it is labelled ILLUSTRATION.
+
 | Beat | Picture | Claims |
 |---|---|---|
-| Two bills, same 650 | The thumbnail, moving; the state's table as proof | E01 E02 |
-| Note five | The utility's own page | E03 |
-| The fire station; a hot afternoon | Real footage: plant, heat, grid; no classroom | E04 |
-| The auction, eight years, then the jump | **Hero:** the price as pylons along the line; the early years always in shot | E05 E06 E07 |
-| $10 to $21 in Maryland | Back on a kitchen bill | E08 |
-| The same auction without data centers | The line dims: $29.4B | E09 |
-| **5,034 of 21,470** | **Signature:** a field of buildings at night; a quarter are lit, the rest are outlines | E10 E11 |
-| The other side, in full | Shared wires; the lab's page; the industry study with who paid for it | E12 E13 E14 E15 |
-| 22 DEC: the cap, the shortfall | The report's first page, dated; the chief executive's line | E16 to E20 |
-| Virginia, Ohio | A meter of its own | E21 E22 |
-| The word "supply"; last year's price; Florida; UK | Receipt check on a page marked EXAMPLE FIGURES | E23 to E27 |
+| Two bills | They hang in the dark, already swinging; the totals land; the torn supply line shows a "?" | E01 E02 |
+| Fire station | Night town, the bay lit, the engine waiting; then the hot afternoon | E04 |
+| Where is it? | The utility's own page, note five; then the map: auction states, Georgia, Great Britain | E03 E34 E35 |
+| Next door | The town from above; big buildings rise beside it | |
+| $54 to $270 | **Hero:** the price as pylons in a line, true to scale, 2021 on the left | E42 E43 |
+| Who moved in | The same pylons without the data centers; $29B | E09 |
+| Four in ten | **Signature:** a field of ten blocks at night: four lit, six only outlines; 10,782 of 27,604 MW | E44 E45 E46 |
+| Their answer | One wire, one more house to share it; the study with who paid; the pylon cut in half | E12 E37 |
+| Where the money goes | Coins run from the houses to 128 stations; one is new | E30 |
+| Arizona | The map again; the vote 3 to 2 | E47 to E51 |
+| The law | The enrolled bill, one line lit | E41 E50 |
+| Your bill | Two months side by side, EXAMPLE FIGURES | |
+| Back to New Jersey | $156, $183, $180 | E33 |
+| Close | The town on the hottest day, then night; the station light stays on | |
 
 ## Lines that hold
 - "Main reason the state gave", never "the cause". Data centers are never the only cause, and never "don't exist". No company is the villain; the coalition's study is named with its funder.
