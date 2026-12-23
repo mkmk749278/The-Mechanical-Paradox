@@ -1,0 +1,44 @@
+# HOA fees: brief (started 23 DEC 2026)
+**Everything below is a lead until its record is opened, except the lines marked OPENED.**
+
+## Topic gate (PLAYBOOK §4.3): 44/50
+| | Score | Why |
+|---|---|---|
+| On my bill | 9 | 21.6M US owner households pay one (Census, 2024) |
+| Didn't know that | 9 | In North Carolina a budget passes unless a majority of **all** owners rejects it: staying home counts as yes |
+| Something to follow | 9 | One neighborhood's fee, reported from $158 to $2,500 a month |
+| Packable | 9 | One fee, two figures |
+| Showable | 8 | Homes, a statute page, a budget; the 3D bill |
+Demand (YouTube, 23 DEC 2026): "HOA fees to rise to $7,500" 777K in 8 weeks, 542K in 2 weeks, 437K in 10 days, 412K in 8 weeks.
+All four are the same North Carolina case. The Mesa, Arizona foreclosure is weaker: 168K in 3 months.
+
+## Recommended angle
+**The clause, with the case as its proof.** How can a fee do that, legally? Follow the rule, not a villain. Form (§5.4): one clause
+and what it permits. Everyone else has told the outrage; we show the line in the law and in the budget.
+
+## The law, OPENED at ncleg.gov on 23 DEC 2026
+- G.S. 47F-3-103(c): "The budget is ratified unless at that meeting a majority of all the lot owners in the association or any larger vote
+  specified in the declaration rejects the budget." No quorum is needed. If rejected, the last ratified budget continues.
+- G.S. 47F-3-103(d): the declaration may give the developer ("declarant") a period of control, appointing and removing the board.
+- G.S. 47F-3-116(a): an assessment unpaid 30 days or longer becomes a lien once a claim of lien is filed.
+- G.S. 47F-3-118(a): records "shall be made reasonably available for examination by any lot owner".
+
+## The case (news reports read 23 DEC 2026; no court file or budget opened yet)
+Magnolia Cove, Sherrills Ford, Catawba County, North Carolina.
+- Reported fee: $158, then $350, then $1,250 in 2026 with a $10,000 assessment; $2,500 from January 2027.
+- **$7,500 was a proposal, not the fee.** WSOC corrected its story. Never title or show it as the fee.
+- Reported 2027 budget $2.07M, $1.1M of it legal fees (Realtor.com via Yahoo, 29 OCT 2026).
+- The association's side: legal and collection costs, "years of widespread delinquency", and lawsuits that owners brought and lost.
+- Outlets disagree on the number of homes (22 other homeowners or 80 homes). $2.07M divided by $90,000 is 23 lots: our arithmetic, unexplained.
+
+## Risks
+1. **A jury found four homeowners liable for defamation in this dispute, and more litigation is reported for 2027.** The people we would
+   describe have sued over words. No motive, no "scam", no "land grab" (the comments say it; we don't). The developer is not the
+   film's villain. The fairness review and the owner's decision on a media lawyer come before the voice.
+2. It is live. Check the status in the week of release.
+3. North Carolina law is not US law: every rule names its state. Compare at least two others.
+4. Extreme case: put the $135 median (Census) beside it, on screen and in the voice.
+
+## Needed next
+Court file and case numbers (Catawba County Superior Court); the budget packet and board email (WSOC links them); the declaration
+(county Register of Deeds); the association's full statement; the current legal status; rules in Arizona, Florida and Texas.
