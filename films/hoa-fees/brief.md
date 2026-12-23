@@ -48,7 +48,7 @@ Court file and case numbers (Catawba County Superior Court); the budget packet a
 
 | | Title | Thumbnail |
 |---|---|---|
-| **Lead** | HOA Fees From $158 to $2,500: The Clause Behind the Bill | `youtube/thumb_b_158_2500.jpg` |
+| **Lead** | HOA Fees From $158 to $2,500: Who Pays, and Who's Exempt | `youtube/thumb_b_158_2500.jpg` |
 | Challenger, held | The HOA Fee Limit That Hasn't Started Yet | `youtube/thumb_c_20_percent.jpg` (only once deeds prove the developer still holds land) |
 | Challenger | HOA Fees at $2,500 a Month: The Rule That Allows It | a new picture; the title needs the fairness pass (it says the fee is allowed) |
 | Dropped | How a $158 HOA Fee Became $2,500 a Month | `youtube/thumb_a_no_limit.jpg`: amounts unreadable on a phone, a question as bait |

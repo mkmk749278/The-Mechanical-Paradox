@@ -15,7 +15,7 @@ Candidates we already hold: <fill: list, or none>
 
 ## task: research
 Case or question: <fill>. Brief: <fill: Drive link>
-1. Really run Deep Research; open every page you cite. 2. Primary records first: statutes, dockets, regulators, official statistics.
+1. **Use the Deep Research mode, not a general search or an answer from memory** (owner, 23 DEC 2026). Say in the reply that it ran, and how many pages it opened. Open every page you cite. 2. Primary records first: statutes, dockets, regulators, official statistics.
 Give the URL, date, place and the **exact sentence**. 3. The other side's best answer, in its own words. 4. The latest status, this
 week. 5. The strongest five videos on it: what they say, what viewers still ask, what they got wrong. 6. What nobody has shown.
 Mark anything you could not open. No script.
