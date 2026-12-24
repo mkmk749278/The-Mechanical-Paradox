@@ -1,26 +1,24 @@
 ---
 repo: The-Mechanical-Paradox
 slug: electric-bill
-task_type: audio-pick
-created_ist: 2026-12-24 11:05 IST
+task_type: cut-audit
+created_ist: 2026-12-24 12:27 IST
 return_path: electric-bill/handoff/from_gemini.md
 ---
 
-# Request for Gemini: audio-pick, electric-bill
+# Request for Gemini: cut-audit, electric-bill
 
-**You lead this one.** One take, 5:50, "Dave - Coach, American Male", Eleven v4, in two versions:
-A, as recorded: https://drive.google.com/file/d/1DCEFSjDOxEJUeFqm1wa-XoKp9ZIG5b4f/view
-B, cleaned with Resemble Enhance: https://drive.google.com/file/d/1-xX9DjCj7yHmXLGAua95EKP05wXgzrZK/view
-Script: https://drive.google.com/file/d/10_ArGbkK-7oEHdFtFelpb6mVbMzGeAhD/view
-First: is B at least as good as A? Listen for metallic or watery sound, lost breath or warmth, hiss, and say A or B.
-There is only one take, so in point 1 say KEEP or RECORD AGAIN for each paragraph. We can add silence between sentences; we never stretch the voice.
-We already add silence after: "a hundred and eighty-three", "isn't on the bill", "I'll wait", "two hundred and seventy", "Who moved in?", "Data centers",
-"twenty-nine billion dollars", "About four parts in ten", "there was no ruling", "the fire stations we already had", "fair to ask who else". List any other pause needed, and how long.
-Listen to every take in full, more than once.
-1. Pick the best take for each paragraph, and say why. 2. Wrong, missing or extra words; every number, name and date.
-3. Does he sound like a friend who found something, or a man reading? Mark where interest drops, where a joke misses, where a pause is
-needed or too long. 4. Glitches, clicks, breaths, level or tone changes. 5. The exact sentences to record again, most important first.
-6. Is the voice right for a US and UK audience? Verdict: APPROVED or FIXES_REQUIRED.
+Cut (720p, 6:46, the last 10 seconds are the end screen): https://drive.google.com/file/d/1-z_56Wn7ibc4N__HgeRiAWRQHje-XTy-/view
+Narration with film times: narration_timed.md, attached below. The words and the voice take are locked: a wording note is useful only if a line is wrong.
+Title: "Same Electricity, $27 More: The Main Reason Isn't on the Bill". Main thumbnail: thumb_bills.jpg, attached below.
+What the film is: why New Jersey bills jumped about $27 a month on June 1, 2025, and what the charge called capacity pays for. New in this
+cut: 3D views of real places (Middlesex County 0:15, Ashburn 2:33 and 3:23, homes near Phoenix 4:49) made from USDA aerial photos and USGS laser heights,
+and Plant Vogtle in 2011 and 2025 at 1:30. Say whether each helps the line it sits on, and where another real place would help more than a drawing.
+Known already: near-still pictures at 0:32 and 5:20; a half second of empty ground at 1:36.
+Watch it all as Denise on a TV, then as Marcus on a phone. 1. Where does each leave, and why? 2. Does each picture land on its word?
+3. Anything that looks like slides, or holds still over 2 seconds. 4. Text too small; figures that differ from the voice; missing
+ILLUSTRATION or EXAMPLE FIGURES labels. 5. Music against voice. 6. The three moments people will send to a friend. 7. A ranked fix list
+with timestamps and the exact change.
 
 ## How to answer (every task)
 Save the answer as `from_gemini.md`, or a Google Doc named `from_gemini`, at the `return_path` above. Start with:
@@ -28,7 +26,7 @@ Save the answer as `from_gemini.md`, or a Google Doc named `from_gemini`, at the
 ---
 repo: The-Mechanical-Paradox
 slug: electric-bill
-task_type: audio-pick
+task_type: cut-audit
 completed_ist: YYYY-MM-DD HH:MM IST
 verdict: APPROVED | FIXES_REQUIRED | DO_NOT_PROCEED | QUESTION | PROPOSAL
 ---

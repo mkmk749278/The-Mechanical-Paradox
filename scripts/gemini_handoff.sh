@@ -14,6 +14,7 @@
 #                                                              lint, upload attachments + request (no email: the dispatcher wakes Gemini)
 #   scripts/gemini_handoff.sh reply  <slug> <task> MSG.md [--pr N]   answer Gemini's QUESTION or PROPOSAL (round 1-4)
 #   scripts/gemini_handoff.sh pull   <slug> [DEST.md]          newest reply newer than the request -> films/<slug>/review/gemini_<task>.md
+#   scripts/gemini_handoff.sh link   <slug> renders/CUT.mp4    the Drive link of a file in the film's folder
 #   scripts/gemini_handoff.sh status <slug>                    what is in the film's Drive handoff/ folder
 #
 # Tasks: topic-pick | research | package-pick | thumbnail | fact-check | script-review | audio-pick | media-scout | cut-audit | fresh-facts | analytics | second-opinion
@@ -114,6 +115,7 @@ link() {  # a just-created Drive folder can take a few seconds to list
   python3 -c 'import json,sys; print("https://drive.google.com/file/d/"+json.loads(sys.argv[1])["ID"]+"/view")' "$j"; }
 
 case "$cmd" in
+  link) link "${DRIVE_PREFIX}${slug}/${2:?path in the film folder}" ;;
   push)
     task=${2:?task}; check_task "$task"; shift 2
     req="$LOCAL/handoff/to_gemini.md"
