@@ -59,6 +59,7 @@ Whole videos with URL, publisher, licence, length, what you saw and the credit l
 News footage only as a lead to the original. Check that the picture cannot mislead: right state, right kind of building, right event.
 
 ## task: cut-audit
+<!-- Claude: Gemini can't open a file over 10 MB (24 DEC 2026). Attach a whole 360p copy, 720p parts and the sound as MP3, each under 9 MB. -->
 Cut: <fill>. Narration with timecodes: <fill>. Title and thumbnail: <fill>
 Watch it all as Denise on a TV, then as Marcus on a phone. 1. Where does each leave, and why? 2. Does each picture land on its word?
 3. Anything that looks like slides, or holds still over 2 seconds. 4. Text too small; figures that differ from the voice; missing

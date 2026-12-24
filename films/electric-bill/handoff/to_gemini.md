@@ -8,7 +8,9 @@ return_path: electric-bill/handoff/from_gemini.md
 
 # Request for Gemini: cut-audit, electric-bill
 
-Cut (720p, 6:46, the last 10 seconds are the end screen): https://drive.google.com/file/d/1-z_56Wn7ibc4N__HgeRiAWRQHje-XTy-/view
+The cut (6:46, the last 10 seconds are the end screen) as files under 10 MB, attached below: whole_360p.mp4 (watch this first, start to finish),
+part1 to part4 in 720p (the name says the film second each starts at; film time = that + the clip's time) for small text and detail, and sound.mp3
+(the finished mix) for voice against music. The small copies are compressed at 30 frames a second: don't report compression blocks or soft texture.
 Narration with film times: narration_timed.md, attached below. The words and the voice take are locked: a wording note is useful only if a line is wrong.
 Title: "Same Electricity, $27 More: The Main Reason Isn't on the Bill". Main thumbnail: thumb_bills.jpg, attached below.
 What the film is: why New Jersey bills jumped about $27 a month on June 1, 2025, and what the charge called capacity pays for. New in this
