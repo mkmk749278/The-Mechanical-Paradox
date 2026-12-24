@@ -20,10 +20,10 @@ const Slab: React.FC<{rings: ReadonlyArray<Ring>; look: StateLook; at?: V3}> = (
 	return (
 		<group position={[at[0], at[1] + look.lift * 0.55, at[2]]}>
 			<mesh geometry={geo} castShadow receiveShadow>
-				<meshStandardMaterial color={mix('#235645', look.color, look.tone)} emissive={look.color} emissiveIntensity={0.3 * look.tone} roughness={0.85} />
+				<meshStandardMaterial color={mix('#337A60', look.color, look.tone)} emissive={look.color} emissiveIntensity={0.3 * look.tone} roughness={0.85} />
 			</mesh>
 			<lineSegments geometry={line}>
-				<lineBasicMaterial color={mix('#6FA592', '#FFFFFF', 0.55 * look.tone)} />
+				<lineBasicMaterial color={mix('#A9D8C7', '#FFFFFF', 0.55 * look.tone)} />
 			</lineSegments>
 		</group>
 	);

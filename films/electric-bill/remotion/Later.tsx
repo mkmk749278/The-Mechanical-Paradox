@@ -11,6 +11,7 @@ import {useFontsReady} from '../../hoa-fees/remotion/Paper3D';
 import {HangingBill} from './Bills3D';
 import {cues} from './cues';
 import {centreOf, States} from './Map3D';
+import {MapAshburnLow, MapPhoenix} from './Places3D';
 import {Photo} from './Photo';
 import {type Cam, project} from './project';
 import {PylonLabels, PylonRow, xOf} from './PylonRow';
@@ -77,6 +78,7 @@ const Field: React.FC = () => {
 	);
 };
 
+const SHOWING = {from: start('The grid operator says it checks') - 4, to: start('The watchdog says the forecast') - 6};
 const MonitorPage: React.FC = () => (
 	<PageShot
 		dir="electric-bill"
@@ -98,6 +100,7 @@ export const Forecast: React.FC = () => {
 			<Sequence from={proof} durationInFrames={Math.min(PROOF, F1 - F0 - proof)}>
 				<MonitorPage />
 			</Sequence>
+			<Sequence from={SHOWING.from - F0} durationInFrames={SHOWING.to - SHOWING.from}><MapAshburnLow length={SHOWING.to - SHOWING.from} /></Sequence>
 		</AbsoluteFill>
 	);
 };
@@ -316,7 +319,7 @@ const Law: React.FC = () => {
 		<PageShot
 			dir="electric-bill"
 			page={{file: 'page_law.jpg', w: 1824, h: 2736}}
-			stops={[{at: 0, x: 912, y: 1720, zoom: 1.05}, {at: said, x: 925, y: 1830, zoom: 1.75}]}
+			stops={[{at: 0, x: 912, y: 1720, zoom: 1.05}, {at: said, x: 925, y: 1830, zoom: 1.75}, {at: pass + 90, x: 925, y: 1845, zoom: 1.95}]}
 			says={[{at: said + 20, over: 60, boxes: [[1090, 1787, 213, 24], [548, 1813, 755, 24]]}, {at: pass, over: 50, boxes: [[548, 1839, 755, 24], [548, 1864, 468, 24]]}]}
 			length={L2 - L0}
 			source="H.R. 2347, enrolled bill, section 229(b), page 106"
@@ -358,10 +361,12 @@ const Covered: React.FC = () => {
 	);
 };
 
+const PHOENIX = {from: start('For homes, it was expected') - 4, to: start('Days later, one of the yes') - 6, pct: cues.within('ten and eleven', B1, L0).start};
 const WASHINGTON = {from: L0, to: cues.within('new federal law', L0, L1).start - 10};
 export const Rules: React.FC = () => (
 	<AbsoluteFill style={{backgroundColor: colors.bg}}>
 		<Sequence durationInFrames={L0 - B1}><Arizona /></Sequence>
+		<Sequence from={PHOENIX.from - B1} durationInFrames={PHOENIX.to - PHOENIX.from}><MapPhoenix length={PHOENIX.to - PHOENIX.from} say={{at: PHOENIX.pct - PHOENIX.from, text: 'Homes: up 10% to 11%, expected'}} /></Sequence>
 		<Sequence from={L0 - B1} durationInFrames={L2 - L0}><Law /></Sequence>
 		<Sequence from={WASHINGTON.from - B1} durationInFrames={WASHINGTON.to - WASHINGTON.from}>
 			<Photo file="ph_capitol_loc.jpg" w={3358} h={2720} from={{x: 0.5, y: 0.72, zoom: 1.02}} to={{x: 0.5, y: 0.42, zoom: 1.14}} length={WASHINGTON.to - WASHINGTON.from} place="U.S. Capitol" note="DEC 2008" credit="Carol M. Highsmith, Library of Congress" />
@@ -465,7 +470,7 @@ const Roof: React.FC = () => {
 	const at = span(R0, END + 60);
 	const photo = at('a photo');
 	const flash = f < photo ? 0 : tween(f, photo, photo + 16, 0.9, 0);
-	const down = tween(f, R0 - 30, photo, 0, 1, ease.camera);
+	const down = tween(f, R0 - 30, photo, 0, 1, ease.camera) + 0.09 * tween(f, photo - 30, END + 40, 0, 1, ease.drift);
 	const e = 34 * (1 - on(f, photo - 24));
 	const box = (h: 'left' | 'right', v: 'top' | 'bottom'): React.CSSProperties => ({position: 'absolute', [h]: 610 - e, [v]: 190 - e, width: 90, height: 90, [`border${h === 'left' ? 'Left' : 'Right'}`]: `6px solid ${colors.text}`, [`border${v === 'top' ? 'Top' : 'Bottom'}`]: `6px solid ${colors.text}`});
 	return (

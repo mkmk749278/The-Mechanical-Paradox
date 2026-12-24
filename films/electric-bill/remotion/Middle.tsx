@@ -231,7 +231,7 @@ const Pylons: React.FC = () => {
 	const near = tween(f, fifty, two + 20, 0, 1, ease.camera);
 	const cx = xOf(3) + 1.2 * near;
 	const cam: Cam = {
-		from: [cx - 3.4 * (1 - wide) + 1.5 * d - cx * wide, 3.4 + 1.1 * wide, 11 + 6.5 * near + 11.1 * wide],
+		from: [cx - 3.4 * (1 - wide) + 1.5 * d - cx * wide, 3.4 + 1.1 * wide, 11 + 6.5 * near + 11.1 * wide - 1.6 * tween(f, since + 30, P2, 0, 1, ease.drift)],
 		to: [cx * (1 - wide), 1.7 + 2.5 * near - 0.2 * wide, 0],
 		fov: 38,
 	};
