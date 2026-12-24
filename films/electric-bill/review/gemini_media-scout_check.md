@@ -2,7 +2,7 @@
 | Lead | Result |
 |---|---|
 | Ashburn aerial | CONFIRMED: CC0 on its page; photo looked at; used, with "among other buildings" on screen |
-| Capitol | PARTLY: right building, date unsure; used without a date |
+| Capitol | REPLACED 24 DEC: we could not open the Pexels licence page; now a Library of Congress photo, no known restrictions on publication, 7 DEC 2008 |
 | Vogtle | CONFIRMED: CC BY-SA 3.0 on its page; used with its 2011 date |
 | NJ power lines | CONFIRMED: CC BY-SA 3.0; used with place and year |
 | Hope Creek | NOT USED: licence fine, but the plant is a speck under cloud |
