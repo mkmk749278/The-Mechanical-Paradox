@@ -1,42 +1,34 @@
 ---
 repo: The-Mechanical-Paradox
 slug: electric-bill
-task_type: blind-review
+task_type: audio-pick
 blind: yes
-created_ist: 2026-12-24 13:50 IST
+created_ist: 2026-12-24 14:21 IST
 return_path: electric-bill/handoff/from_gemini.md
 ---
 
-# Request for Gemini: blind-review, electric-bill
+# Request for Gemini: audio-pick, electric-bill
 
-You are not a checker today. You are people at home, and then a filmmaker with taste. There is no checklist, and nothing you may not say.
-Come to it cold: don't open our brief, rules, scripts, earlier reviews or any other file. Watch and listen first, start to finish, no pausing.
+**You lead this one, by ear.** Six lines from a film about electric bills, for viewers in the US first, then the UK, Canada, Australia and Europe. Each
+line comes twice, X and Y: the same voice, two readings, with the sentences around it so you hear it in place. The order is shuffled, and nobody will tell
+you which is which. Listen to each pair more than once, on its own, before you write anything. Give a pick for every line.
 
-**What the film wants to leave you with:** two electric bills from New Jersey, same home, same power, $27 apart, and the main reason isn't printed on
-either. It's called capacity: money paid to power plants just to be ready, the way a town pays for a fire station even when nothing burns. The price is
-set by an auction years ahead, data centers have pushed it up, some of them not built yet, and most of the money goes to plants we already had. Is it fair
-that everyone pays? The data centers have a real answer too. We want an ordinary person to finish it feeling: "Now I get it. It wasn't me. And I know
-what to ask." Calm, a little wry, on nobody's side.
-**The film:** 6:46, linked below under 10 MB a file. film_whole_small.mp4 is the whole film in one go: start there. The six film_part files are
-sharper (720p, 60 frames a second; the name says the film second each one starts at) for the eye. film_sound.mp3 is the finished sound for the ear. The
-title people clicked: "Same Electricity, $27 More: The Main Reason Isn't on the Bill". Small-file softness is ours, not the film's.
+| Files | The line to judge | What the moment is |
+|---|---|---|
+| line1_X, line1_Y | "Nobody left a light on." | dry humour, after two bills $27 apart |
+| line2_X, line2_Y | "A year later, two hundred and seventy. Five times as much." | the surprise |
+| line3_X, line3_Y | "It's as high as the rules allow, for the fourth time in a row." | hard to believe |
+| line4_X, line4_Y | "As we finished this, there was no ruling." | quiet, left open |
+| line5_X, line5_Y | "But in that newest auction, brand new plants were less than one percent." | the film's biggest fact |
+| line6_X, line6_Y | "If you used the same, and that number went up, the price changed. Not you." | warm, reassuring |
 
-**1. Four people, one at a time, each in their own voice (separate agents if you have them).** For each: what I felt, second by second where it
-changed; where I leaned in; where my hand went to the remote or my thumb moved; what I'd tell someone tonight, in my own words, without looking back;
-what stayed fuzzy; whether I trust it; whether I'd watch another. Quote or time-stamp what caused each feeling.
-- Denise, 52, Phoenix, TV across the room, her husband half listening · Marcus, 38, Atlanta, phone, earbuds, on a train
-- Alan, 63, Leeds, TV, good speakers, hates noise and hype · Priya, 29, Columbus, laptop, after a night shift
-
-**2. The ear alone.** Play the sound without the picture. Is it a pleasure? Voice, music, effects, silence, how they sit together, how one moment
-passes into the next. Anything that hisses, rumbles, pumps, clicks, jumps, tires or feels cheap: the exact second and what it sounds like.
-**3. The eye alone.** Mute it. Is it beautiful? Does it move well? Colour, light, faces of things, rhythm of shots, the joins between them. Which
-frame would you hang on a wall, and which would you be embarrassed by?
-**4. Together.** Clarity, flow, smoothness, pace, surprise, feeling. Does it carry you, or do you carry it? Where does it breathe, where does it choke?
-**5. Did it say what it wanted to say?** Compare what the four remembered with the first line above.
-**6. Now be the filmmaker.** If this were yours and you had two more days: what would you throw away, what would you build, what would you risk? Go as
-far as you like: another opening, another order, a sound nobody expects, one image people will talk about. Real places and true numbers only.
-**7. Scores out of 10**, without kindness, with one line each: eye, ear, clarity, flow, smoothness, feeling, trust, would-share. Compare it with the best
-three films of this kind you know, by name. Then the five changes that would lift it most, biggest first.
+For each line:
+1. **Pick X or Y**, how sure you are (out of 10), and what you felt with each. "No real difference" is a fair answer.
+2. Which one sounds like a person telling a friend, and which like someone reading?
+3. **Does it belong?** Any change of tone, loudness, room, speed or energy against the sentences before and after it, or a click or cut at the joins.
+Say the file and the second.
+4. Is every word right and clear?
+Then one table: line, pick, sureness, joins clean (yes or no). Last, any line where neither is good enough, and how you would say it.
 
 ## How to answer (every task)
 Save the answer as `from_gemini.md`, or a Google Doc named `from_gemini`, at the `return_path` above. Start with:
@@ -44,7 +36,7 @@ Save the answer as `from_gemini.md`, or a Google Doc named `from_gemini`, at the
 ---
 repo: The-Mechanical-Paradox
 slug: electric-bill
-task_type: blind-review
+task_type: audio-pick
 completed_ist: YYYY-MM-DD HH:MM IST
 verdict: APPROVED | FIXES_REQUIRED | DO_NOT_PROCEED | QUESTION | PROPOSAL
 ---
