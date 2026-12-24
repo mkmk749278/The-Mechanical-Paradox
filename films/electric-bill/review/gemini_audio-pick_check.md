@@ -1,8 +1,4 @@
-# Gemini audio-pick, checked (24 DEC 2026): APPROVED, one take, nothing to record again
-| Gemini said | Our check | Result |
-|---|---|---|
-| Use A, the original; Resemble Enhance made B worse | B has 4 dB more energy at 8–16 kHz and new energy above 16 kHz; sharp jumps at 1:57, 3:24, 4:10, 5:22 and 5:30, none in A | CONFIRMED, A used |
-| B's quiet floor is louder | Ours: B is about 4 dB quieter | NOT CONFIRMED, changes nothing |
-| No wrong, missing or extra words | Transcript of the whole take matches the script; the three odd words are the transcriber's | CONFIRMED |
-| Eight more pauses | Seven were already in, as long or longer; "Nobody knows." added | CONFIRMED, used |
-| Level rises near 5:00 | Yes, about 2 dB; levelled before the join | CONFIRMED, fixed |
+# Six lines read again, blind pick checked (24 DEC 2026)
+Old and new, shuffled, in place between their neighbours. New wins: "Nobody left a light on" (8/10, set 1.5 dB lower as asked), "less than one percent"
+(9/10, for the beat before it), "the price changed. Not you." (7/10). Old stays: "two hundred and seventy / five times" (9/10), "fourth time in a row"
+(8/10), "no ruling" (7/10). Joins clean on all. Word starts the picture uses move by 4 frames at most, so the render stands.

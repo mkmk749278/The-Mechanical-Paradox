@@ -69,11 +69,11 @@
    "text": "Nobody left a light on.",
    "tagged": "Nobody left a light on.",
    "start": 11.243,
-   "end": 12.536,
+   "end": 12.491,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 675,
-   "endFrame": 752
+   "endFrame": 749
   },
   {
    "id": 5,
@@ -1057,11 +1057,11 @@
    "text": "But in that newest auction, brand new plants were less than one percent.",
    "tagged": "But in that newest auction, brand new plants were less than one percent.",
    "start": 263.917,
-   "end": 267.926,
+   "end": 268.286,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 15835,
-   "endFrame": 16076
+   "endFrame": 16097
   },
   {
    "id": 81,
@@ -1356,11 +1356,11 @@
    "text": "If you used the same, and that number went up, the price changed.",
    "tagged": "If you used the same, and that number went up, the price changed.",
    "start": 345.897,
-   "end": 349.716,
+   "end": 349.413,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 20754,
-   "endFrame": 20983
+   "endFrame": 20965
   },
   {
    "id": 104,
@@ -1369,11 +1369,11 @@
    "text": "Not you.",
    "tagged": "Not you.",
    "start": 350.254,
-   "end": 350.738,
+   "end": 350.801,
    "ratio": 1.0,
    "margin": 9.9,
    "startFrame": 21015,
-   "endFrame": 21044
+   "endFrame": 21048
   },
   {
    "id": 105,
@@ -1726,41 +1726,41 @@
    "s": 4,
    "w": "Nobody",
    "start": 11.243,
-   "end": 11.56,
+   "end": 11.502,
    "startFrame": 675,
-   "endFrame": 694
+   "endFrame": 690
   },
   {
    "s": 4,
    "w": "left",
-   "start": 11.56,
-   "end": 11.96,
-   "startFrame": 694,
-   "endFrame": 718
+   "start": 11.502,
+   "end": 11.822,
+   "startFrame": 690,
+   "endFrame": 709
   },
   {
    "s": 4,
    "w": "a",
-   "start": 11.96,
-   "end": 12.14,
-   "startFrame": 718,
-   "endFrame": 728
+   "start": 11.822,
+   "end": 11.982,
+   "startFrame": 709,
+   "endFrame": 719
   },
   {
    "s": 4,
    "w": "light",
-   "start": 12.14,
-   "end": 12.3,
-   "startFrame": 728,
-   "endFrame": 738
+   "start": 11.982,
+   "end": 12.142,
+   "startFrame": 719,
+   "endFrame": 729
   },
   {
    "s": 4,
    "w": "on.",
-   "start": 12.3,
-   "end": 12.536,
-   "startFrame": 738,
-   "endFrame": 752
+   "start": 12.142,
+   "end": 12.491,
+   "startFrame": 729,
+   "endFrame": 749
   },
   {
    "s": 5,
@@ -7286,105 +7286,105 @@
    "s": 80,
    "w": "But",
    "start": 263.917,
-   "end": 263.997,
+   "end": 263.986,
    "startFrame": 15835,
-   "endFrame": 15840
+   "endFrame": 15839
   },
   {
    "s": 80,
    "w": "in",
-   "start": 263.997,
-   "end": 264.117,
-   "startFrame": 15840,
-   "endFrame": 15847
+   "start": 263.986,
+   "end": 264.106,
+   "startFrame": 15839,
+   "endFrame": 15846
   },
   {
    "s": 80,
    "w": "that",
-   "start": 264.117,
-   "end": 264.277,
-   "startFrame": 15847,
-   "endFrame": 15857
+   "start": 264.106,
+   "end": 264.266,
+   "startFrame": 15846,
+   "endFrame": 15856
   },
   {
    "s": 80,
    "w": "newest",
-   "start": 264.277,
-   "end": 264.657,
-   "startFrame": 15857,
-   "endFrame": 15879
+   "start": 264.266,
+   "end": 264.626,
+   "startFrame": 15856,
+   "endFrame": 15878
   },
   {
    "s": 80,
    "w": "auction,",
-   "start": 264.657,
-   "end": 265.137,
-   "startFrame": 15879,
-   "endFrame": 15908
+   "start": 264.626,
+   "end": 265.106,
+   "startFrame": 15878,
+   "endFrame": 15906
   },
   {
    "s": 80,
    "w": "brand",
-   "start": 265.597,
-   "end": 265.757,
-   "startFrame": 15936,
-   "endFrame": 15945
+   "start": 265.526,
+   "end": 265.666,
+   "startFrame": 15932,
+   "endFrame": 15940
   },
   {
    "s": 80,
    "w": "new",
-   "start": 265.757,
-   "end": 266.017,
-   "startFrame": 15945,
-   "endFrame": 15961
+   "start": 265.666,
+   "end": 265.926,
+   "startFrame": 15940,
+   "endFrame": 15956
   },
   {
    "s": 80,
    "w": "plants",
-   "start": 266.017,
-   "end": 266.337,
-   "startFrame": 15961,
-   "endFrame": 15980
+   "start": 265.926,
+   "end": 266.246,
+   "startFrame": 15956,
+   "endFrame": 15975
   },
   {
    "s": 80,
    "w": "were",
-   "start": 266.337,
-   "end": 266.597,
-   "startFrame": 15980,
-   "endFrame": 15996
+   "start": 266.246,
+   "end": 266.586,
+   "startFrame": 15975,
+   "endFrame": 15995
   },
   {
    "s": 80,
    "w": "less",
-   "start": 266.597,
-   "end": 266.817,
-   "startFrame": 15996,
-   "endFrame": 16009
+   "start": 266.586,
+   "end": 267.086,
+   "startFrame": 15995,
+   "endFrame": 16025
   },
   {
    "s": 80,
    "w": "than",
-   "start": 266.817,
-   "end": 267.057,
-   "startFrame": 16009,
-   "endFrame": 16023
-  },
-  {
-   "s": 80,
-   "w": "one",
-   "start": 267.057,
-   "end": 267.357,
-   "startFrame": 16023,
+   "start": 267.086,
+   "end": 267.346,
+   "startFrame": 16025,
    "endFrame": 16041
   },
   {
    "s": 80,
-   "w": "percent.",
-   "start": 267.357,
-   "end": 267.926,
+   "w": "one",
+   "start": 267.346,
+   "end": 267.856,
    "startFrame": 16041,
-   "endFrame": 16076
+   "endFrame": 16071
+  },
+  {
+   "s": 80,
+   "w": "percent.",
+   "start": 267.856,
+   "end": 268.286,
+   "startFrame": 16071,
+   "endFrame": 16097
   },
   {
    "s": 81,
@@ -9158,121 +9158,121 @@
    "s": 103,
    "w": "If",
    "start": 345.897,
-   "end": 346.002,
+   "end": 345.997,
    "startFrame": 20754,
    "endFrame": 20760
   },
   {
    "s": 103,
    "w": "you",
-   "start": 346.002,
-   "end": 346.122,
+   "start": 345.997,
+   "end": 346.157,
    "startFrame": 20760,
-   "endFrame": 20767
+   "endFrame": 20769
   },
   {
    "s": 103,
    "w": "used",
-   "start": 346.122,
-   "end": 346.342,
-   "startFrame": 20767,
-   "endFrame": 20781
+   "start": 346.157,
+   "end": 346.397,
+   "startFrame": 20769,
+   "endFrame": 20784
   },
   {
    "s": 103,
    "w": "the",
-   "start": 346.342,
-   "end": 346.562,
-   "startFrame": 20781,
-   "endFrame": 20794
+   "start": 346.397,
+   "end": 346.597,
+   "startFrame": 20784,
+   "endFrame": 20796
   },
   {
    "s": 103,
    "w": "same,",
-   "start": 346.562,
-   "end": 346.922,
-   "startFrame": 20794,
-   "endFrame": 20815
+   "start": 346.597,
+   "end": 346.957,
+   "startFrame": 20796,
+   "endFrame": 20817
   },
   {
    "s": 103,
    "w": "and",
-   "start": 346.922,
-   "end": 347.302,
-   "startFrame": 20815,
+   "start": 346.957,
+   "end": 347.297,
+   "startFrame": 20817,
    "endFrame": 20838
   },
   {
    "s": 103,
    "w": "that",
-   "start": 347.302,
-   "end": 347.462,
+   "start": 347.297,
+   "end": 347.457,
    "startFrame": 20838,
-   "endFrame": 20848
+   "endFrame": 20847
   },
   {
    "s": 103,
    "w": "number",
-   "start": 347.462,
-   "end": 347.662,
-   "startFrame": 20848,
-   "endFrame": 20860
+   "start": 347.457,
+   "end": 347.657,
+   "startFrame": 20847,
+   "endFrame": 20859
   },
   {
    "s": 103,
    "w": "went",
-   "start": 347.662,
-   "end": 347.942,
-   "startFrame": 20860,
-   "endFrame": 20877
+   "start": 347.657,
+   "end": 347.917,
+   "startFrame": 20859,
+   "endFrame": 20875
   },
   {
    "s": 103,
    "w": "up,",
-   "start": 347.942,
-   "end": 348.282,
-   "startFrame": 20877,
-   "endFrame": 20897
+   "start": 347.917,
+   "end": 348.177,
+   "startFrame": 20875,
+   "endFrame": 20891
   },
   {
    "s": 103,
    "w": "the",
-   "start": 348.682,
-   "end": 348.782,
-   "startFrame": 20921,
-   "endFrame": 20927
+   "start": 348.497,
+   "end": 348.577,
+   "startFrame": 20910,
+   "endFrame": 20915
   },
   {
    "s": 103,
    "w": "price",
-   "start": 348.782,
-   "end": 349.042,
-   "startFrame": 20927,
-   "endFrame": 20943
+   "start": 348.577,
+   "end": 348.817,
+   "startFrame": 20915,
+   "endFrame": 20929
   },
   {
    "s": 103,
    "w": "changed.",
-   "start": 349.042,
-   "end": 349.716,
-   "startFrame": 20943,
-   "endFrame": 20983
+   "start": 348.817,
+   "end": 349.413,
+   "startFrame": 20929,
+   "endFrame": 20965
   },
   {
    "s": 104,
    "w": "Not",
    "start": 350.254,
-   "end": 350.402,
+   "end": 350.412,
    "startFrame": 21015,
-   "endFrame": 21024
+   "endFrame": 21025
   },
   {
    "s": 104,
    "w": "you.",
-   "start": 350.402,
-   "end": 350.738,
-   "startFrame": 21024,
-   "endFrame": 21044
+   "start": 350.412,
+   "end": 350.801,
+   "startFrame": 21025,
+   "endFrame": 21048
   },
   {
    "s": 105,

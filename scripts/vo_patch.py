@@ -5,7 +5,7 @@
 
 Reads films/<slug>/vo/patches.json: {"takes": {name: file under assets/vo}, "lines": [{"s": sentence id, "take": name,
 "words": [[start, end], ...] in the take, one per script word}]}. Each line starts where the old one did, is set to the old
-line's level (within 1 dB, never louder than the old by more), and must end 0.25 s before the next sentence.
+line's level plus `gain_db` (0.7 unless given), and must end 0.25 s before the next sentence.
 Reads vo_base.wav and timing.base.json (made from vo_full.wav and timing.json the first time), so it can be run again.
 """
 import argparse
@@ -52,7 +52,7 @@ for line in P["lines"]:
     t0, t1 = line["words"][0][0], line["words"][-1][1]
     y = y[int((t0 - 0.06) * sr): int((t1 + 0.14) * sr)].copy()
     old = x[int(s["start"] * sr): int(s["end"] * sr)]
-    y *= 10 ** ((level(old) + 0.7 - level(y)) / 20)
+    y *= 10 ** ((level(old) + line.get("gain_db", 0.7) - level(y)) / 20)
     y[:fade] *= np.linspace(0, 1, fade)
     y[-fade:] *= np.linspace(1, 0, fade)
     nxt = S[i + 1]["start"] if i + 1 in S else len(x) / sr

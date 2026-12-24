@@ -1,133 +1,83 @@
 ---
 
-## repo: The-Mechanical-Paradox slug: electric-bill task_type: audio-pick completed_ist: 2026-12-24 11:11 IST verdict: APPROVED
+## repo: The-Mechanical-Paradox slug: electric-bill task_type: audio-pick completed_ist: 2026-12-24 14:29 IST verdict: APPROVED
 
-Pick **Version A (`dave_take1.mp3`)** and ship it as **APPROVED** — all 36 paragraphs are `KEEP` with zero wrong words, warm conversational delivery that fits US and UK viewers, and cleaner audio than Version B, needing only eight short editorial silence insertions and light loudness leveling in the mix.
+Pick **Line 1: X, Line 2: X, Line 3: Y, Line 4: Y, Line 5: X, Line 6: X** — all six chosen takes are clean at the joins with every word clear and ready to ship, with Line 5 X (the beat before "less than one percent") and Line 2 X (genuine surprise on "five times as much") delivering the biggest lift over their counterparts.
 
----
+## Summary Table
 
-## First: Version A vs Version B
-
-**Pick: A (`dave_take1.mp3`)** — [Version A](https://drive.google.com/file/d/1DCEFSjDOxEJUeFqm1wa-XoKp9ZIG5b4f/view) vs [Version B](https://drive.google.com/file/d/1-xX9DjCj7yHmXLGAua95EKP05wXgzrZK/view).
-
-**B is not as good as A.** Resemble Enhance degrades an already clean studio TTS take:
-
-- **Synthetic high-end hiss & metallic sheen in B:** Relative to total energy, B boosts 8–16 kHz air/hiss by **+4.2 dB** (`-24.9 dB` vs `-29.1 dB` in A), injects **+37.0 dB** of synthetic bandwidth-extension energy at 16–22 kHz (`-42.9 dB` vs `-79.9 dB` in A), and sharpens 4–8 kHz sibilance by **+1.1 dB** (`-14.5 dB` vs `-15.6 dB`).
-- **Slightly duller vocal core in B:** B dips natural 1–4 kHz presence by **-1.2 dB** (`-7.7 dB` vs `-6.5 dB` in A) while adding **+0.8 dB** of boxier 80–300 Hz low-mid weight (`-7.3 dB` vs `-8.1 dB`).
-- **Higher quiet-frame floor in B:** Across quiet/room-tone frames (`-90` to `-45 dB`), B's median floor is **+3.3 dB louder** (`-62.2 dB` vs `-65.5 dB` in A), and breath frames (`-45` to `-28 dB`) are **+1.2 dB louder** (`-32.1 dB` vs `-33.3 dB`).
-- **Six sharp transients/clicks introduced by B:** Sample-to-sample transient audit (`diff > 0.25`) finds **0** sharp transients in A vs **6** in B (`01:57.54`, `03:24.48`, `04:10.76`, and a cluster of three in the final 20 seconds at `05:29.95`, `05:33.43`, and `05:35.46`).
-- **Tighter level consistency in A:** 30-second active RMS drifts within a tight **2.0 dB** window in A (`-26.6` to `-24.6 dB`) vs **2.7 dB** in B (`-26.5` to `-23.8 dB`).
-
----
+| Line | Pick | Sureness | Joins clean |
+| :---- | :---- | :---- | :---- |
+| Line 1 — "Nobody left a light on." | **X** | 8 / 10 | Yes |
+| Line 2 — "A year later, two hundred and seventy. Five times as much." | **X** | 9 / 10 | Yes |
+| Line 3 — "It's as high as the rules allow, for the fourth time in a row." | **Y** | 8 / 10 | Yes |
+| Line 4 — "As we finished this, there was no ruling." | **Y** | 7 / 10 | Yes |
+| Line 5 — "But in that newest auction, brand new plants were less than one percent." | **X** | 9 / 10 | Yes |
+| Line 6 — "If you used the same, and that number went up, the price changed. Not you." | **X** | 7 / 10 | Yes |
 
 ## Findings (Most Important First)
 
-### 1. Paragraph-by-Paragraph Call (Version A, all 36 paragraphs of `voice_text.txt`)
+### 1. Line 5 — "But in that newest auction, brand new plants were less than one percent." *(the film's biggest fact)*
 
-All 36 paragraphs in [voice_text.txt](https://drive.google.com/file/d/10_ArGbkK-7oEHdFtFelpb6mVbMzGeAhD/view?usp=drivesdk) are **KEEP** on Version A. None require re-recording.
+- **Files:** [line5_X.mp3](https://drive.google.com/file/d/1HsQUDJ7KgjUzM_1QXo4DDfh4MsQmsx7t/view) · [line5_Y.mp3](https://drive.google.com/file/d/1HASLb2XE0LASVEhwjOwmVlHO7LVqFX3F/view) (target window `0:07.2–0:11.5`)
+- **Pick & sureness:** **X (9 / 10).** This is the clearest win of the six pairs. In `line5_X.mp3`, the voice lands a deliberate ~0.3-second beat after `"brand new plants were"` (`0:09.9–0:10.2`) before dropping `"less than one percent"`, giving the film's biggest fact real gravity. In `line5_Y.mp3`, the whole sentence runs straight through in one faster breath (`0:07.2–0:11.2`, no pause before `"less than one percent"`), gliding right past the reveal.
+- **Friend vs. reading:** **X** sounds like a person pausing for half a beat so a friend actually hears the punchline; **Y** sounds like reading a fact straight off a page.
+- **Does it belong / joins:** Clean joins at `0:07.2s` and `0:11.5s` in both files — no clicks, cuts, or room-tone shifts. `line5_X.mp3` matches the loudness and tone of the surrounding sentences almost identically; `line5_Y.mp3` dips slightly quieter and faster relative to the context.
+- **Word clarity:** Every word is right and clear in both files.
 
-| # | Approx. Time | Opening Words | Call | Why |
-| :---- | :---- | :---- | :---- | :---- |
-| 1 | `00:00–00:09` | Two electric bills, from New Jersey... | **KEEP** | Crisp, grounded hook; `$156` and `183` land cleanly with natural contrast. |
-| 2 | `00:10–00:22` | Nobody left a light on... | **KEEP** | Dry, matter-of-fact pacing; `June first, twenty twenty-five` and `$27` are effortless. |
-| 3 | `00:22–00:34` | It's called capacity... | **KEEP** | Clear reveal; conversational cadence on "It didn't say how many of the dollars." |
-| 4 | `00:34–00:50` | Think of a fire station... | **KEEP** | Warm, neighborly analogy; "And honestly, you want it" sounds genuinely human. |
-| 5 | `00:50–00:55` | So where is it on your bill?... | **KEEP** | Playful, dry timing on "I'll wait" (works well once the already-planned pause is in). |
-| 6 | `00:55–01:11` | Look for a line that says supply... | **KEEP** | Steady, clear guidance without sounding like a textbook. |
-| 7 | `01:11–01:26` | No line like that? Then you may be... | **KEEP** | Smooth transition to Georgia; `$9 a month` lands cleanly. |
-| 8 | `01:27–01:30` | And in Great Britain, it's tucked... | **KEEP** | Natural phrasing; respectful and clear for UK viewers. |
-| 9 | `01:30–01:38` | So most of us are paying for the fire... | **KEEP** | Good conversational lift on "Fair enough, right?" and the setup question. |
-| 10 | `01:39–01:41` | That's the fight behind those two bills. | **KEEP** | Firm beat; add silence after (see Point 3). |
-| 11 | `01:41–01:58` | In New Jersey, the price of capacity... | **KEEP** | Clean geography and numbers (`$54` to `270`); easy to follow on a phone speaker. |
-| 12 | `01:58–02:00` | Five times as much. | **KEEP** | Punchy understatement; add a short beat after (see Point 3). |
-| 13 | `02:00–02:05` | It has jumped around before... | **KEEP** | Fair, measured qualifier; no hype. |
-| 14 | `02:06–02:07` | So tell me. Who moved in? | **KEEP** | Engaged, curious tone; pairs well with the already-added pause. |
-| 15 | `02:08–02:16` | There's an independent office... | **KEEP** | Clean build to "Data centers." |
-| 16 | `02:17–02:21` | The difference, over four auctions... | **KEEP** | `$29 billion` lands with calm weight rather than tabloid drama. |
-| 17 | `02:21–02:30` | That's its estimate. It's the auction's... | **KEEP** | Honest framing; "Not just the data centers" has the right dry emphasis. |
-| 18 | `02:31–02:39` | And it's still happening. The newest... | **KEEP** | `December twenty-second` and "fourth time in a row" are crystal clear. |
-| 19 | `02:40–02:42` | And here's the part I had to read twice. | **KEEP** | Strong personal-discovery beat; add a short beat after (see Point 3). |
-| 20 | `02:43–02:54` | That auction is for twenty twenty-nine... | **KEEP** | Clear disbelief without overacting; `July` question sets up the reveal. |
-| 21 | `02:54–02:56` | About four parts in ten. | **KEEP** | Dry, understated delivery; holds well with the already-added pause. |
-| 22 | `02:56–03:13` | By the watchdog's count, the other six... | **KEEP** | Balanced back-and-forth between watchdog and grid operator; clean close on "no ruling." |
-| 23 | `03:13–03:29` | Now, the data centers have an answer... | **KEEP** | Genuinely fair tone — sounds like someone steelmanning the other side, not mocking it. |
-| 24 | `03:30–03:42` | But on that first big jump, to two... | **KEEP** | Natural `0.74s` pause right before "But" gives this rebuttal great contrast. |
-| 25 | `03:43–04:02` | So where does the money go?... | **KEEP** | Clear explanation of where the money flows; "less than one percent" lands well. |
-| 26 | `04:02–04:06` | So mostly, we're paying more for the... | **KEEP** | Great callback line; lands with quiet irony. |
-| 27 | `04:06–04:33` | And you don't need an auction to have... | **KEEP** | Clean Arizona segment; `three to two` and `ten and eleven percent` are sharp. |
-| 28 | `04:33–04:34` | So is anybody stopping it? | **KEEP** | Natural pivot question; add a short beat after (see Point 3). |
-| 29 | `04:35–04:50` | Washington took a first step... | **KEEP** | Clear summary of the December federal law and state list. |
-| 30 | `04:51–04:58` | But it's only for new ones... | **KEEP** | Measured caveat; add a beat after before the practical section (see Point 3). |
-| 31 | `04:58–05:06` | So here's what to do with that bill... | **KEEP** | Helpful, direct shift (see Point 4 for a minor `+1.8 dB` level trim in mix). |
-| 32 | `05:07–05:19` | If you used the same, and that number... | **KEEP** | "The price changed. Not you." lands cleanly; clear final question for the utility. |
-| 33 | `05:20–05:34` | Those New Jersey bills? A year later... | **KEEP** | Strong return to the opening frame (`$3 less`, `$24 more`); add beat after "electricity." |
-| 34 | `05:35–05:40` | Most of us think of that bill as the... | **KEEP** | Thoughtful, reflective cadence for the close. |
-| 35 | `05:41–05:45` | Sometimes that's you, on the hottest... | **KEEP** | Calm, memorable thesis line ("It's fair to ask who else."). |
-| 36 | `05:46–05:50` | Next time, your home insurance... | **KEEP** | Intriguing, understated tease for the next episode; clean tail. |
+### 2. Line 2 — "A year later, two hundred and seventy. Five times as much." *(the surprise)*
 
----
+- **Files:** [line2_X.mp3](https://drive.google.com/file/d/1C6Hkg87BMz4hMbaPl8GtJZLCJPlbYiog/view) · [line2_Y.mp3](https://drive.google.com/file/d/18SShSZIDEOmiABa0gNdEXKYBmoowFJgT/view) (target window `0:08.5–0:13.5`)
+- **Pick & sureness:** **X (9 / 10).** In `line2_X.mp3`, you actually hear the surprise — brighter upward lift on `"two hundred and seventy"` (`0:09.5–0:10.6`) and genuine disbelief on `"Five times as much"` (`0:12.1–0:13.4`). `line2_Y.mp3` is flatter and lower in register, landing almost like a neutral table readout.
+- **Friend vs. reading:** **X** sounds like a person reacting to an outrageous number while telling a friend; **Y** sounds like someone reading figures from a script.
+- **Does it belong / joins:** Clean joins at `0:08.5s` and `0:13.5s` in both files — no clicks, cuts, or room shifts. `line2_X.mp3` sits slightly softer (~1.5 dB) than the surrounding sentences, which is barely noticeable across the natural pauses (`0:07.7–0:08.5` and `0:13.5–0:14.6`), though a +1 dB nudge in the mix will make it sit dead level.
+- **Word clarity:** Every word is right and clear in both files.
 
-### 2. Words, Numbers, Names, and Dates
+### 3. Line 1 — "Nobody left a light on." *(dry humour, after two bills \$27 apart)*
 
-**Zero wrong, missing, or extra words** across the full 5:50 take (verified across two full listens plus isolated re-checks of `00:00–00:13`, `01:50–02:03`, and `03:08–03:15`).
+- **Files:** [line1_X.mp3](https://drive.google.com/file/d/1rlEoIP5Ct8dKL1JDwvpcHQXhpClgucG_/view) · [line1_Y.mp3](https://drive.google.com/file/d/1wjle2v5yWsz5QPB4nPTJbfCnM-wwqGX6/view) (target window `0:05.9–0:07.2`)
+- **Pick & sureness:** **X (8 / 10).** `line1_X.mp3` drops lower and flatter into a true deadpan throwaway — dry, wry, and unforced. `line1_Y.mp3` pitches higher and brighter on `"Nobody"`, making it feel more like a regular explainer sentence than dry humour.
+- **Friend vs. reading:** **X** sounds like a dry aside to a friend with a straight face; **Y** sounds closer to an announcer reading a transition line.
+- **Does it belong / joins:** Clean joins at `0:05.9s` and `0:07.2s–0:08.5s` (no clicks, no cuts, no room-tone change). **Small mix note:** in both `line1_X.mp3` and `line1_Y.mp3` at `0:05.9–0:07.2`, the line sits noticeably fuller/louder (~4.5–5 dB active RMS) than the quieter `"A hundred and fifty-six dollars. And a hundred and eighty-three."` right before it. Trimming `line1_X` down ~1.5–2 dB in the mix will make it blend seamlessly while keeping the deadpan feel.
+- **Word clarity:** Every word is right and clear in both files.
 
-- **Every number verified:** `Two`, `a hundred and fifty-six dollars`, `a hundred and eighty-three`, `twenty-seven dollars` (×2), `two` (nuclear reactors), `nine dollars`, `two` (bills), `hundreds`, `one day`, `fifty-four dollars`, `two hundred and seventy` (×2), `Five times`, `one` (thing), `four auctions`, `twenty-nine billion dollars`, `fourth time`, `four parts in ten`, `other six`, `one more`, `half` / `other half`, `less than one percent`, `twice as fast`, `three to two`, `ten and eleven percent`, `one of the yes votes`, `first step`, `one question`, `three dollars less`, `twenty-four dollars more`.
-- **Every name/place verified:** `New Jersey` (×4), `Georgia` (×3), `Great Britain`, `Ohio` (×2), `Chicago`, `Arizona` (×2), `Washington`, `U.S.`
-- **Every date verified:** `June first, twenty twenty-five`, `December twenty-second`, `twenty twenty-nine`, `July`, `December` (×2).
-- **Close-listen note (`03:11`):** In `"As we finished this, there was no ruling"`, the `-ed` on `finished` naturally assimilates into `"this"` in conversational American speech. Isolated replay confirms `"finished"` is present and natural — not a misread.
+### 4. Line 3 — "It's as high as the rules allow, for the fourth time in a row." *(hard to believe)*
 
----
+- **Files:** [line3_X.mp3](https://drive.google.com/file/d/1xxK2AvMrZI50QRETXzeysMaw6pQovqg9/view) · [line3_Y.mp3](https://drive.google.com/file/d/1O_y15UjYXq3KzcbzpN-NfmYKPLewKBZn/view) (target window `0:04.9–0:08.2`)
+- **Pick & sureness:** **Y (8 / 10).** `line3_Y.mp3` carries noticeably more pitch movement and understated disbelief, especially landing on `"for the fourth time in a row"` (`0:06.8–0:08.2`). `line3_X.mp3` stays in a narrower, flatter pitch band and feels more like a matter-of-fact news update.
+- **Friend vs. reading:** **Y** sounds like telling a friend something hard to believe without overacting; **X** sounds like reading a bullet point.
+- **Does it belong / joins:** Clean joins at `0:04.9s` and `0:08.2s–0:09.2s` in both files — no clicks, cuts, or room shifts. `line3_Y.mp3` sits ~1 dB softer than the surrounding lines, which feels natural; an optional +1 dB trim will match level exactly.
+- **Word clarity:** Every word is right and clear in both files.
 
-### 3. Friend Who Found Something vs. Man Reading, Pacing & Additional Pauses
+### 5. Line 4 — "As we finished this, there was no ruling." *(quiet, left open)*
 
-- **Delivery & persona:** He genuinely sounds like a sharp, dry friend who read the small print and is walking you through it over coffee — not a lecturer, news anchor, or salesman. The strongest human moments are `"And honestly, you want it"` (`~00:44`), `"I'll wait"` (`~00:54`), `"And here's the part I had to read twice"` (`~02:40`), and the fair-minded pivot `"Now, the data centers have an answer, and it's a fair one"` (`~03:13`).
-- **Interest / energy check:** Interest stays steady through the entire 5:50. The only slight flattening risk is the dense policy/back-and-forth stretch between `02:56` and `03:13` (watchdog vs. grid operator) and `04:35–04:58` (federal law caveats) — not because the read is dull, but because the raw take runs briskly (only **1** raw gap in the entire file exceeds `0.7s`, at `03:29.0`). Visuals and the silence insertions below solve this completely.
-- **Jokes / dry beats:** `"Nobody left a light on"` (`~00:10`), `"Go and get it, if it's close. I'll wait."` (`~00:52`), and `"So mostly, we're paying more for the fire stations we already had."` (`~04:02`) all land with the right dry, unforced understatement. None miss.
-- **Pauses that are too long:** None. The longest natural pause is `0.74s` at `03:29.0` (before `"But on that first big jump..."`), which actually lands right on a key turn and helps.
-- **Other pauses needed (silence to add between sentences; excluding the 11 already-added pauses):**
-  1. **After `"That's the fight behind those two bills."` (`~01:41`, raw gap `0.40s`)** — add **+0.5s** (target `~0.9s`) to let the fire-station setup close cleanly before the New Jersey auction section.
-  2. **After `"Five times as much."` (`~02:00`, raw gap `0.34s`)** — add **+0.4s** (target `~0.75s`) so the 5× jump sinks in.
-  3. **After `"And here's the part I had to read twice."` (`~02:42`, raw gap `0.52s`)** — add **+0.4s** (target `~0.9s`) to build a beat before `"That auction is for twenty twenty-nine."`
-  4. **After `"Will it all get built? Nobody knows."` (`~02:57`, raw gap `0.42s`)** — add **+0.4s** (target `~0.8s`) before `"The grid operator says..."` so the rapid-fire back-and-forth breathes.
-  5. **After `"So is anybody stopping it?"` (`~04:34`, raw gap `0.44s`)** — add **+0.4s** (target `~0.85s`) so the section-pivot question lands.
-  6. **After `"And we found nothing in it that changes how the auction sets its price."` (`~04:58`, raw gap `0.45s`)** — add **+0.6s** (target `~1.05s`) to give a clean chapter break before `"So here's what to do with that bill."`
-  7. **After `"How much of this is for power plants, and who are they for?"` (`~05:19`, raw gap `0.52s`)** — add **+0.6s** (target `~1.1s`) before returning to `"Those New Jersey bills?"`
-  8. **After `"For the same electricity."` (`~05:34`, raw gap `0.46s`)** — add **+0.5s** (target `~0.95s`) so the `$24` callback settles before the closing thought.
+- **Files:** [line4_X.mp3](https://drive.google.com/file/d/1Xh1KxkqPj73GeItbZ7Us2Kril1xK87JH/view) · [line4_Y.mp3](https://drive.google.com/file/d/1IBjkEguIL0wSXZGvCB3k87ZC3Ov-9D5Z/view) (target window `0:06.5–0:08.7`)
+- **Pick & sureness:** **Y (7 / 10).** Both takes are solid, but `line4_Y.mp3` is quieter, lower, and more understated, letting `"there was no ruling"` hang open cleanly into the 1.45-second pause (`0:08.5–0:09.9`). `line4_X.mp3` is slightly louder and brighter with a firmer declarative close.
+- **Friend vs. reading:** **Y** sounds like someone dropping their voice to leave an open beat with a friend; **X** leans slightly toward a news-anchor read.
+- **Does it belong / joins:** Clean joins at `0:06.5s` and `0:08.5s–0:09.9s` in both files — no clicks, cuts, or room shifts, and loudness sits right within context (±0.6 dB).
+- **Word clarity:** Every word is right and clear in both files.
 
----
+### 6. Line 6 — "If you used the same, and that number went up, the price changed. Not you." *(warm, reassuring)*
 
-### 4. Glitches, Clicks, Breaths, Level or Tone Changes (Version A)
+- **Files:** [line6_X.mp3](https://drive.google.com/file/d/1guAg-AVi4tMxNvA8sy6ynnb_a5ezTbIG/view) · [line6_Y.mp3](https://drive.google.com/file/d/1MLstVWPAt3lr7L6PQWUUoKRcm57o8up5/view) (target window `0:06.9–0:11.7`)
+- **Pick & sureness:** **X (7 / 10).** Subtle pair — both work well, but `line6_X.mp3` gives `"Not you."` a slightly longer, warmer breath (`0:10.4–0:11.2`, 0.80s vs 0.55s in Y) and a gentler, more reassuring cadence. `line6_Y.mp3` moves slightly brisker into `"Not you."`, feeling a touch more instructional.
+- **Friend vs. reading:** **X** sounds like reassuring a friend who thought they did something wrong; **Y** sounds slightly more like reading step-by-step advice.
+- **Does it belong / joins:** Clean joins at `0:06.9s` and `0:11.7s–0:12.7s` in both files — no clicks, cuts, or room-tone shifts, and tone/energy match the surrounding lines naturally.
+- **Word clarity:** Every word is right and clear in both files.
 
-- **Glitches / clicks:** **None** in Version A (`0` sharp sample-to-sample transients `> 0.25`; zero TTS slurs, warbles, or clipping; true peak `-2.60 dBFS`).
-- **Breaths:** Soft, natural, unobtrusive (`-33.3 dB` median on soft/breath frames) — adds realism without distracting on headphones or TV.
-- **Level / tone shift to smooth in mix:** Overall loudness is `-26.2 LUFS` (LRA `3.7 LU`), which is very consistent. The one mild lift is at **`05:00–05:30`** (`"So here's what to do with that bill..."` through `"Those New Jersey bills?"`), where active 30-second RMS rises to **`-24.6 dB`** vs `-26.4` to `-26.6 dB` in `03:30–05:00` (a **+1.8 to +2.0 dB** uptick). A gentle `-1.5 dB` trim or light broadcast compression/normalization to `-14 LUFS` in final mix will make it seamless.
+## Any Line Where Neither Is Good Enough?
 
----
-
-### 5. Exact Sentences to Record Again
-
-**None.** Every sentence in Version A is clean, accurate, and on-tone.
-
----
-
-### 6. US & UK Audience Fit and Verdict
-
-- **US audience (Denise in Phoenix, Marcus in Atlanta, Priya in Columbus, Karen in Tampa):** Ideal fit. Dave sounds like an approachable, straight-talking American friend with zero radio-DJ polish or condescension. Easy to follow on both a living-room TV and a phone speaker.
-- **UK audience (Alan in Leeds):** Works well. The cadence is unhurried, clear, and dryly understated — closer to thoughtful public-radio storytelling than loud American YouTube narration — and the `"Great Britain"` / `"energy price cap"` line (`01:27–01:30`) sounds natural rather than tacked-on.
-- **Verdict:** **`APPROVED`** (use **Version A**, apply the 8 additional silence insertions above alongside the 11 already planned, and gently level the `05:00–05:30` `+1.8 dB` lift during final loudness mastering).
-
----
+**None.** All six picked takes (`1: X`, `2: X`, `3: Y`, `4: Y`, `5: X`, `6: X`) are clear, natural, free of join clicks or cuts, and ready to drop into the final mix. No re-recording is needed.
 
 ## What to Keep
 
-- **Version A (`dave_take1.mp3`)** in full as the master voiceover (do **not** run it through Resemble Enhance).
-- All 36 paragraphs as read — especially the dry understatement on `"Nobody left a light on"`, `"I'll wait"`, `"And here's the part I had to read twice"`, the steelmanning tone at `03:13`, and the roof-photo tease at `05:46`.
-- The natural `0.74s` pause at `03:29.0` before `"But on that first big jump..."`.
+- Keep all six picked takes (**1-X, 2-X, 3-Y, 4-Y, 5-X, 6-X**) with their existing pacing and pauses — especially the `0:09.9–0:10.2` beat in `line5_X.mp3` and the `0:10.4–0:11.2` beat before `"Not you."` in `line6_X.mp3`.
+- Optional light mix polish only: trim `line1_X` (`0:05.9–0:07.2`) down ~1.5–2 dB so it matches the quieter `"$156 / $183"` lead-in, and optionally nudge `line2_X` and `line3_Y` up ~1 dB.
 
 ## What Could Not Be Opened or Checked
 
-- Nothing — every linked file (`to_gemini.md`, `GEMINI.md`, `voice_text.txt`, `dave_take1.mp3`, and `dave_take1_enh.mp3`) was opened and verified in full.
+- Nothing was blocked or skipped. All 12 MP3 files (`line1_X.mp3` through `line6_Y.mp3`) were downloaded and listened to twice by ear, and join boundaries/levels were double-checked against the waveforms.
 
-## Confidence Level
+## Confidence
 
-**High** — based on two complete listens of both Version A and Version B, isolated replay checks on three key passages, full word-by-word comparison against `voice_text.txt`, and direct acoustic/spectral/transient/RMS measurements on both WAV decodes.
+**High (8 / 10 overall)** — very clear separation on Lines 2, 5, 1, and 3 (8–9/10), and smaller but consistent tonal/pacing edges on Lines 4 and 6 (7/10).
