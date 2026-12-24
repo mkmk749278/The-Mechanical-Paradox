@@ -1,168 +1,213 @@
 {
- "note": "music only from the channel's library; it stops for the reveals and steps back for the disputes",
- "music_db": -7.6,
- "sfx_db": -4,
+ "note": "one steady, quiet bed that never stops: it leans back for the reveals and crosses to the next track; no room tone (24 DEC 2026: it was the noise the owner heard)",
+ "music_db": -11,
+ "duck_db": -6.5,
+ "bridge_s": 1.3,
+ "ramp_s": 1.4,
+ "limit_db": -2.5,
+ "voice_filter": "highpass=f=70,deesser=i=0.25:m=0.4:f=0.5,acompressor=threshold=-20dB:ratio=2:attack=12:release=180:knee=6",
+ "music_filter": "adeclip,highpass=f=70,equalizer=f=1800:t=q:w=0.8:g=-3,lowpass=f=9000,acompressor=threshold=-24dB:ratio=3:attack=60:release=900:knee=8",
+ "sfx_files": {
+  "paper_turn": {
+   "files": [
+    "bookFlip2.ogg",
+    "card-slide-1.ogg"
+   ],
+   "under_db": -9
+  },
+  "typewriter": {
+   "files": [
+    "card-place-1.ogg",
+    "card-place-2.ogg"
+   ],
+   "under_db": -9
+  },
+  "counter_land": {
+   "files": [
+    "chip-lay-1.ogg",
+    "chip-lay-2.ogg",
+    "chip-lay-3.ogg"
+   ],
+   "under_db": -8
+  },
+  "stamp": {
+   "files": [
+    "bookPlace2.ogg",
+    "bookPlace1.ogg"
+   ],
+   "under_db": -7
+  },
+  "paper_tear": {
+   "files": [
+    "paper_02.ogg"
+   ],
+   "under_db": -9
+  },
+  "pen_scratch": {
+   "files": [
+    "card-slide-3.ogg"
+   ],
+   "under_db": -13
+  },
+  "relay_click": {
+   "files": [
+    "switch_01.ogg",
+    "switch_02.ogg"
+   ],
+   "under_db": -12
+  },
+  "coin": {
+   "files": [
+    "handleCoins.ogg"
+   ],
+   "under_db": -11
+  }
+ },
+ "dips": [
+  {
+   "from": "s:7-0.3",
+   "to": "s:8+0.8",
+   "gain_db": -7
+  },
+  {
+   "from": "s:40-0.3",
+   "to": "s:41",
+   "gain_db": -6
+  },
+  {
+   "from": "s:48-0.4",
+   "to": "s:50",
+   "gain_db": -6
+  },
+  {
+   "from": "s:61-0.3",
+   "to": "s:62",
+   "gain_db": -5
+  },
+  {
+   "from": "s:69-0.2",
+   "to": "s:70-0.3",
+   "gain_db": -4
+  }
+ ],
  "slots": [
   {
    "track": "Curious Pulse",
    "from": 0,
-   "to": "s:7-0.1",
-   "fade_in": 0.4,
-   "fade_out": 0.3,
-   "why": "two bills, up to the first reveal"
-  },
-  {
-   "track": "Curious Pulse",
-   "from": "s:8+0.3",
-   "to": "s:18+0.4",
-   "fade_in": 0.8,
-   "fade_out": 1.5,
-   "why": "capacity, the fire station",
-   "offset": 22
+   "to": "s:18+1.5",
+   "offset": 22,
+   "fade_in": 0.6,
+   "fade_out": 2,
+   "why": "two bills, capacity, the fire station"
   },
   {
    "track": "Clockwork Mechanism",
-   "from": "s:18-0.3",
-   "to": "s:32+0.3",
-   "fade_in": 1.2,
-   "fade_out": 1.5,
+   "from": "s:18-0.5",
+   "to": "s:32+1.5",
+   "offset": 0,
+   "fade_in": 2,
+   "fade_out": 2,
    "why": "where it hides on a bill"
   },
   {
    "track": "Tolerance",
    "from": "s:32-0.5",
-   "to": "s:40-0.1",
-   "fade_in": 1.2,
-   "fade_out": 0.3,
+   "to": "s:46+1.5",
+   "offset": 20,
+   "fade_in": 2,
+   "fade_out": 2,
    "why": "somebody big moves in; the auction"
   },
   {
-   "track": "Tolerance",
-   "from": "s:41",
-   "to": "s:45-0.1",
-   "fade_in": 0.8,
-   "fade_out": 0.25,
-   "why": "five times as much",
-   "offset": 60
-  },
-  {
    "track": "Curious Pulse",
-   "from": "s:46",
-   "to": "s:49-0.1",
-   "fade_in": 1,
-   "fade_out": 0.3,
-   "why": "the watchdog's sum",
-   "offset": 70
-  },
-  {
-   "track": "Curious Pulse",
-   "from": "s:50",
-   "to": "s:57+0.3",
-   "fade_in": 1,
-   "fade_out": 1.5,
-   "why": "whose bill it is; the newest price",
-   "offset": 96
+   "from": "s:46-0.5",
+   "to": "s:57+1.5",
+   "offset": 70,
+   "fade_in": 2,
+   "fade_out": 2,
+   "why": "the watchdog's sum, whose bill it is"
   },
   {
    "track": "Tolerance",
-   "from": "s:57",
-   "to": "s:61-0.15",
-   "fade_in": 1,
-   "fade_out": 0.25,
-   "why": "the forecast",
-   "offset": 100
-  },
-  {
-   "track": "Tolerance",
-   "from": "s:62",
-   "to": "s:70+0.3",
-   "fade_in": 1.2,
-   "fade_out": 1.5,
-   "why": "both sides of the forecast, low and neutral",
-   "offset": 118,
-   "gain_db": -3
+   "from": "s:57-0.5",
+   "to": "s:70+1.5",
+   "offset": 100,
+   "fade_in": 2,
+   "fade_out": 2,
+   "why": "the forecast, both sides"
   },
   {
    "track": "The Answer",
-   "from": "s:70-0.3",
-   "to": "s:76+0.3",
-   "fade_in": 1.5,
-   "fade_out": 1.5,
-   "why": "the data centers' answer",
-   "gain_db": -1
+   "from": "s:70-0.5",
+   "to": "s:76+1.5",
+   "offset": 20,
+   "fade_in": 2,
+   "fade_out": 2,
+   "why": "the data centers' answer"
   },
   {
    "track": "Clockwork Mechanism",
-   "from": "s:76",
-   "to": "s:83+0.2",
-   "fade_in": 1.2,
-   "fade_out": 1.5,
-   "why": "where the money goes",
-   "offset": 60
+   "from": "s:76-0.5",
+   "to": "s:83+1.5",
+   "offset": 60,
+   "fade_in": 2,
+   "fade_out": 2,
+   "why": "where the money goes"
   },
   {
    "track": "Tolerance",
-   "from": "s:83-0.2",
-   "to": "s:92+0.3",
-   "fade_in": 1.2,
-   "fade_out": 1.5,
-   "why": "Arizona, both sides",
+   "from": "s:83-0.5",
+   "to": "s:92+1.5",
    "offset": 24,
-   "gain_db": -2
+   "fade_in": 2,
+   "fade_out": 2,
+   "why": "Arizona, both sides"
   },
   {
    "track": "The Answer",
-   "from": "s:92",
-   "to": "s:100+0.3",
-   "fade_in": 1.5,
-   "fade_out": 1.5,
-   "why": "the first rules",
+   "from": "s:92-0.5",
+   "to": "s:100+1.5",
    "offset": 64,
+   "fade_in": 2,
+   "fade_out": 2,
+   "why": "the first rules"
+  },
+  {
+   "track": "Clockwork Mechanism",
+   "from": "s:100-0.5",
+   "to": "s:107+1.5",
+   "offset": 20,
+   "fade_in": 2,
+   "fade_out": 2,
+   "why": "what to do with your bill"
+  },
+  {
+   "track": "Curious Pulse",
+   "from": "s:107-0.5",
+   "to": "s:112+1.5",
+   "offset": 120,
+   "fade_in": 2,
+   "fade_out": 2,
+   "why": "back to the two bills"
+  },
+  {
+   "track": "The Answer",
+   "from": "s:112-0.5",
+   "to": "s:116+1",
+   "offset": 110,
+   "fade_in": 2,
+   "fade_out": 2,
+   "why": "the last question",
    "gain_db": -1.5
   },
   {
-   "track": "Clockwork Mechanism",
-   "from": "s:100-0.2",
-   "to": "s:107+0.3",
-   "fade_in": 1.2,
-   "fade_out": 1.5,
-   "why": "what to do with your bill",
-   "offset": 20
-  },
-  {
-   "track": "Curious Pulse",
-   "from": "s:107",
-   "to": "s:112+0.2",
-   "fade_in": 1.2,
-   "fade_out": 1.5,
-   "why": "back to the two bills",
-   "offset": 120
-  },
-  {
-   "track": "The Answer",
-   "from": "s:112-0.2",
-   "to": "s:116-0.1",
-   "fade_in": 1.5,
-   "fade_out": 1.2,
-   "why": "the last question",
-   "offset": 110,
-   "gain_db": -2.5
-  },
-  {
    "track": "Landing",
-   "from": "s:116",
+   "from": "s:116-0.5",
    "to": "end+10.6",
-   "fade_in": 1,
+   "offset": 0,
+   "fade_in": 2,
    "fade_out": 3,
    "why": "next film and the mark"
-  }
- ],
- "rooms": [
-  {
-   "what": "room",
-   "from": 0,
-   "to": "end+10.6",
-   "gain_db": -34
   }
  ]
 }

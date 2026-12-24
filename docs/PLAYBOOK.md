@@ -271,8 +271,12 @@ never queue it twice. This channel's route is in the worker's private list (adde
 `~/.studio_worker/routes.tsv`; a restart does not refresh it from Drive, only the installer does. "REJECTED: unknown repo" means the phone's copy lacks the line.
 
 ## 12. Sound
-- −14 LUFS, −1 dBTP in the final file, measured. Music at least 14 dB under the voice; effects never cover a word.
+- −14 LUFS, −1 dBTP in the final file, measured. Music about 20 dB under the voice in speech and in the pauses alike; effects 7–13 dB under it.
 - The channel's sounds are small and real: paper, a printer, a stamp, a pen, coins sparingly. No whoosh on every cut.
+- **No room tone and no big duck** (24 DEC 2026). The owner heard "some noise": a made-up room rumble, and music that jumped 11 dB in every pause, left the
+  pauses only 6 dB under the voice. Now one quiet bed runs without a stop: 6.5 dB of duck, slow ramps, pauses under 1.3 s stay ducked, tracks cross over 2 s,
+  and it leans back (`dips`) for a reveal. The library's tracks arrive clipped: `music_filter` repairs them and clears the voice's range. Measure the pauses, not only the total.
+- **Effects are real recordings** (`assets/sfx/`, CC0), set by measure under the voice. The synthesized ones are shaped static and sound like it.
 - `scripts/score_mix.py` mixes; give it the same `--tail-frames` as the render, or the picture is cut to the sound.
 
 ### 12.1 Music
@@ -340,6 +344,9 @@ and any overrule with its reason; otherwise CONFIRMED / PARTLY / NOT CONFIRMED. 
 Keep `GEMINI.md` and its Drive copy in step.
 **Gemini opens Drive files under 10 MB only** (23 DEC 2026: it couldn't open a 262 MB cut, and a round was lost). Send a cut as pieces of about 75 s,
 720p30 at about 720 kb/s, split where the film cuts, with each piece's start time; audio as MP3.
+
+**The blind review** (`blind-review`, owner 24 DEC 2026): after the cut audit, a fresh Gemini gets only the film and what it wants to say: no brief, rules, earlier
+notes or list of fixes. Four viewers, then the ear alone, the eye alone, then the filmmaker with a free hand. A checklist finds errors; this finds what it feels like.
 
 ## 15. Tools
 `claims_check.py` facts and fairness · `spoken_english_check.py` script · `eleven_tts.py`, `vo_review.py`, `vo_timing.py`, `vo_sync.py`
