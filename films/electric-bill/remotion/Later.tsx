@@ -380,7 +380,7 @@ const WASHINGTON = {from: L0, to: cues.within('new federal law', L0, L1).start -
 export const Rules: React.FC = () => (
 	<AbsoluteFill style={{backgroundColor: colors.bg}}>
 		<Sequence durationInFrames={L0 - B1}><Arizona /></Sequence>
-		<Sequence from={PHOENIX.from - B1} durationInFrames={PHOENIX.to - PHOENIX.from}><MapPhoenix length={PHOENIX.to - PHOENIX.from} say={{at: PHOENIX.pct - PHOENIX.from, text: 'First estimate: 10% to 11%', size: 76, now: {at: PHOENIX.pct - PHOENIX.from + 46, text: 'Now: about 9.65%, the utility says'}}} /></Sequence>
+		<Sequence from={PHOENIX.from - B1} durationInFrames={PHOENIX.to - PHOENIX.from}><MapPhoenix length={PHOENIX.to - PHOENIX.from} say={{at: PHOENIX.pct - PHOENIX.from, text: 'First estimate: 10% to 11%', size: 76, now: {at: PHOENIX.pct - PHOENIX.from + 68, text: 'Now: about 9.65%, the utility says'}}} /></Sequence>
 		<Sequence from={BESIDE.from - B1} durationInFrames={BESIDE.to - BESIDE.from}><MapBesideHomes length={BESIDE.to - BESIDE.from} say={{at: BESIDE.says - BESIDE.from, text: 'Utility: they’ll pay what they cost', size: 76, color: colors.taker}} /></Sequence>
 		<Sequence from={L0 - B1} durationInFrames={L2 - L0}><Law /></Sequence>
 		<Sequence from={WASHINGTON.from - B1} durationInFrames={WASHINGTON.to - WASHINGTON.from}>
