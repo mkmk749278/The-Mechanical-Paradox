@@ -265,8 +265,8 @@ const M1 = start("And it's still happening");
 const M2 = start("And here's the part");
 export const WHO_FRAMES = M2 - P2;
 
-/** Twenty-nine blocks, a billion dollars each, in the town square. */
-const BLOCKS: ReadonlyArray<V3> = Array.from({length: 29}, (_, i) => [((i % 6) - 2.5) * 1.5, 0.45 + Math.floor(i / 12) * 0.92, 8.2 + (Math.floor(i / 6) % 2) * 1.5] as const);
+/** Twenty-nine blocks, a billion dollars each, one layer in the square: the station stays in sight behind them. */
+const BLOCKS: ReadonlyArray<V3> = Array.from({length: 29}, (_, i) => [((i % 10) - 4.5) * 1.4, 0.45, 6.7 + Math.floor(i / 10) * 1.45] as const);
 
 const Billions: React.FC = () => {
 	const f = useFilm(P2);
@@ -293,7 +293,7 @@ const Billions: React.FC = () => {
 					const s = physical(f, fps, sum - 50 + i * 2.4, {damping: 15});
 					return s > 0.01 ? (
 						<mesh key={i} position={[x, y + 7 * (1 - s), z]} castShadow receiveShadow>
-							<boxGeometry args={[1.32, 0.86, 1.32]} />
+							<boxGeometry args={[1.2, 0.86, 1.2]} />
 							<meshStandardMaterial color={colors.marker} emissive={colors.marker} emissiveIntensity={0.16} roughness={0.6} />
 						</mesh>
 					) : null;

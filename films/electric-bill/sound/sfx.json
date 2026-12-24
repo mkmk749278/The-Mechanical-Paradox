@@ -222,18 +222,6 @@
    "sfx": "relay_click",
    "gain_db": -13,
    "pan": 0
-  },
-  {
-   "at": 396.967,
-   "sfx": "typewriter",
-   "gain_db": -14,
-   "pan": 0
-  },
-  {
-   "at": 397.667,
-   "sfx": "stamp",
-   "gain_db": -12,
-   "pan": 0
   }
  ]
 }

@@ -59,7 +59,5 @@ export const filmCues = (): SfxCue[] => [
 		const s = sentence(opening);
 		return {frame: Math.max(0, cues.within(phrase, s.startFrame, s.endFrame).start - early), sfx, gainDb};
 	}),
-	// the mark at the end: the bill prints, then its line is drawn out
-	{frame: cues.total + 64, sfx: 'typewriter', gainDb: -14},
-	{frame: cues.total + 106, sfx: 'stamp', gainDb: -12},
+	// the mark at the end: the music closes it alone
 ];

@@ -22,7 +22,7 @@ export const GAP = 3.1;
 export const xOf = (i: number): number => (i - 4) * GAP;
 export const hOf = (i: number): number => (YEARS[i]?.price ?? 0) / 40;
 
-export const PylonRow: React.FC<{show: (i: number) => number; color?: (i: number) => string; /** 0-1: half of the rise from 2024 to 2025, shaded. */ half?: number; /** 0-1: the cap plate on a pylon's top. */ cap?: (i: number) => number}> = ({show, color = () => '#C9D8D0', half = 0, cap = () => 0}) => (
+export const PylonRow: React.FC<{show: (i: number) => number; color?: (i: number) => string; /** 0-1: half of the rise from 2024 to 2025, shaded. */ half?: number; /** 0-1: the other half, outlined in grey. */ rest?: number; /** 0-1: the cap plate on a pylon's top. */ cap?: (i: number) => number}> = ({show, color = () => '#C9D8D0', half = 0, rest = 0, cap = () => 0}) => (
 	<>
 		{YEARS.map(({y}, i) => {
 			const h = hOf(i) * show(i);
@@ -44,9 +44,15 @@ export const PylonRow: React.FC<{show: (i: number) => number; color?: (i: number
 					{half > 0.01 && i === 4 ? (
 						<>
 							<mesh position={[xOf(i), hOf(3) + ((hOf(i) - hOf(3)) * half) / 4, 0]}>
-								<boxGeometry args={[1.7, ((hOf(i) - hOf(3)) * half) / 2, 1.7]} />
+								<boxGeometry args={[1.7, ((hOf(i) - hOf(3)) * half) / 2, 0.04]} />
 								<meshBasicMaterial color={colors.taker} transparent opacity={0.5} />
 							</mesh>
+							{rest > 0.01 ? (
+								<mesh position={[xOf(i), hOf(3) + (hOf(i) - hOf(3)) * (0.5 + rest / 4), 0]}>
+									<boxGeometry args={[1.7, ((hOf(i) - hOf(3)) * rest) / 2, 0.04]} />
+									<meshBasicMaterial color="#C9D8D0" transparent opacity={0.22} />
+								</mesh>
+							) : null}
 							<mesh position={[xOf(3.5), hOf(3), 0]}>
 								<boxGeometry args={[GAP + 1.8, 0.05, 0.05]} />
 								<meshBasicMaterial color="#FFFFFF" transparent opacity={half} />

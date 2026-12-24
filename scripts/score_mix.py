@@ -461,12 +461,13 @@ def main() -> None:
         place(bed, synth(r["what"], 7, t1 - t0), t0, db(r["gain_db"] + 20))
     bed *= duck[:, None]
     if score.get("dips"):  # the music leans back for a reveal; it never stops
-        dip = np.zeros(n)
+        dip = np.zeros(n)  # each dip eases down, holds and eases back up (`ramp_s`, default 0.8)
+        at = np.arange(n) / SR
         for d in score["dips"]:
-            dip[int(A(d["from"]) * SR): int(A(d["to"]) * SR)] = d["gain_db"]
-        k = int(0.8 * SR)
-        c = np.cumsum(np.pad(dip, (k // 2, k - k // 2), mode="edge"), dtype=np.float64)
-        bed *= (10 ** (((c[k:k + n] - c[:n]) / k) / 20))[:, None].astype(np.float32)
+            r = float(d.get("ramp_s", 0.8))
+            shape = np.interp(at, [A(d["from"]) - r, A(d["from"]), A(d["to"]), A(d["to"]) + r], [0, 1, 1, 0])
+            dip += d["gain_db"] * (0.5 - 0.5 * np.cos(np.pi * shape))
+        bed *= (10 ** (dip / 20))[:, None].astype(np.float32)
 
     # ---- SFX
     sfx = np.zeros((n, 2), np.float32)

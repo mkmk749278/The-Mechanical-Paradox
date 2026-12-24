@@ -72,7 +72,7 @@ const Field: React.FC = () => {
 			<Label x={100} y={968} size={40} color={colors.text} opacity={on(f, four + 14) * off(f, pjm - 20)}>10,782 MW, July 2026: the market monitor&rsquo;s count</Label>
 			<Label x={960} y={400} size={330} font="display" weight={900} align="center" color={colors.marker} opacity={0.9 * on(f, nobody) * off(f, pjm - 20)}>?</Label>
 			<Label x={96} y={776} size={56} weight={700} color={colors.taker} opacity={on(f, pjm)}>Grid operator: demand is showing up</Label>
-			<Label x={96} y={856} size={56} weight={700} color={colors.marker} opacity={on(f, dog)}>Watchdog: too high, run it again</Label>
+			<Label x={96} y={856} size={56} weight={700} color={colors.marker} opacity={on(f, dog)}>Market watchdog: too high, run it again</Label>
 			<Label x={96} y={936} size={56} weight={700} color={colors.text} opacity={on(f, ruling)}>Docket EL27-21: no ruling yet</Label>
 		</>
 	);
@@ -84,7 +84,7 @@ const MonitorPage: React.FC = () => (
 	<PageShot
 		dir="electric-bill"
 		page={{file: 'page_monitor.jpg', w: 1828, h: 2365}}
-		stops={[{at: 0, x: 700, y: 1560, zoom: 1.5}]}
+		stops={[{at: 0, x: 752, y: 1580, zoom: 1.64}]}
 		says={[{at: 8, over: 30, boxes: [[1125, 1466, 122, 46]]}, {at: 50, over: 30, boxes: [[288, 1605, 122, 46]]}]}
 		length={PROOF}
 		source="Market monitor, docket EL27-21, 17 DEC 2026, page 7"
@@ -140,7 +140,7 @@ const Shared: React.FC = () => {
 				{posts.slice(1).map((x, i) => <Wire key={x} a={[posts[i] ?? 0, 3.9, 0]} b={[x, 3.9, 0]} lit={tween(f, wires - 20 + i * 8, wires + 12 + i * 8, 0, 1)} />)}
 				{[-9, -4.5, 0, 4.5].map((x) => <House key={x} p={[x, 0, 3.6]} />)}
 				<DataCenter p={[8.5, 0, -5.2]} size={[9, 3.4, 5]} rise={arrive} built={arrive > 0 ? 1 : 0} />
-				{arrive > 0.9 ? <Wire a={[6, 3.9, 0]} b={[8.5, 3.4, -2.7]} lit={1} color={colors.taker} sag={0.2} /> : null}
+				{arrive > 0.9 ? <Wire a={[6, 3.9, 0]} b={[7.2, 3.1, -2.66]} lit={1} color={colors.taker} sag={0.1} /> : null}
 			</Stage>
 			<Tag x={96} y={64}>ILLUSTRATION</Tag>
 			<Label x={96} y={850} size={64} font="display" weight={900} color={colors.taker} opacity={on(f, smaller) * off(f, study - 20)}>One more to split the cost with</Label>
@@ -165,7 +165,7 @@ const Half: React.FC = () => {
 	return (
 		<>
 			<Stage {...cam} fog={[45, 120]}>
-				<PylonRow show={(i) => (i === 3 || i === 4 ? 1 : 0)} color={(i) => (i === 4 ? '#FF8A80' : '#C9D8D0')} half={tween(f, half - 10, half + 26, 0, 1, ease.arrive)} />
+				<PylonRow show={(i) => (i === 3 || i === 4 ? 1 : 0)} color={(i) => (i === 4 ? '#FF8A80' : '#C9D8D0')} half={tween(f, half - 10, half + 26, 0, 1, ease.arrive)} rest={tween(f, other - 6, other + 26, 0, 1, ease.arrive)} />
 			</Stage>
 			<PylonLabels cam={cam} size={72} o={(i) => (i === 3 || i === 4 ? 1 : 0)} />
 			<Label x={low.x + 30} y={low.y - 40} size={60} font="display" weight={900} color={colors.taker} opacity={on(f, half + 8)}>About half of the jump:</Label>
@@ -249,8 +249,13 @@ export const Money: React.FC = () => {
 					const t = ((f - A2) / 150 + i / 26) % 1;
 					const [x, z] = cell((i * 37) % (COLS * ROWS));
 					const y = 1.3 + 6 * Math.sin(Math.PI * Math.min(1, t * 1.02)) * (1 - t * 0.2);
+					// no coin comes near the lens, and none falls once the one new station is named
+					const at3 = [x * t + (i - 13) * 0.6 * (1 - t), y, z * t + 16 * (1 - t)] as const;
+					const far = Math.hypot(at3[0] - cam.from[0], at3[1] - cam.from[1], at3[2] - cam.from[2]);
+					const s = Math.min(1, Math.max(0, (far - 9) / 5)) * (1 - near);
+					if (s < 0.02) return null;
 					return (
-						<mesh key={i} position={[x * t + (i - 13) * 0.6 * (1 - t), y, z * t + 16 * (1 - t)]} rotation={[Math.PI / 2, 0, f * 0.05 + i]}>
+						<mesh key={i} scale={s} position={[...at3]} rotation={[Math.PI / 2, 0, f * 0.05 + i]}>
 							<cylinderGeometry args={[0.32, 0.32, 0.08, 24]} />
 							<meshStandardMaterial color={colors.marker} emissive={colors.marker} emissiveIntensity={0.3} metalness={0.3} roughness={0.4} />
 						</mesh>
