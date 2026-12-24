@@ -74,9 +74,9 @@ const Elsewhere: React.FC = () => {
 	const gb = at('Great Britain');
 	const cap = at('price cap');
 	const go = tween(f, W2, georgia + 40, 0, 1, ease.camera);
-	const over = tween(f, gb - 60, gb + 20, 0, 1, ease.camera);
+	const over = tween(f, gb - 50, gb + 14, 0, 1, ease.camera);
 	const d = tween(f, W2, W3, 0, 1, ease.drift);
-	const bx = 24; // far east of the country, clear of it
+	const bx = 15.5; // east of the country, clear of it
 	const cam: Cam = {
 		from: [(GX - 1.6) * go + (bx - GX) * over - 1 + 1.6 * d, 13 - 6.2 * go - 0.6 * over, 9 + 0.2 * go - 1.5 * over],
 		to: [(GX - 1.6) * go + (bx - GX) * over, 0.2, GY * go * (1 - over)],

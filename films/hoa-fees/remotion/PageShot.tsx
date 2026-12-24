@@ -36,7 +36,7 @@ export const PageShot: React.FC<{page: Page; stops: Stop[]; says: Say[]; length:
 	return (
 		<Table light={{x: 0.5, y: 0.42}}>
 			<div style={{position: 'absolute', inset: 0, perspective: 1600}}>
-				<div style={{position: 'absolute', left: 960, top: 420, width: 0, height: 0, transform: `rotateX(${8 - 4 * drift}deg) rotateZ(${-1.2 + 0.9 * drift}deg) scale(${at.zoom * (1 + Math.min(0.14, 0.00019 * f))})`}}>
+				<div style={{position: 'absolute', left: 960, top: 420, width: 0, height: 0, transform: `rotateX(${8 - 4 * drift}deg) rotateZ(${-1.2 + 0.9 * drift}deg) scale(${at.zoom * (1 + Math.min(0.2, 0.00019 * f))})`}}>
 					<div style={{position: 'absolute', left: -at.x, top: -at.y, width: page.w, height: page.h, background: '#FFFFFF', boxShadow: '0 60px 110px rgba(0,0,0,0.55)', outline: '60px solid #FFFFFF'}}>
 						<Img src={staticFile(`films/${dir}/${page.file}`)} style={{width: page.w, height: page.h}} />
 						{says.flatMap(({at: a, over = 40, boxes, quiet}) => {

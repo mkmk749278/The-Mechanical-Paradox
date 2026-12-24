@@ -37,7 +37,7 @@ export const Opening: React.FC = () => {
 	const from = [
 		-2.0 + 2.0 * tween(f, first, second, 0, 1) + 0.9 * k + 0.7 * drift,
 		0.35 - 0.1 * k,
-		9.8 + 4.9 * tween(f, second - 60, second + 20, 0, 1) - 8.6 * k + 1.1 * pull + 0.9 * tween(f, second + 20, main - 30, 0, 1, ease.drift),
+		9.8 + 4.9 * tween(f, second - 60, second + 20, 0, 1) - 8.6 * k - 0.75 * tween(f, cap, where, 0, 1, ease.drift) + 1.1 * pull + 0.9 * tween(f, second + 20, main - 30, 0, 1, ease.drift),
 	] as const;
 	const to = [-2.35 + 2.35 * tween(f, first, second, 0, 1) + 1.1 * k, -0.45 * tween(f, second - 60, second + 20, 0, 1) + 0.95 * k, 0] as const;
 	if (!ready) return null;
