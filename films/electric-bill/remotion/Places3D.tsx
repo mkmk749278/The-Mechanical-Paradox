@@ -1,7 +1,7 @@
 import React from 'react';
 import {RealMap} from './RealMap';
 
-// The film's real places in 3D. Photo dates: Ashburn 10 AUG 2025, Middlesex County 9 AUG 2023, Phoenix area 17 SEP 2023.
+// The film's real places in 3D. Photo dates: Ashburn 10 AUG 2025, Middlesex County 9 AUG 2023, homes near Phoenix 17 SEP 2023.
 
 export const MapAshburn: React.FC<{length?: number}> = ({length = 240}) => (
 	<RealMap file="map_ash" metres={1200} length={length} place="Ashburn, Virginia" note="Data centers among other buildings, AUG 2025"
@@ -13,10 +13,10 @@ export const MapJersey: React.FC<{length?: number}> = ({length = 240}) => (
 		flight={{from: [[90, 400, 420], [80, 10, 190]], to: [[210, 340, 390], [170, 10, 190]]}} />
 );
 
-/** The same data centers from the other side, lower: the demand that is already there. */
-export const MapAshburnLow: React.FC<{length?: number}> = ({length = 300}) => (
-	<RealMap file="map_ash" metres={1200} length={length} place="Ashburn, Virginia" note="Data centers among other buildings, AUG 2025"
-		flight={{from: [[-430, 210, 330], [-60, 10, 40]], to: [[-300, 170, 390], [40, 10, 40]]}} />
+/** Photo 16 JUN 2023, heights 2020. */
+export const MapBesideHomes: React.FC<{length?: number; say?: {at: number; text: string; size?: number; color?: string}}> = ({length = 270, say}) => (
+	<RealMap file="map_phx" metres={900} length={length} place="A data center beside homes, Phoenix" note="JUN 2023" say={say}
+		flight={{from: [[-200, 270, 400], [20, 10, 40]], to: [[-20, 220, 340], [70, 10, 0]]}} />
 );
 
 export const MapPhoenix: React.FC<{length?: number; say?: {at: number; text: string}}> = ({length = 240, say}) => (

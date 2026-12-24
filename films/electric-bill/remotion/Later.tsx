@@ -11,7 +11,7 @@ import {useFontsReady} from '../../hoa-fees/remotion/Paper3D';
 import {HangingBill} from './Bills3D';
 import {cues} from './cues';
 import {centreOf, States} from './Map3D';
-import {MapAshburnLow, MapPhoenix} from './Places3D';
+import {MapBesideHomes, MapPhoenix} from './Places3D';
 import {Photo} from './Photo';
 import {type Cam, project} from './project';
 import {PylonLabels, PylonRow, xOf} from './PylonRow';
@@ -30,7 +30,7 @@ const F0 = start("And here's the part");
 const F1 = start('Will it all get built');
 const F2 = start('Now, the data centers have an answer');
 export const FORECAST_FRAMES = F2 - F0;
-const PROOF = 150;
+const PROOF = 214;
 
 const Field: React.FC = () => {
 	const f = useFilm(F0);
@@ -48,7 +48,7 @@ const Field: React.FC = () => {
 	const ruling = at('no ruling');
 	const d = tween(f, F0, F2, 0, 1, ease.drift);
 	const down = tween(f, lots, four, 0, 1, ease.camera);
-	const cam: Cam = {from: [-12 + 17 * d, 9 + 5 * down, 24 + 3 * down], to: [0, -0.6 * down, -1.4 + 2 * down], fov: 38};
+	const cam: Cam = {from: [-12 + 17 * d, 9 + 5 * down, 24 + 3 * down - 5 * tween(f, pjm, F2, 0, 1, ease.drift)], to: [0, -0.6 * down, -1.4 + 2 * down], fov: 38};
 	const without = tween(f, again, again + 50, 0, 1, ease.camera) * (1 - tween(f, no, no + 20, 0, 1));
 	return (
 		<>
@@ -71,14 +71,15 @@ const Field: React.FC = () => {
 			<Label x={96} y={836} size={110} font="display" weight={900} color={colors.marker} opacity={on(f, four) * off(f, pjm - 20)}>4 in 10 already there</Label>
 			<Label x={100} y={968} size={40} color={colors.text} opacity={on(f, four + 14) * off(f, pjm - 20)}>10,782 MW, July 2026: the market monitor&rsquo;s count</Label>
 			<Label x={960} y={400} size={330} font="display" weight={900} align="center" color={colors.marker} opacity={0.9 * on(f, nobody) * off(f, pjm - 20)}>?</Label>
-			<Label x={96} y={850} size={48} weight={700} color={colors.taker} opacity={on(f, pjm)}>Grid operator: demand is showing up</Label>
-			<Label x={96} y={920} size={48} weight={700} color={colors.marker} opacity={on(f, dog)}>Watchdog: too high, run it again</Label>
-			<Label x={1824} y={850} size={40} align="right" color={colors.text} opacity={on(f, ruling)}>Docket EL27-21: no ruling yet</Label>
+			<Label x={96} y={776} size={56} weight={700} color={colors.taker} opacity={on(f, pjm)}>Grid operator: demand is showing up</Label>
+			<Label x={96} y={856} size={56} weight={700} color={colors.marker} opacity={on(f, dog)}>Watchdog: too high, run it again</Label>
+			<Label x={96} y={936} size={56} weight={700} color={colors.text} opacity={on(f, ruling)}>Docket EL27-21: no ruling yet</Label>
 		</>
 	);
 };
 
 const SHOWING = {from: start('The grid operator says it checks') - 4, to: start('The watchdog says the forecast') - 6};
+const PLANNED = {from: cues.within('without the data centers still', F1, F2).start - 6, to: start('The grid operator says no') - 6};
 const MonitorPage: React.FC = () => (
 	<PageShot
 		dir="electric-bill"
@@ -100,7 +101,12 @@ export const Forecast: React.FC = () => {
 			<Sequence from={proof} durationInFrames={Math.min(PROOF, F1 - F0 - proof)}>
 				<MonitorPage />
 			</Sequence>
-			<Sequence from={SHOWING.from - F0} durationInFrames={SHOWING.to - SHOWING.from}><MapAshburnLow length={SHOWING.to - SHOWING.from} /></Sequence>
+			<Sequence from={SHOWING.from - F0} durationInFrames={SHOWING.to - SHOWING.from}>
+				<Photo file="map_henrico.jpg" w={4000} h={4000} from={{x: 0.5, y: 0.6, zoom: 1.05}} to={{x: 0.46, y: 0.42, zoom: 1.3}} length={SHOWING.to - SHOWING.from} place="Henrico County, Virginia" note="A data center campus still being built, JUN 2025" credit="USDA aerial photo" />
+			</Sequence>
+			<Sequence from={PLANNED.from - F0} durationInFrames={PLANNED.to - PLANNED.from}>
+				<Photo file="map_mecklenburg.jpg" w={3600} h={3600} from={{x: 0.5, y: 0.5, zoom: 1.02}} to={{x: 0.5, y: 0.56, zoom: 1.3}} length={PLANNED.to - PLANNED.from} place="Mecklenburg County, Virginia" note="A data center being built, JUN 2025" credit="USDA aerial photo" />
+			</Sequence>
 		</AbsoluteFill>
 	);
 };
@@ -220,6 +226,7 @@ const Fleet: React.FC<{lamps: number; fresh: number}> = ({lamps, fresh}) => {
 	);
 };
 
+const OLD = {from: start('Some of that keeps old plants') - 4, to: start('But in that newest auction') - 6};
 export const Money: React.FC = () => {
 	const f = useFilm(A2);
 	const at = span(A2, B1);
@@ -258,6 +265,7 @@ export const Money: React.FC = () => {
 			<Label x={100} y={940} size={40} color={colors.text} opacity={on(f, less + 12) * off(f, twice - 30)}>1,028 of 131,466 MW bought in the newest auction</Label>
 			<Label x={96} y={850} size={60} font="display" weight={900} color={colors.text} opacity={on(f, twice) * off(f, mostly - 10)}>Demand: twice as fast as building</Label>
 			<Label x={100} y={934} size={40} color={colors.sub} opacity={on(f, twice + 10) * off(f, mostly - 10)}>the grid operator</Label>
+			<Sequence from={OLD.from - A2} durationInFrames={OLD.to - OLD.from}><Photo file="map_conemaugh.jpg" w={2800} h={2800} from={{x: 0.52, y: 0.52, zoom: 1.02}} to={{x: 0.56, y: 0.4, zoom: 1.22}} length={OLD.to - OLD.from} place="Conemaugh coal plant, Pennsylvania" note="Once set to close in 2028. Photo OCT 2022" credit="USDA aerial photo" /></Sequence>
 		</AbsoluteFill>
 	);
 };
@@ -283,7 +291,7 @@ const Arizona: React.FC = () => {
 	const rise = tween(f, az - 6, az + 30, 0, 1, ease.arrive);
 	const go = tween(f, B1, az + 50, 0, 1, ease.camera);
 	const d = tween(f, B1, L0, 0, 1, ease.drift);
-	const cam: Cam = {from: [(AX + 1.9) * go + 1.2 - 2 * d, 13 - 6.2 * go - 0.7 * d, 9.5 - 0.6 * go + AY * go], to: [(AX + 1.9) * go, 0.3, AY * go], fov: 38};
+	const cam: Cam = {from: [(AX + 1.9) * go + 1.2 - 3.4 * d, 13 - 6.2 * go - 1.5 * d, 9.5 - 0.6 * go + AY * go], to: [(AX + 1.9) * go, 0.3, AY * go], fov: 38};
 	const p = project(cam, [AX, 0.9, AY + 0.55]);
 	return (
 		<>
@@ -304,9 +312,9 @@ const Arizona: React.FC = () => {
 			<Label x={p.x} y={p.y - 30} size={52} font="display" weight={900} align="center" color={colors.ink} opacity={rise}>Arizona</Label>
 			<Label x={1824} y={64} size={84} font="display" weight={900} align="right" color={colors.text} opacity={on(f, three)}>3 yes, 2 no</Label>
 			<Label x={1824} y={170} size={54} weight={700} align="right" color={colors.marker} opacity={on(f, pct)}>Homes: up 10% to 11%, expected</Label>
-			<Label x={1824} y={246} size={40} align="right" color={colors.text} opacity={on(f, reopen)}>22 DEC: asked to reopen it</Label>
-			<Label x={96} y={856} size={46} weight={700} color={colors.taker} opacity={on(f, utility)}>Utility: they&rsquo;ll pay what they cost</Label>
-			<Label x={96} y={926} size={46} weight={700} color={colors.marker} opacity={on(f, group)}>Conservation group: homes still pay part</Label>
+			<Label x={1824} y={250} size={52} weight={700} align="right" color={colors.text} opacity={on(f, reopen)}>22 DEC: asked to reopen it</Label>
+			<Label x={96} y={836} size={56} weight={700} color={colors.taker} opacity={on(f, utility)}>Utility: they&rsquo;ll pay what they cost</Label>
+			<Label x={96} y={918} size={56} weight={700} color={colors.marker} opacity={on(f, group)}>Conservation group: homes still pay part</Label>
 		</>
 	);
 };
@@ -337,7 +345,7 @@ const Covered: React.FC = () => {
 	const deals = at('already approved');
 	const nothing = at('found nothing');
 	const d = tween(f, L2, Y0, 0, 1, ease.drift);
-	const cam: Cam = {from: [-3 + 5 * d, 13.6 - d, 12.2], to: [1.1, 0, 2.4], fov: 38};
+	const cam: Cam = {from: [-3 + 6 * d, 13.6 - 2.2 * d, 12.2 - 0.6 * d], to: [1.1, 0, 2.4], fov: 38};
 	return (
 		<>
 			<Stage {...cam}>
@@ -362,11 +370,13 @@ const Covered: React.FC = () => {
 };
 
 const PHOENIX = {from: start('For homes, it was expected') - 4, to: start('Days later, one of the yes') - 6, pct: cues.within('ten and eleven', B1, L0).start};
+const BESIDE = {from: start('But the argument was the same') - 4, to: start('A conservation group says') - 6, says: start('The utility says')};
 const WASHINGTON = {from: L0, to: cues.within('new federal law', L0, L1).start - 10};
 export const Rules: React.FC = () => (
 	<AbsoluteFill style={{backgroundColor: colors.bg}}>
 		<Sequence durationInFrames={L0 - B1}><Arizona /></Sequence>
 		<Sequence from={PHOENIX.from - B1} durationInFrames={PHOENIX.to - PHOENIX.from}><MapPhoenix length={PHOENIX.to - PHOENIX.from} say={{at: PHOENIX.pct - PHOENIX.from, text: 'Homes: up 10% to 11%, expected'}} /></Sequence>
+		<Sequence from={BESIDE.from - B1} durationInFrames={BESIDE.to - BESIDE.from}><MapBesideHomes length={BESIDE.to - BESIDE.from} say={{at: BESIDE.says - BESIDE.from, text: 'Utility: they’ll pay what they cost', size: 76, color: colors.taker}} /></Sequence>
 		<Sequence from={L0 - B1} durationInFrames={L2 - L0}><Law /></Sequence>
 		<Sequence from={WASHINGTON.from - B1} durationInFrames={WASHINGTON.to - WASHINGTON.from}>
 			<Photo file="ph_capitol_loc.jpg" w={3358} h={2720} from={{x: 0.5, y: 0.72, zoom: 1.02}} to={{x: 0.5, y: 0.42, zoom: 1.14}} length={WASHINGTON.to - WASHINGTON.from} place="U.S. Capitol" note="DEC 2008" credit="Carol M. Highsmith, Library of Congress" />
@@ -396,7 +406,7 @@ const Compare: React.FC = () => {
 	if (!ready) return null;
 	return (
 		<>
-			<Stage from={[-2 + 3 * d - 2.4 * aside, 0.3, 11.6 - 1.1 * d + 2.6 * aside]} to={[-2.4 * aside + 2.4 * (1 - second), 0.1, 0]} fov={38} ground={false}>
+			<Stage from={[-2 + 3 * d - 2.4 * aside, 0.3, 11.6 - 1.7 * d + 2.6 * aside]} to={[-2.4 * aside + 2.4 * (1 - second), 0.1, 0]} fov={38} ground={false}>
 				<HangingBill p={[-2.4 - 8 * (1 - second), 3, 0]} turn={0.1} swing={0.03 * Math.sin(f * 0.021)} look={{total: '$100', month: 'Same month, last year', supply: 0, torn: 0, ask: 0, kwh: '500 kWh', rate: '20¢', rateLit: on(f, last + 10), kwhLit: on(f, same)}} />
 				<HangingBill p={[2.4, 3, 0]} turn={-0.1} swing={0.03 * Math.sin(f * 0.019 + 1)} look={{total: '$115', month: 'This month', supply: 0, torn: 0, ask: 0, kwh: '500 kWh', rate: '23¢', rateLit: on(f, find), kwhLit: on(f, same), rateUp: on(f, up)}} />
 				<pointLight position={[0, 5, 6]} intensity={60} distance={24} color="#FFE8BF" />
@@ -424,7 +434,7 @@ const Jersey: React.FC = () => {
 	const wide = tween(f, less - 80, less - 10, 0, 1, ease.camera);
 	return (
 		<>
-			<Stage from={[-2.5 + 4 * d, 0.2, 13.4 + 1.4 * wide]} to={[-2.3 * (1 - wide), -0.75, 0]} fov={38} ground={false}>
+			<Stage from={[-2.5 + 4 * d, 0.2, 13.4 + 1.4 * wide - 0.9 * tween(f, less + 20, C0, 0, 1, ease.drift)]} to={[-2.3 * (1 - wide), -0.75, 0]} fov={38} ground={false}>
 				<HangingBill p={[-4.7, 3, 0]} turn={0.16} swing={0.03 * Math.sin(f * 0.02)} look={{total: '$156', month: 'Before June 1, 2025', ...flat}} />
 				<HangingBill p={[0, 3, 0]} swing={0.03 * Math.sin(f * 0.02 + 1)} look={{total: '$183', month: 'From June 1, 2025', ...flat}} />
 				<HangingBill p={[4.7, 3 + 9 * (1 - third), 0]} turn={-0.16} swing={0.03 * Math.sin(f * 0.02 + 2)} look={{total: '$180', month: 'From June 1, 2026', ...flat}} />
@@ -458,11 +468,14 @@ const Town2: React.FC = () => {
 	const d = tween(f, C0, R0, 0, 1, ease.drift);
 	const reveal = tween(f, who - 60, who + 30, 0, 1, ease.camera);
 	return (
+		<>
 		<Stage from={[8 - 13 * d, 5.4 + 5 * reveal, 17 + 7 * reveal]} to={[0, 1, -4 * reveal]} fov={38} day={day} fog={[40, 110]}>
 			<Station p={[0, 0, 0]} day={day} lamp={0.25 + 0.75 * on(f, might)} />
 			<Town day={day} lit={(i) => on(f, used - 30 + i * 3)} />
 			{([[-9, -14], [0.5, -15.5], [10, -14]] as const).map(([x, z]) => <DataCenter key={x} p={[x, 0, z]} size={[8, 3.6, 5]} day={day} />)}
 		</Stage>
+		<Tag x={96} y={64}>ILLUSTRATION</Tag>
+		</>
 	);
 };
 const Roof: React.FC = () => {
@@ -481,6 +494,7 @@ const Roof: React.FC = () => {
 			<div style={{opacity: on(f, photo - 30)}}>
 				<div style={box('left', 'top')} /><div style={box('right', 'top')} /><div style={box('left', 'bottom')} /><div style={box('right', 'bottom')} />
 			</div>
+			<Tag x={96} y={64}>ILLUSTRATION</Tag>
 			<AbsoluteFill style={{backgroundColor: '#FFFFFF', opacity: flash}} />
 		</>
 	);

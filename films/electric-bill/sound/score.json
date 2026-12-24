@@ -117,7 +117,8 @@
    "fade_in": 1.5,
    "fade_out": 1.5,
    "why": "the first rules",
-   "offset": 64
+   "offset": 64,
+   "gain_db": -1.5
   },
   {
    "track": "Clockwork Mechanism",
@@ -144,7 +145,8 @@
    "fade_in": 1.5,
    "fade_out": 1.2,
    "why": "the last question",
-   "offset": 110
+   "offset": 110,
+   "gain_db": -2.5
   },
   {
    "track": "Landing",

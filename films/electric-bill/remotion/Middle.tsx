@@ -38,10 +38,13 @@ const SupplyLine: React.FC = () => {
 	const d = tween(f, W0, W1, 0, 1, ease.drift);
 	if (!ready) return null;
 	return (
+		<>
 		<Stage from={[-1.6 + 1.2 * d, 0.2, 9.6 - 3.3 * k - 0.7 * d]} to={[-0.75 * k, 0.75 * k - 0.1, 0]} fov={36} ground={false}>
 			<HangingBill p={[0, 3, 0]} turn={-0.16 + 0.24 * d} swing={0.05 * Math.sin(f * 0.02)} look={{total: '$183', month: 'Your bill', supply: tween(f, look + 20, look + 50, 0, 1, ease.draw), torn: 0, ask: 0, inside: tween(f, inside, inside + 24, 0, 1)}} />
 			<pointLight position={[0, 5, 6]} intensity={60} distance={24} color="#FFE8BF" />
 		</Stage>
+		<Tag x={96} y={64}>EXAMPLE BILL</Tag>
+		</>
 	);
 };
 
@@ -78,7 +81,7 @@ const Elsewhere: React.FC = () => {
 	const d = tween(f, W2, W3, 0, 1, ease.drift);
 	const bx = 15.5; // east of the country, clear of it
 	const cam: Cam = {
-		from: [(GX - 1.6) * go + (bx - GX) * over - 1 + 1.6 * d, 13 - 6.2 * go - 0.6 * over, 9 + 0.2 * go - 1.5 * over],
+		from: [(GX - 1.6) * go + (bx - GX) * over - 1 + 1.6 * d, 13 - 6.2 * go - 0.6 * over, 9 + 0.2 * go - 1.5 * over - 1.1 * tween(f, georgia + 30, gb - 60, 0, 1, ease.drift)],
 		to: [(GX - 1.6) * go + (bx - GX) * over, 0.2, GY * go * (1 - over)],
 		fov: 38,
 	};
@@ -99,7 +102,7 @@ const Elsewhere: React.FC = () => {
 	);
 };
 
-const VOGTLE = {from: start('In Georgia, the last big share') + 10, turn: cues.within('two new nuclear', W2, W3).start - 6, to: cues.within('nine dollars', W2, W3).start - 24};
+const VOGTLE = {from: start('In Georgia, the last big share') + 10, turn: cues.within('two new nuclear', W2, W3).start - 6, to: cues.within('nine dollars', W2, W3).start - 6};
 export const Where: React.FC = () => (
 	<AbsoluteFill style={{backgroundColor: colors.bg}}>
 		<Sequence durationInFrames={W1 - W0}><SupplyLine /></Sequence>
