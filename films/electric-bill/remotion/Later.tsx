@@ -316,7 +316,7 @@ const Arizona: React.FC = () => {
 			</Stage>
 			<Label x={p.x} y={p.y - 30} size={52} font="display" weight={900} align="center" color={colors.ink} opacity={rise}>Arizona</Label>
 			<Label x={1824} y={64} size={84} font="display" weight={900} align="right" color={colors.text} opacity={on(f, three)}>3 yes, 2 no</Label>
-			<Label x={1824} y={170} size={54} weight={700} align="right" color={colors.marker} opacity={on(f, pct)}>Homes: up 10% to 11%, expected</Label>
+			<Label x={1824} y={170} size={54} weight={700} align="right" color={colors.marker} opacity={on(f, pct)}>Homes: about 9.65% now, says the utility</Label>
 			<Label x={1824} y={250} size={52} weight={700} align="right" color={colors.text} opacity={on(f, reopen)}>22 DEC: asked to reopen it</Label>
 			<Label x={96} y={836} size={56} weight={700} color={colors.taker} opacity={on(f, utility)}>Utility: they&rsquo;ll pay what they cost</Label>
 			<Label x={96} y={918} size={56} weight={700} color={colors.marker} opacity={on(f, group)}>Conservation group: homes still pay part</Label>
@@ -380,7 +380,7 @@ const WASHINGTON = {from: L0, to: cues.within('new federal law', L0, L1).start -
 export const Rules: React.FC = () => (
 	<AbsoluteFill style={{backgroundColor: colors.bg}}>
 		<Sequence durationInFrames={L0 - B1}><Arizona /></Sequence>
-		<Sequence from={PHOENIX.from - B1} durationInFrames={PHOENIX.to - PHOENIX.from}><MapPhoenix length={PHOENIX.to - PHOENIX.from} say={{at: PHOENIX.pct - PHOENIX.from, text: 'Homes: up 10% to 11%, expected'}} /></Sequence>
+		<Sequence from={PHOENIX.from - B1} durationInFrames={PHOENIX.to - PHOENIX.from}><MapPhoenix length={PHOENIX.to - PHOENIX.from} say={{at: PHOENIX.pct - PHOENIX.from, text: 'First estimate: 10% to 11%', size: 76, now: {at: PHOENIX.pct - PHOENIX.from + 46, text: 'Now: about 9.65%, the utility says'}}} /></Sequence>
 		<Sequence from={BESIDE.from - B1} durationInFrames={BESIDE.to - BESIDE.from}><MapBesideHomes length={BESIDE.to - BESIDE.from} say={{at: BESIDE.says - BESIDE.from, text: 'Utility: they’ll pay what they cost', size: 76, color: colors.taker}} /></Sequence>
 		<Sequence from={L0 - B1} durationInFrames={L2 - L0}><Law /></Sequence>
 		<Sequence from={WASHINGTON.from - B1} durationInFrames={WASHINGTON.to - WASHINGTON.from}>

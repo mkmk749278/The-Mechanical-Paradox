@@ -41,6 +41,10 @@ on:
         description: "shard length in s (30 for review cuts; 5 for the 4K master, dealt round-robin over the runners)"
         default: "30"
 
+      only:
+        description: "render only the shards starting at these frames (comma list) and don't join: to patch a finished film"
+        default: ""
+
 permissions:
   contents: read
   actions: read
@@ -65,6 +69,7 @@ jobs:
           TAIL: ${{ inputs.tail_frames }}
           FRAMES: ${{ inputs.frames }}
           SECONDS_PER: ${{ inputs.seconds }}
+          ONLY: ${{ inputs.only }}
         run: |
           python3 - <<'EOF' >> "$GITHUB_OUTPUT"
           import json, os
@@ -72,6 +77,10 @@ jobs:
           total = int(os.environ.get("FRAMES") or 0) or t["durationInFrames"] + int(os.environ.get("TAIL") or 0)
           per = int(float(os.environ["SECONDS_PER"]) * t["fps"])
           starts = list(range(0, total, per))
+          only = [int(x) for x in os.environ.get("ONLY", "").split(",") if x]
+          if set(only) - set(starts):
+              raise SystemExit(f"not shard starts: {sorted(set(only) - set(starts))}")
+          starts = only or starts
           n = int(os.environ["RUNNERS"])
           if not 1 <= n <= 18:
               raise SystemExit("runners must be 1 to 18")
@@ -124,7 +133,7 @@ jobs:
 
   join:
     needs: render
-    if: always() && (needs.render.result == 'success' || inputs.join_from != '')
+    if: always() && inputs.only == '' && (needs.render.result == 'success' || inputs.join_from != '')
     runs-on: ubuntu-24.04
     timeout-minutes: 120
     env:

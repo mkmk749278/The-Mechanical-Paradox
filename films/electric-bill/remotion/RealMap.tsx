@@ -86,7 +86,7 @@ const Eye: React.FC<{at: Point; aim: Point}> = ({at, aim}) => {
 
 const lerp = (a: Point, b: Point, t: number): Point => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t];
 
-export const RealMap: React.FC<{file: string; metres: number; flight: Flight; length: number; place: string; note: string; /** A figure over the picture, on its frame. */ say?: {at: number; text: string; size?: number; color?: string}}> = ({file, metres, flight, length, place, note, say}) => {
+export const RealMap: React.FC<{file: string; metres: number; flight: Flight; length: number; place: string; note: string; /** A figure over the picture, on its frame. */ say?: {at: number; text: string; size?: number; color?: string; /** A newer figure that takes the first one's place. */ now?: {at: number; text: string}}}> = ({file, metres, flight, length, place, note, say}) => {
 	const f = useCurrentFrame();
 	const [handle] = useState(() => delayRender(`map ${file}`, {timeoutInMilliseconds: 120000}));
 	const [land, setLand] = useState<{geometry: THREE.BufferGeometry; map: THREE.Texture} | null>(null);
@@ -116,7 +116,8 @@ export const RealMap: React.FC<{file: string; metres: number; flight: Flight; le
 				</ThreeCanvas>
 			) : null}
 			<AbsoluteFill style={{background: `linear-gradient(0deg, ${colors.bg} ${say ? 20 : 4}%, transparent ${say ? 64 : 34}%)`}} />
-			{say ? <Label x={96} y={750} size={say.size ?? 92} font="display" weight={900} color={say.color ?? colors.marker} opacity={on(f, say.at)}>{say.text}</Label> : null}
+			{say ? <Label x={96} y={750} size={say.size ?? 92} font="display" weight={900} color={say.color ?? colors.marker} opacity={on(f, say.at) * (say.now ? 1 - on(f, say.now.at) : 1)}>{say.text}</Label> : null}
+			{say?.now ? <Label x={96} y={750} size={say.size ?? 92} font="display" weight={900} color={say.color ?? colors.marker} opacity={on(f, say.now.at)}>{say.now.text}</Label> : null}
 			<Label x={96} y={890} size={60} font="display" weight={900} color={colors.text} opacity={on(f, 4)}>{place}</Label>
 			<Label x={98} y={972} size={38} color={colors.text} opacity={on(f, 10)}>{note}</Label>
 			<Label x={1824} y={984} size={28} align="right" color={colors.sub} spacing={0}>USDA aerial photo, USGS laser heights</Label>

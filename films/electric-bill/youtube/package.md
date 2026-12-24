@@ -54,6 +54,8 @@ Arizona, AZFamily: https://www.azfamily.com/2026/12/18/arizona-regulators-approv
 
 The $156 and $183 are the state's estimates for an average PSE&G home. The state did not say how many of the $27 come from capacity. The auction prices are for PSE&G's part of New Jersey. The $29 billion is the market monitor's estimate for the whole region, not for any one home. The fire station and the example bills are illustrations.
 
+The Arizona estimate of 10% to 11% was the first one, given after the vote. On 24 December 2026 the utility's page said about 9.65% for a typical home and 43.44% for extra-large users, including data centers: https://www.aps.com/en/Utility/Regulatory-and-Legal/Rate-case
+
 PHOTOS
 Aerial photos: USDA NAIP. Heights: USGS 3DEP. U.S. Capitol: Carol M. Highsmith, Library of Congress.
 Plant Vogtle, 2011: Charles C Watson Jr, and power lines, 2013: Famartin, both via Wikimedia Commons, CC BY-SA 3.0, cropped: https://creativecommons.org/licenses/by-sa/3.0/

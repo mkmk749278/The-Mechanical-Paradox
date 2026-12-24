@@ -19,7 +19,7 @@ export const MapBesideHomes: React.FC<{length?: number; say?: {at: number; text:
 		flight={{from: [[-200, 270, 400], [20, 10, 40]], to: [[-20, 220, 340], [70, 10, 0]]}} />
 );
 
-export const MapPhoenix: React.FC<{length?: number; say?: {at: number; text: string}}> = ({length = 240, say}) => (
+export const MapPhoenix: React.FC<{length?: number; say?: {at: number; text: string; size?: number; now?: {at: number; text: string}}}> = ({length = 240, say}) => (
 	<RealMap file="map_az" metres={900} length={length} place="Homes near Phoenix, Arizona" note="SEP 2023" say={say}
 		flight={{from: [[60, 330, 380], [30, 10, 90]], to: [[-90, 260, 300], [-60, 10, 20]]}} />
 );
