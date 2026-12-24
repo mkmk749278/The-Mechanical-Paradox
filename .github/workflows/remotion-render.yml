@@ -144,7 +144,7 @@ jobs:
         run: |
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL && df -h /
           # before checkout, so the retry is inline (scripts/apt_retry.sh does the same)
-          for i in 1 2 3 4; do timeout 240 sudo apt-get update -qq && timeout 600 sudo apt-get install -y -qq ffmpeg > /dev/null && break; [ "$i" = 4 ] && exit 1; sleep $((i * 15)); done
+          for i in 1 2 3 4; do sudo timeout -k 10 90 apt-get update -qq && sudo timeout -k 10 240 apt-get install -y -qq ffmpeg > /dev/null && break; [ "$i" = 4 ] && exit 1; sleep $((i * 15)); done
           ffmpeg -version | head -1
       - uses: actions/checkout@v4.2.2
       - uses: actions/setup-node@v4.1.0
