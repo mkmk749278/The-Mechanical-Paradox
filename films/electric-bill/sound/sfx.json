@@ -20,7 +20,7 @@
    "pan": 0
   },
   {
-   "at": 19.817,
+   "at": 19.833,
    "sfx": "counter_land",
    "gain_db": -11,
    "pan": 0
@@ -86,13 +86,13 @@
    "pan": 0
   },
   {
-   "at": 132.983,
+   "at": 133,
    "sfx": "stamp",
    "gain_db": -12,
    "pan": 0
   },
   {
-   "at": 153.3,
+   "at": 153.283,
    "sfx": "relay_click",
    "gain_db": -12,
    "pan": 0
@@ -128,109 +128,109 @@
    "pan": 0
   },
   {
-   "at": 218.75,
+   "at": 219.05,
    "sfx": "stamp",
    "gain_db": -14,
    "pan": 0
   },
   {
-   "at": 226.433,
+   "at": 226.733,
    "sfx": "pen_scratch",
    "gain_db": -16,
    "pan": 0
   },
   {
-   "at": 242.95,
+   "at": 243.25,
    "sfx": "counter_land",
    "gain_db": -13,
    "pan": 0
   },
   {
-   "at": 252.483,
+   "at": 252.783,
    "sfx": "coin",
    "gain_db": -20,
    "pan": 0
   },
   {
-   "at": 266.3,
+   "at": 266.6,
    "sfx": "relay_click",
    "gain_db": -13,
    "pan": 0
   },
   {
-   "at": 284.983,
+   "at": 285.283,
    "sfx": "stamp",
    "gain_db": -13,
    "pan": 0
   },
   {
-   "at": 318.083,
+   "at": 318.383,
    "sfx": "paper_turn",
    "gain_db": -14,
    "pan": 0
   },
   {
-   "at": 327.65,
+   "at": 327.95,
    "sfx": "pen_scratch",
    "gain_db": -16,
    "pan": 0
   },
   {
-   "at": 336.65,
+   "at": 336.95,
    "sfx": "paper_turn",
    "gain_db": -13,
    "pan": 0
   },
   {
-   "at": 340.183,
+   "at": 340.483,
    "sfx": "pen_scratch",
    "gain_db": -14,
    "pan": 0
   },
   {
-   "at": 343.083,
+   "at": 343.383,
    "sfx": "paper_turn",
    "gain_db": -15,
    "pan": 0
   },
   {
-   "at": 347,
+   "at": 347.3,
    "sfx": "relay_click",
    "gain_db": -14,
    "pan": 0
   },
   {
-   "at": 365.683,
+   "at": 365.983,
    "sfx": "typewriter",
    "gain_db": -15,
    "pan": 0
   },
   {
-   "at": 371.683,
+   "at": 371.983,
    "sfx": "counter_land",
    "gain_db": -13,
    "pan": 0
   },
   {
-   "at": 391.583,
+   "at": 391.883,
    "sfx": "typewriter",
    "gain_db": -14,
    "pan": 0
   },
   {
-   "at": 393.433,
+   "at": 393.733,
    "sfx": "relay_click",
    "gain_db": -13,
    "pan": 0
   },
   {
-   "at": 396.65,
+   "at": 396.967,
    "sfx": "typewriter",
    "gain_db": -14,
    "pan": 0
   },
   {
-   "at": 397.35,
+   "at": 397.667,
    "sfx": "stamp",
    "gain_db": -12,
    "pan": 0

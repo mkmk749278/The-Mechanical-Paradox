@@ -1,6 +1,10 @@
 {
- "note": "Silence added after each sentence, on top of the read's own pause (about 0.35 s). Longer where the picture has to land. The voice is never stretched.",
- "breath": {"s": 0.2, "q": 0.4, "p": 0.5},
+ "note": "Silence added after each sentence, on top of the read's own pause (about 0.35 s). Longer where the picture has to land. The voice is never stretched. \"Nobody knows.\" and the check of the rest: Gemini audio-pick, 24 DEC 2026.",
+ "breath": {
+  "s": 0.2,
+  "q": 0.4,
+  "p": 0.5
+ },
  "after": {
   "And a hundred and eighty-three.": 0.8,
   "And the main reason isn't on the bill.": 0.8,
@@ -27,6 +31,7 @@
   "and who are they for?": 0.9,
   "For the same electricity.": 0.9,
   "somebody might need.": 0.8,
-  "It's fair to ask who else.": 1.4
+  "It's fair to ask who else.": 1.4,
+  "Nobody knows.": 0.5
  }
 }
