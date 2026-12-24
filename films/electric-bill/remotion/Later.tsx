@@ -364,7 +364,7 @@ export const Rules: React.FC = () => (
 		<Sequence durationInFrames={L0 - B1}><Arizona /></Sequence>
 		<Sequence from={L0 - B1} durationInFrames={L2 - L0}><Law /></Sequence>
 		<Sequence from={WASHINGTON.from - B1} durationInFrames={WASHINGTON.to - WASHINGTON.from}>
-			<Photo file="ph_capitol.jpg" w={3840} h={2560} from={{x: 0.48, y: 0.62, zoom: 1.02}} to={{x: 0.48, y: 0.44, zoom: 1.16}} length={WASHINGTON.to - WASHINGTON.from} place="U.S. Capitol" credit="Mark Direen, Pexels (file photo)" />
+			<Photo file="ph_capitol_loc.jpg" w={3358} h={2720} from={{x: 0.5, y: 0.72, zoom: 1.02}} to={{x: 0.5, y: 0.42, zoom: 1.14}} length={WASHINGTON.to - WASHINGTON.from} place="U.S. Capitol" note="DEC 2008" credit="Carol M. Highsmith, Library of Congress" />
 		</Sequence>
 		<Sequence from={L2 - B1} durationInFrames={Y0 - L2}><Covered /></Sequence>
 	</AbsoluteFill>
