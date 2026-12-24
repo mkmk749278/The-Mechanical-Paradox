@@ -83,7 +83,8 @@ voice never is. Say "you" and "your bill". Short spoken sentences. State the wor
 - **Colour = meaning:** marker yellow is the line we are looking at now; red is money leaving you; green is money that
   stays or comes back; blue is whoever receives it. Tokens only from `config/brand.yaml`.
 - **The hero is the bill that itemises itself** (`Bill.tsx`). It appears in every film and never the same way twice.
-- **A film, not slides:** real footage, real documents and 3D objects carry it. No bullet lists, no text cards, no stock
+- **A clear explainer, not cinema and not slides** (owner, 24 DEC 2026). Shots in this order: the bill itself, the real thing or place, the real
+  record, one simple moving chart, and a 3D model only for an idea nothing real can show (PLAYBOOK §8.3). Never a toy town. No bullet lists, no text cards, no stock
   people in suits, no neon dashboards, no piles of generic cash.
 - **Phone first:** 36 px or more for anything the voice points to, 28 px for the rest, at 1080.
 - **Evidence is real:** a real document is shown as it is. A mock-up says `ILLUSTRATION`. Never an invented bill passed off

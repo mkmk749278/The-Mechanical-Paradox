@@ -190,6 +190,17 @@ In this order: **the real place** (the street, the office, the courthouse), **th
 budget page, pushed in on the one line that matters, off again within about 6 seconds), **the 3D object**, then charts. A chart
 is an object too: shares are cut from the bill itself or stacked as things, never a default pie.
 
+**We make clear explainers, not cinema** (owner, 24 DEC 2026: "we are not going to make films"). The viewer should think "that's my bill, that's a real place, now I get it".
+Choose each shot in this order, and take the next only when the one before can't show the idea:
+1. **The bill itself**, big, a line lighting, tearing or changing. It comes back every time the story returns to the viewer's money (about once a minute).
+2. **The real thing:** a photo, a clip or a place in 3D (§8.5). Everyday life too: a kitchen, a meter, a fire station at night. This was film 2's biggest gap.
+3. **The real record**, one line marked. 4. **One simple moving chart**, true to scale.
+5. **A 3D model, only for an idea nothing real can show.** Never a toy town, never grey boxes for buildings that exist. Real materials (brick, road, glass), soft
+shadows and warm light, in three.js; no Blender. A share is shown as small squares with one turning, not as rows of models.
+**Plan it in the beat sheet:** each beat names its rung above; at most a fifth of the running time on rung 5; the real photos and clips are found before any 3D is built.
+**Grade it:** every new kind of shot is set beside a real photo or the best rival's frame, scored for beauty as well as for faults, and redone until it wins. "Correct" is not "good".
+*Why:* a blind review of film 2 praised the real places, documents and typography and marked the model town down as toy-like; the owner saw the same.
+
 ### 8.4 Charts
 True to scale, zero-based bars, one message, place and year on screen. Counters land on the word, not before.
 
@@ -355,6 +366,14 @@ voice · `stills.mjs`, `render_shards.mjs`, `cut_check.py`, `glitch_scan.py`, `c
 YouTube · `upload_gdrive.sh`, `gdrive_pull.sh`, `termux_fetch_to_drive.sh` files · `radar.sh` leads · `gemini_handoff.sh`, `bridge_inbox.sh`, `studio_job.sh` Gemini and the phone · `brand/build_art.py` art.
 
 ## 16. Lessons (newest first)
+**24 DEC 2026, film 2**
+- *"Why is some noise there?"* Loudness passed; nobody had measured the pauses. **Rule:** §12, and Gemini hears every mix alone, without the picture.
+- *Scenes were clear and still looked like toys.* I moved on when a shot was correct. **Rule:** §8.3's order and grading, from film 3 on.
+- *Six lines read again, three won.* A new take isn't better because it's new. **Rule:** old and new go to Gemini shuffled, in place between their neighbours;
+  `vo_patch.py` puts in only the winners. One recording with all the lines in it works.
+- *A music track opened with 2 s of nothing* and left a hole at a cut. **Rule:** look at a track's first seconds before giving it an offset.
+- *A runner hung 40 minutes in the join.* The shards are kept: download them and join here with `render_shards.mjs --join-only`.
+
 **23 DEC 2026, first cuts of film 1**
 - *One bad frame in the 4K.* At one camera angle the renderer stretched a photo over its whole triangle for a frame; the brightness test barely saw
   it. **Rule:** `glitch_scan.py` on every master and Short; big textured planes are tiled. A single bad frame is patched (its shard only), not a new render.
