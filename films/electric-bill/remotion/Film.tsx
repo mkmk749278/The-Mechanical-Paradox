@@ -1,11 +1,11 @@
 import React from 'react';
-import {Sequence} from 'remotion';
+import {Audio, Sequence, staticFile} from 'remotion';
 import {FireStation, STATION_FRAMES} from './FireStation';
 import {Answer, ANSWER_FRAMES, Close, CLOSE_FRAMES, Forecast, FORECAST_FRAMES, Money, MONEY_FRAMES, Rules, RULES_FRAMES, YourBill, YOURS_FRAMES} from './Later';
 import {NEXT_DOOR_FRAMES, NextDoor, Price, PRICE_FRAMES, Where, WHERE_FRAMES, WHO_FRAMES, WhoMovedIn} from './Middle';
 import {Opening, OPENING_FRAMES} from './Opening';
 
-// The whole film, scene after scene. Each scene starts on the frame the one before it ends. The voice joins when it is recorded.
+// The whole film, scene after scene. Each scene starts on the frame the one before it ends.
 
 export const SCENES: ReadonlyArray<{name: string; frames: number; Scene: React.FC}> = [
 	{name: 'Opening', frames: OPENING_FRAMES, Scene: Opening},
@@ -30,5 +30,6 @@ export const Film: React.FC = () => (
 				<Scene />
 			</Sequence>
 		))}
+		<Audio src={staticFile('films/electric-bill/vo_full.wav')} />
 	</>
 );

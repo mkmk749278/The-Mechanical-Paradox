@@ -295,7 +295,7 @@ const Billions: React.FC = () => {
 			<Tag x={96} y={64}>ILLUSTRATION</Tag>
 			<Label x={1824} y={56} size={120} font="display" weight={900} align="right" color={colors.marker} opacity={on(f, sum)}>$29 billion</Label>
 			<Label x={1824} y={200} size={38} align="right" color={colors.text} opacity={on(f, estimate)}>over four auctions: the market monitor&rsquo;s estimate</Label>
-			<Label x={96} y={960} size={36} color={colors.text} opacity={on(f, sum + 20)}>1 block = $1 billion</Label>
+			<Label x={1824} y={236} align="right" size={36} color={colors.text} opacity={on(f, sum + 20)}>1 block = $1 billion</Label>
 		</>
 	);
 };

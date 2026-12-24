@@ -72,7 +72,7 @@ const Field: React.FC = () => {
 			<Label x={960} y={400} size={330} font="display" weight={900} align="center" color={colors.marker} opacity={0.9 * on(f, nobody) * off(f, pjm - 20)}>?</Label>
 			<Label x={96} y={850} size={48} weight={700} color={colors.taker} opacity={on(f, pjm)}>Grid operator: demand is showing up</Label>
 			<Label x={96} y={920} size={48} weight={700} color={colors.marker} opacity={on(f, dog)}>Watchdog: too high, run it again</Label>
-			<Label x={1824} y={920} size={40} align="right" color={colors.text} opacity={on(f, ruling)}>Docket EL27-21: no ruling yet</Label>
+			<Label x={1824} y={850} size={40} align="right" color={colors.text} opacity={on(f, ruling)}>Docket EL27-21: no ruling yet</Label>
 		</>
 	);
 };
@@ -348,7 +348,7 @@ const Covered: React.FC = () => {
 			{COVERED.map((c) => {
 				const [x, y] = centreOf(c);
 				const p = project(cam, [x + (c === 'New Jersey' ? 0.4 : 0), 0.8, y]);
-				return <Label key={c} x={p.x} y={p.y - 22} size={40} weight={700} align={c === 'New Jersey' ? 'left' : 'center'} color={c === 'New Jersey' ? colors.keep : colors.ink} opacity={on(f, at(c) + 6)}>{c}</Label>;
+				return <Label key={c} x={p.x} y={p.y - 18} size={32} weight={700} align={c === 'New Jersey' ? 'left' : 'center'} color={c === 'New Jersey' ? colors.keep : colors.ink} opacity={on(f, at(c) + 6)}>{c}</Label>;
 			})}
 			<Scrim />
 			<Label x={96} y={800} size={50} weight={700} color={colors.marker} opacity={on(f, onlyNew)}>Only new data centers</Label>
