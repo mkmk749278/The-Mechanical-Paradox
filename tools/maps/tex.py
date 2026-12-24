@@ -1,4 +1,4 @@
-"""The USDA NAIP aerial photo of the same patch (PLAYBOOK §8.4).
+"""The USDA NAIP aerial photo of the same patch (PLAYBOOK §8.5).
 Usage: tex.py OUT NAIP_ITEM_ID CENTRE_X CENTRE_Y HALF_SIZE_M PIXELS  → OUT_t.jpg. Needs numpy, rasterio, pillow."""
 import sys,json,urllib.request,rasterio,numpy as np
 from rasterio.windows import from_bounds

@@ -1,4 +1,4 @@
-"""Laser-scanned heights of one square patch, from the public USGS 3DEP store (PLAYBOOK §8.4).
+"""Laser-scanned heights of one square patch, from the public USGS 3DEP store (PLAYBOOK §8.5).
 Usage: dsm.py OUT DATASET EPSG:xxxxx CENTRE_X CENTRE_Y HALF_SIZE_M CELL_M [SPACING_M]  → OUT_z.npy (metres above the lowest ground)
 Needs numpy, scipy, laspy, lazrs, pyproj."""
 import sys,json,io,urllib.request,numpy as np,laspy
