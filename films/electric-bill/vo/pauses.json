@@ -1,0 +1,32 @@
+{
+ "note": "Silence added after each sentence, on top of the read's own pause (about 0.35 s). Longer where the picture has to land. The voice is never stretched.",
+ "breath": {"s": 0.2, "q": 0.4, "p": 0.5},
+ "after": {
+  "And a hundred and eighty-three.": 0.8,
+  "And the main reason isn't on the bill.": 0.8,
+  "It's called capacity.": 0.5,
+  "I'll wait.": 1.0,
+  "That's the fight behind those two bills.": 0.8,
+  "cost fifty-four dollars.": 0.5,
+  "A year later, two hundred and seventy.": 0.9,
+  "Five times as much.": 0.8,
+  "Who moved in?": 1.2,
+  "Data centers.": 0.9,
+  "was twenty-nine billion dollars.": 1.1,
+  "And here's the part I had to read twice.": 0.7,
+  "in July?": 0.8,
+  "About four parts in ten.": 1.0,
+  "there was no ruling.": 0.9,
+  "even the industry's own summary puts about half down to data centers.": 0.6,
+  "So where does the money go?": 0.6,
+  "less than one percent.": 0.5,
+  "for the fire stations we already had.": 1.0,
+  "So is anybody stopping it?": 0.7,
+  "sets its price.": 0.8,
+  "Not you.": 0.5,
+  "and who are they for?": 0.9,
+  "For the same electricity.": 0.9,
+  "somebody might need.": 0.8,
+  "It's fair to ask who else.": 1.4
+ }
+}

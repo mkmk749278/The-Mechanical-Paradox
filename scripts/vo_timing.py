@@ -250,7 +250,7 @@ def main() -> None:
         lines = [{"te": TAG.sub("", x).strip(), "en": ""} for x in sents]
         heard = take.with_suffix(".words.json")
         said = heard_times(sents, json.loads(heard.read_text()), s) if heard.exists() else None
-        long_gaps = [g for g in gaps if g[1] - g[0] >= 0.15]
+        long_gaps = [g for g in gaps if g[1] - g[0] >= 0.12]
         spans = anchored_spans(said, long_gaps, length) if said else align(length, long_gaps, lines, 0.35)
         # chapter of each sentence: walk the script's beats in order
         chaps = []
