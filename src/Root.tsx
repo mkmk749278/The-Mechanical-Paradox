@@ -1,3 +1,4 @@
+import {SHORT_FORECAST_FRAMES, SHORT_STATION_FRAMES, ShortForecast, ShortStation} from '../films/electric-bill/remotion/Shorts';
 import React from 'react';
 import {Composition, Folder, Still} from 'remotion';
 import {video} from '../lib/remotion/brand';
@@ -59,6 +60,8 @@ export const Root: React.FC = () => (
 			<Still id="BillThumbPylons" component={ThumbPylons} width={1920} height={1080} />
 			<Composition id="BillMapAshburn" component={MapAshburn} durationInFrames={240} fps={60} width={1920} height={1080} />
 			<Composition id="BillMapJersey" component={MapJersey} durationInFrames={240} fps={60} width={1920} height={1080} />
+			<Composition id="BillShortStation" component={ShortStation} durationInFrames={SHORT_STATION_FRAMES} fps={60} width={1080} height={1920} />
+			<Composition id="BillShortForecast" component={ShortForecast} durationInFrames={SHORT_FORECAST_FRAMES} fps={60} width={1080} height={1920} />
 			<Composition id="BillFilm" component={BillFilm} durationInFrames={BILL_FRAMES} {...size} />
 			{BILL_SCENES.map(({name, frames, Scene}) => (
 				<Composition key={name} id={`Bill${name}`} component={Scene} durationInFrames={frames} {...size} />

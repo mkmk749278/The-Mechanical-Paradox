@@ -26,10 +26,10 @@ const Aim: React.FC<{from: V3; to: V3; fov: number}> = ({from, to, fov}) => {
 	return null;
 };
 
-export const Stage: React.FC<{from: V3; to: V3; fov?: number; day?: number; fog?: readonly [number, number]; ground?: boolean; children: React.ReactNode}> = ({from, to, fov = 34, day = 0, fog = [30, 95], ground = true, children}) => {
+export const Stage: React.FC<{from: V3; to: V3; fov?: number; day?: number; fog?: readonly [number, number]; ground?: boolean; frame?: {w: number; h: number}; children: React.ReactNode}> = ({from, to, fov = 34, day = 0, fog = [30, 95], ground = true, frame = {w: 1920, h: 1080}, children}) => {
 	const sky = mix(NIGHT.sky, DAY.sky, day);
 	return (
-		<ThreeCanvas width={1920} height={1080} shadows camera={{fov, near: 0.1, far: 200, position: [...from]}} gl={{antialias: true, toneMapping: THREE.NoToneMapping}}>
+		<ThreeCanvas width={frame.w} height={frame.h} shadows camera={{fov, near: 0.1, far: 200, position: [...from]}} gl={{antialias: true, toneMapping: THREE.NoToneMapping}}>
 			<Aim from={from} to={to} fov={fov} />
 			<color attach="background" args={[sky]} />
 			<fog attach="fog" args={[sky, fog[0], fog[1]]} />

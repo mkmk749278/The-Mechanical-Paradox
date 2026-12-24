@@ -1,0 +1,45 @@
+{
+ "note": "Vertical Shorts cut from the film's voice. cuts = [first sentence id, last sentence id] in vo/timing.json; tail = frames of picture after the last word.",
+ "lead": 4,
+ "gap": 22,
+ "shorts": {
+  "BillShortStation": {
+   "file": "short1_fire_station",
+   "cuts": [
+    [
+     1,
+     3
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     12,
+     15
+    ]
+   ],
+   "tail": 170,
+   "track": "Curious Pulse",
+   "offset": 60,
+   "sfx": 0
+  },
+  "BillShortForecast": {
+   "file": "short2_forecast",
+   "cuts": [
+    [
+     36,
+     36
+    ],
+    [
+     58,
+     64
+    ]
+   ],
+   "tail": 170,
+   "track": "Clockwork Mechanism",
+   "offset": 40,
+   "sfx": 0
+  }
+ }
+}
