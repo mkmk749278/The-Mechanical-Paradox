@@ -193,6 +193,13 @@ is an object too: shares are cut from the bill itself or stacked as things, neve
 ### 8.4 Charts
 True to scale, zero-based bars, one message, place and year on screen. Counters land on the word, not before.
 
+### 8.4 Real places in 3D (owner, 24 DEC 2026)
+`RealMap.tsx` lays a government aerial photo (USDA NAIP, 30 cm) over laser-scanned heights (USGS 3DEP): a real fly-over, public domain, any US place.
+`tools/maps/dsm.py` and `tex.py` fetch the patch; heights go in as a PNG (metres × 100 in red and green). Check the scan's date against the photo's:
+a new building looks flat, a crane becomes a spike, and an unfinished plant has the wrong shape (Vogtle: use the photo from above instead). Older, thinner scans make houses
+lumpy, so look down steeply. Put the place, the photo's month and the source on screen; never a private home as the subject. About 2.7 s a frame at 720p.
+Google Earth clips are allowed in monetised YouTube films with its attribution left on, but need a desktop browser and a login.
+
 ## 9. Facts and fairness
 
 ### 9.1 `claims.csv`

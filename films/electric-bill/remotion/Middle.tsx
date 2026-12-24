@@ -10,6 +10,7 @@ import {HangingBill} from './Bills3D';
 import {cues} from './cues';
 import {AUCTION, Britain, centreOf, States} from './Map3D';
 import {Photo} from './Photo';
+import {MapAshburn} from './Places3D';
 import {type Cam, project} from './project';
 import {hOf, PylonLabels, PylonRow, xOf} from './PylonRow';
 import {DataCenter, mix, Stage, Station, Town, type V3} from './Set3D';
@@ -98,14 +99,17 @@ const Elsewhere: React.FC = () => {
 	);
 };
 
-const VOGTLE = {from: start('In Georgia, the last big share') + 20, to: cues.within('nine dollars', W2, W3).start - 24};
+const VOGTLE = {from: start('In Georgia, the last big share') + 10, turn: cues.within('two new nuclear', W2, W3).start - 6, to: cues.within('nine dollars', W2, W3).start - 24};
 export const Where: React.FC = () => (
 	<AbsoluteFill style={{backgroundColor: colors.bg}}>
 		<Sequence durationInFrames={W1 - W0}><SupplyLine /></Sequence>
 		<Sequence from={W1 - W0} durationInFrames={W2 - W1}><Guide /></Sequence>
 		<Sequence from={W2 - W0} durationInFrames={W3 - W2}><Elsewhere /></Sequence>
-		<Sequence from={VOGTLE.from - W0} durationInFrames={VOGTLE.to - VOGTLE.from}>
-			<Photo file="ph_vogtle.jpg" w={3148} h={2350} from={{x: 0.6, y: 0.4, zoom: 1.02}} to={{x: 0.3, y: 0.58, zoom: 1.3}} length={VOGTLE.to - VOGTLE.from} place="Plant Vogtle, Georgia" note="The new reactors’ site being cleared, OCT 2011" credit="Charles C Watson Jr, CC BY-SA 3.0" />
+		<Sequence from={VOGTLE.from - W0} durationInFrames={VOGTLE.turn - VOGTLE.from}>
+			<Photo file="ph_vogtle.jpg" w={3148} h={2350} from={{x: 0.55, y: 0.42, zoom: 1.04}} to={{x: 0.34, y: 0.56, zoom: 1.28}} length={VOGTLE.turn - VOGTLE.from} place="Plant Vogtle, Georgia" note="The new reactors’ site being cleared, OCT 2011" credit="Charles C Watson Jr, CC BY-SA 3.0" />
+		</Sequence>
+		<Sequence from={VOGTLE.turn - W0} durationInFrames={VOGTLE.to - VOGTLE.turn}>
+			<Photo file="map_vogtle.jpg" w={4000} h={4000} from={{x: 0.48, y: 0.52, zoom: 1.02}} to={{x: 0.43, y: 0.48, zoom: 1.5}} length={VOGTLE.to - VOGTLE.turn} place="Plant Vogtle, Georgia" note="The same site from above, SEP 2025" credit="USDA aerial photo" />
 		</Sequence>
 	</AbsoluteFill>
 );
@@ -327,7 +331,7 @@ export const WhoMovedIn: React.FC = () => (
 	<AbsoluteFill style={{backgroundColor: colors.bg}}>
 		<Sequence durationInFrames={M1 - P2}><Billions /></Sequence>
 		<Sequence from={ASHBURN.from - P2} durationInFrames={ASHBURN.to - ASHBURN.from}>
-			<Photo file="ph_ashburn.jpg" w={1920} h={1225} from={{x: 0.36, y: 0.72, zoom: 1.12}} to={{x: 0.44, y: 0.56, zoom: 1.34}} length={ASHBURN.to - ASHBURN.from} place="Ashburn, Virginia" note="Data centers among other buildings, NOV 2025" credit="Theodore Christopher, CC0" />
+			<MapAshburn length={ASHBURN.to - ASHBURN.from} />
 		</Sequence>
 		<Sequence from={M1 - P2} durationInFrames={M2 - M1}><Cap /></Sequence>
 	</AbsoluteFill>

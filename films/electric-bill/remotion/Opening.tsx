@@ -1,11 +1,12 @@
 import React from 'react';
-import {AbsoluteFill, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Sequence, useCurrentFrame, useVideoConfig} from 'remotion';
 import {colors} from '../../../lib/remotion/brand';
 import {Label, on, Tag} from '../../../lib/remotion/kit';
 import {ease, physical, shudder, tween} from '../../../lib/remotion/motion';
 import {useFontsReady} from '../../hoa-fees/remotion/Paper3D';
 import {HangingBill} from './Bills3D';
 import {cues} from './cues';
+import {MapJersey} from './Places3D';
 import {Stage} from './Set3D';
 
 // 0:00 to about 0:32: the two bills, the $27, the line that doesn't say why. Claims: E01, E02.
@@ -27,6 +28,7 @@ export const Opening: React.FC = () => {
 	const cap = at("It's called capacity");
 	const didnt = at("It didn't say");
 	const where = at('wherever you live');
+	const homes = {from: at('for an average home') - 6, to: more - 14};
 	const drop = physical(f, fps, second - 46, {damping: 13, stiffness: 120});
 	const intoSupply = tween(f, main - 30, cap + 10, 0, 1, ease.camera);
 	const drift = tween(f, 0, OPENING_FRAMES, 0, 1, ease.drift);
@@ -57,6 +59,7 @@ export const Opening: React.FC = () => {
 			<Label x={110} y={420} size={124} font="display" weight={900} color={colors.marker} opacity={on(f, cap + 12, 12)}>Capacity</Label>
 			<Label x={114} y={580} size={44} color={colors.text} opacity={on(f, at('biggest push'))}>&ldquo;the main driver&rdquo;</Label>
 			<Label x={114} y={644} size={34} color={colors.sub} opacity={on(f, at('biggest push'))}>the state board&rsquo;s president</Label>
+			<Sequence from={homes.from} durationInFrames={homes.to - homes.from}><MapJersey length={homes.to - homes.from} /></Sequence>
 		</AbsoluteFill>
 	);
 };
