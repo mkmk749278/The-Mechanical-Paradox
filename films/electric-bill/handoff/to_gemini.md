@@ -1,34 +1,22 @@
 ---
 repo: The-Mechanical-Paradox
 slug: electric-bill
-task_type: audio-pick
-blind: yes
-created_ist: 2026-12-24 14:21 IST
+task_type: fresh-facts
+created_ist: 2026-12-24 15:43 IST
 return_path: electric-bill/handoff/from_gemini.md
 ---
 
-# Request for Gemini: audio-pick, electric-bill
+# Request for Gemini: fresh-facts, electric-bill
 
-**You lead this one, by ear.** Six lines from a film about electric bills, for viewers in the US first, then the UK, Canada, Australia and Europe. Each
-line comes twice, X and Y: the same voice, two readings, with the sentences around it so you hear it in place. The order is shuffled, and nobody will tell
-you which is which. Listen to each pair more than once, on its own, before you write anything. Give a pick for every line.
-
-| Files | The line to judge | What the moment is |
-|---|---|---|
-| line1_X, line1_Y | "Nobody left a light on." | dry humour, after two bills $27 apart |
-| line2_X, line2_Y | "A year later, two hundred and seventy. Five times as much." | the surprise |
-| line3_X, line3_Y | "It's as high as the rules allow, for the fourth time in a row." | hard to believe |
-| line4_X, line4_Y | "As we finished this, there was no ruling." | quiet, left open |
-| line5_X, line5_Y | "But in that newest auction, brand new plants were less than one percent." | the film's biggest fact |
-| line6_X, line6_Y | "If you used the same, and that number went up, the price changed. Not you." | warm, reassuring |
-
-For each line:
-1. **Pick X or Y**, how sure you are (out of 10), and what you felt with each. "No real difference" is a fair answer.
-2. Which one sounds like a person telling a friend, and which like someone reading?
-3. **Does it belong?** Any change of tone, loudness, room, speed or energy against the sentences before and after it, or a click or cut at the joins.
-Say the file and the second.
-4. Is every word right and clear?
-Then one table: line, pick, sureness, joins clean (yes or no). Last, any line where neither is good enough, and how you would say it.
+The film is finished and waits for release. Attached: `claims.csv` (every fact and its source), `vo.txt` (the narration), `package.md` (title and description).
+Check these first, each with a link and a date, from the primary record where there is one:
+1. FERC docket EL27-21: any ruling or order yet? The film says "As we finished this, there was no ruling."
+2. Arizona, APS: has the commission acted on the 22 DEC 2026 request to reopen the rate case? What is the final rise for homes?
+3. Any correction or new reading of the 22 DEC 2026 PJM auction result ($337.83, at the cap, under 1% new).
+4. H.R. 2347, section 229: signed on 3 DEC 2026 as we say? Any challenge or guidance since?
+5. Any link in the description that is dead.
+Then all other lines:
+What changed in the last 30 days (rulings, settlements, new laws, statements)? Is every "now" and "still" true today? Link and date.
 
 ## How to answer (every task)
 Save the answer as `from_gemini.md`, or a Google Doc named `from_gemini`, at the `return_path` above. Start with:
@@ -36,7 +24,7 @@ Save the answer as `from_gemini.md`, or a Google Doc named `from_gemini`, at the
 ---
 repo: The-Mechanical-Paradox
 slug: electric-bill
-task_type: audio-pick
+task_type: fresh-facts
 completed_ist: YYYY-MM-DD HH:MM IST
 verdict: APPROVED | FIXES_REQUIRED | DO_NOT_PROCEED | QUESTION | PROPOSAL
 ---
