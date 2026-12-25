@@ -109,6 +109,9 @@ voice never is. Say "you" and "your bill". Short spoken sentences. State the wor
 - One session does the work; a fresh no-repo session only for independent reviews, archived after.
 - **Google Drive:** the channel's folder (id `1F4h9HudKHZEAfRNo8bg1S1yMKSaEWqP3`), one folder per film, channel art in
   `_Channel/`. Scripts use the id, so the folder's name does not matter. Write in no other project's folder.
+- **One Google sign-in on the phone (owner, 26 DEC 2026: "permanent, seamless").** Every phone job and script uses the rclone remote `creator` with this project's
+  folder id (`creator,root_folder_id=<id>:`). **Never ask the owner to run `rclone config reconnect` or `create`,** and never give a script its own remote. If a job
+  says Drive did not answer, read `Studio-Queue/worker/status.txt` first: the worker keeps the job and sends it again when Drive is back.
 - **Opportunity Radar:** `scripts/radar.sh pull` at the start of a session. Leads, not facts.
 - **This repo is public.** Never the owner's name, email or other projects here, on air or in descriptions.
 - YouTube: `scripts/yt_channel.py`, `yt_upload.py`, `yt_demand.py`, this channel's token only. The API can't change the
