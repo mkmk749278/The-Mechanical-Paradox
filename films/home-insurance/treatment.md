@@ -15,12 +15,12 @@
 | Why they look | Hail, storm field, roofer on a ladder; one bar, 46 in 100 | 2, 4 | H10 H11 |
 | Trees | Chainsaw; two photo borders, before and after; $3,000 | 2, 1 | H12 |
 | Flower beds | Real mulched bed at eye level, then pushed far away until it is a brown blot marked "yard waste" | 2, 3 | H13 |
-| Stains | The Connecticut notice, its one line marked; streaked roof | 3, 2 | H14 |
+| Stains | The Connecticut notice, its one line marked; streaked roof; the insurers' reply small beside it | 3, 2 | H14 H26 |
 | Barely the house | The Austin aerial, zoomed until it blurs (NAIP, 60 cm: said on screen, not the insurers' own picture) | 2 | H15 H16 |
-| How many | A street of a hundred homes from above; one to three go dark; then twice as many | 4 | H17 |
+| How many | A hundred homes from above; one goes dark, then two | 4 | H17 |
 | The lender | Mailbox, flag up; a 45-day strip on a calendar; the $156 bill returns | 2, 1 | H18 H19 |
 | **The answer** | The bill, the photo with "poor", then the photo is lifted: it was the wrong sheet. Silence | 1 | H03 H04 |
-| Can you ask? | Galveston, the ask repeated; the reply | 2 | H20 |
+| Can you ask? | Galveston, the ask repeated; the reply; then "agreed to renew"; the trade group's own line | 2, 3 | H20 H26 |
 | Georgia | The act's own pages, lines marked one at a time; the "satellite" line gets its own beat | 3 | H21 H22 |
 | Others | A map: Georgia and Indiana solid, the rest outlined as guidance | 4 | H23 H24 |
 | What to do | A phone photographs a roof; three questions written on the letter | 2, 1 | H25 |
