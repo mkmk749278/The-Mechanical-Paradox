@@ -11,7 +11,8 @@ one static gain to −14 LUFS, a −1 dBTP limiter, measured twice (PLAYBOOK §1
 
 Anchors: a number (film seconds), 'end', 's:<id>' (sentence start), 'e:<id>' (sentence end), 'w:<id>:<word>' (start
 of that word in that sentence), each optionally '+N' or '-N' seconds.
-SFX are synthesized here (deterministic, seeded): no third-party library is licensed yet.
+SFX: real CC0 recordings from assets/sfx where score.json's sfx_files names them; otherwise synthesized here (noise-based: they sound
+like static, owner 24 DEC 2026).
 """
 import argparse
 import csv
@@ -357,6 +358,26 @@ def place(bus: np.ndarray, x: np.ndarray, t: float, gain: float, pan: float = 0.
         bus[i:j] += x[: j - i] * gain
 
 
+def ffilter(x: np.ndarray, chain: str) -> np.ndarray:
+    """A stereo signal through an ffmpeg filter chain, same length back."""
+    y = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", "-", "-af", chain,
+                        "-f", "f32le", "-ar", str(SR), "-ac", "2", "-"], input=x.astype(np.float32).tobytes(),
+                       capture_output=True, check=True).stdout
+    y = np.frombuffer(y, np.float32).reshape(-1, 2)[: len(x)]
+    return np.pad(y, ((0, len(x) - len(y)), (0, 0))).copy()
+
+
+def recording(path: Path) -> np.ndarray:
+    """A real sound, cut to its onset, its rumble and hiss taken off, faded at both ends, peak 1."""
+    x = ffilter(decode(path), "highpass=f=120,lowpass=f=7000")
+    e = np.max(np.abs(x), axis=1)
+    x = x[max(0, int(np.argmax(e > 0.06 * e.max())) - int(0.004 * SR)):]
+    k = min(len(x), int(0.06 * SR))
+    x[-k:] *= np.linspace(1, 0, k)[:, None]
+    x[: int(0.002 * SR)] *= np.linspace(0, 1, int(0.002 * SR))[:, None]
+    return x / (np.max(np.abs(x)) + 1e-9)
+
+
 def rms_db(x: np.ndarray) -> float:
     return 20 * np.log10(np.sqrt(np.mean(x.astype(np.float64) ** 2)) + 1e-12)
 
@@ -389,21 +410,26 @@ def main() -> None:
     voice = np.pad(voice, ((0, n - len(voice)), (0, 0)))
     voice *= db(-3) / (np.max(np.abs(voice)) + 1e-9)
 
+    score = json.loads((film / "sound/score.json").read_text())
+    if score.get("voice_filter"):  # high-pass, light compression: a steadier voice, less work for the limiter
+        voice = ffilter(voice, score["voice_filter"])
+        voice *= db(-3) / (np.max(np.abs(voice)) + 1e-9)
+
     # ---- speech envelope → duck gain (0 dB in pauses, −10 dB under speech, 0.5 s ramps)
     hop = SR // 100
     frames = np.sqrt(np.mean(voice[: len(voice) // hop * hop, 0].reshape(-1, hop) ** 2, axis=1))
     speech = (20 * np.log10(frames + 1e-9) > -40).astype(float)
-    speech = np.convolve(speech, np.ones(25), mode="same") > 0  # bridge gaps under 0.25 s
-    duck_db = np.where(speech, -11.0, 0.0)
-    ramp = 50  # 0.5 s at 100 Hz
+    speech = np.convolve(speech, np.ones(int(100 * score.get("bridge_s", 0.25))), mode="same") > 0  # shorter pauses stay ducked
+    duck_db = np.where(speech, float(score.get("duck_db", -11.0)), 0.0)
+    ramp = int(100 * score.get("ramp_s", 0.5))
     duck_db = np.convolve(np.pad(duck_db, ramp, mode="edge"), np.ones(ramp) / ramp, mode="same")[ramp:-ramp]
     duck = np.repeat(db(1) ** duck_db, hop)  # 10**(dB/20)
     duck = np.pad(duck, (0, max(0, n - len(duck))), mode="edge")[:n]
+    speech = np.pad(speech, (0, n // hop + 1 - len(speech)))
 
     # ---- music bed: each track at −23 dBFS RMS (measured over the whole track), sliced into slots, faded, ducked
     manifest = film / "sound/music_manifest.csv"
     tracks = {r["title"]: film / r["file"] for r in csv.DictReader(manifest.open())} if manifest.exists() else {}
-    score = json.loads((film / "sound/score.json").read_text())
     bed = np.zeros((n, 2), np.float32)
     cache: dict = {}
     for s in score["slots"]:
@@ -412,6 +438,8 @@ def main() -> None:
             raise ValueError(f"empty slot {s}")
         if s["track"] not in cache:
             cache[s["track"]] = decode(tracks[s["track"]])
+            if score.get("music_filter"):  # the library arrives clipped and loud: repair, clear the voice's range, level
+                cache[s["track"]] = ffilter(cache[s["track"]] * 0.5, score["music_filter"])
         src = cache[s["track"]]
         o = s.get("offset", 0)  # seconds into the track; an anchor string means "where the film is at that word"
         off = int((A(o) if isinstance(o, str) else o) * SR)
@@ -423,19 +451,37 @@ def main() -> None:
         seg = seg * db(-23 - rms_db(src) + s.get("gain_db", 0))
         fi, fo = int(s.get("fade_in", 1.5) * SR), int(s.get("fade_out", 1.5) * SR)
         env = np.ones(len(seg))
-        env[: min(fi, len(env))] = np.linspace(0, 1, min(fi, len(env))) ** 2
-        env[-min(fo, len(env)):] *= np.linspace(1, 0, min(fo, len(env))) ** 2
+        # equal-power fades: two tracks that overlap cross without a dip or a bump
+        env[: min(fi, len(env))] = np.sin(np.linspace(0, np.pi / 2, min(fi, len(env))))
+        env[-min(fo, len(env)):] *= np.cos(np.linspace(0, np.pi / 2, min(fo, len(env))))
         place(bed, seg * env[:, None], t0, db(score.get("music_db", 0)))  # music trim set by measurement (score.json)
         print(f"  {t0:7.1f}–{t1:7.1f}  {s['track']}")
     for r in score.get("rooms", []):
         t0, t1 = A(r["from"]), A(r["to"])
         place(bed, synth(r["what"], 7, t1 - t0), t0, db(r["gain_db"] + 20))
     bed *= duck[:, None]
+    if score.get("dips"):  # the music leans back for a reveal; it never stops
+        dip = np.zeros(n)  # each dip eases down, holds and eases back up (`ramp_s`, default 0.8)
+        at = np.arange(n) / SR
+        for d in score["dips"]:
+            r = float(d.get("ramp_s", 0.8))
+            shape = np.interp(at, [A(d["from"]) - r, A(d["from"]), A(d["to"]), A(d["to"]) + r], [0, 1, 1, 0])
+            dip += d["gain_db"] * (0.5 - 0.5 * np.cos(np.pi * shape))
+        bed *= (10 ** (dip / 20))[:, None].astype(np.float32)
 
     # ---- SFX
     sfx = np.zeros((n, 2), np.float32)
+    files, used = score.get("sfx_files", {}), {}
+    spoken = rms_db(voice[np.repeat(speech, hop)[: len(voice)]]) if files else 0
     for k, c in enumerate(json.loads((film / "sound/sfx.json").read_text())["cues"]):
         t0 = A(c["at"])
+        if c["sfx"] in files:  # a real recording, set by measure below the voice (PLAYBOOK §12)
+            names = files[c["sfx"]]["files"]
+            i = used[c["sfx"]] = used.get(c["sfx"], -1) + 1
+            x = recording(Path(__file__).resolve().parent.parent / "assets/sfx" / names[i % len(names)])
+            loud = max(rms_db(x[j: j + SR // 10]) for j in range(0, max(1, len(x) - SR // 20), SR // 50))
+            place(sfx, x, t0, db(spoken + files[c["sfx"]]["under_db"] - loud), c.get("pan", 0.0))
+            continue
         x = synth(c["sfx"], 100 + k, (A(c["to"]) - t0) if "to" in c else 0)
         x = x / (np.max(np.abs(x)) + 1e-9) * db(-3)
         trim = score.get("sfx_trim", {}).get(c["sfx"], 0)  # per-sound trims set by measurement (score.json)
@@ -468,13 +514,13 @@ def main() -> None:
     gain = -14 - i0
     final = out / "mix.wav"
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(pre), "-af",
-                    f"volume={gain:.2f}dB,aresample=192000,alimiter=limit={db(-1.5):.4f}:attack=0.1:release=60:level=false,aresample=48000:resampler=soxr",
+                    f"volume={gain:.2f}dB,aresample=192000,alimiter=limit={db(float(score.get("limit_db", -1.5))):.4f}:attack=0.1:release=60:level=false,aresample=48000:resampler=soxr",
                     "-ar", str(SR), "-ac", "2", "-c:a", "pcm_s24le", str(final)], check=True)
     i1, tp1 = loudness(final)
     if abs(i1 + 14) > 0.15:  # the limiter takes a little off: one corrected pass, still one static gain
         gain += -14 - i1
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(pre), "-af",
-                        f"volume={gain:.2f}dB,aresample=192000,alimiter=limit={db(-1.5):.4f}:attack=0.1:release=60:level=false,aresample=48000:resampler=soxr",
+                        f"volume={gain:.2f}dB,aresample=192000,alimiter=limit={db(float(score.get("limit_db", -1.5))):.4f}:attack=0.1:release=60:level=false,aresample=48000:resampler=soxr",
                         "-ar", str(SR), "-ac", "2", "-c:a", "pcm_s24le", str(final)], check=True)
         i1, tp1 = loudness(final)
     pre.unlink()

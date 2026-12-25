@@ -1,0 +1,588 @@
+1
+00:00:00,139 --> 00:00:02,454
+Two electric bills, from New Jersey.
+
+2
+00:00:02,694 --> 00:00:05,004
+Same utility, same amount of power.
+
+3
+00:00:05,348 --> 00:00:07,744
+A hundred and fifty-six dollars.
+
+4
+00:00:07,954 --> 00:00:10,198
+And a hundred and eighty-three.
+
+5
+00:00:11,243 --> 00:00:12,741
+Nobody left a light on.
+
+6
+00:00:13,192 --> 00:00:16,120
+These are the state's own estimates for an
+average home,
+
+7
+00:00:16,140 --> 00:00:19,453
+before and after June first, twenty
+twenty-five.
+
+8
+00:00:19,827 --> 00:00:22,101
+Twenty-seven dollars more a month.
+
+9
+00:00:22,190 --> 00:00:24,739
+And the main reason isn't on the bill.
+
+10
+00:00:25,710 --> 00:00:27,346
+It's called capacity.
+
+11
+00:00:28,007 --> 00:00:31,932
+The state says it was the biggest push
+behind that twenty-seven dollars.
+
+12
+00:00:32,188 --> 00:00:34,149
+It didn't say how many of the dollars.
+
+13
+00:00:34,223 --> 00:00:37,912
+And wherever you live, you're probably
+paying for some of it too.
+
+14
+00:00:38,603 --> 00:00:39,921
+Think of a fire station.
+
+15
+00:00:40,300 --> 00:00:42,428
+You don't only pay when there's a fire.
+
+16
+00:00:42,776 --> 00:00:46,187
+You pay for the crew to be there, all
+night, in case.
+
+17
+00:00:46,492 --> 00:00:48,971
+Capacity is that, for power plants.
+
+18
+00:00:49,252 --> 00:00:50,835
+And honestly, you want it.
+
+19
+00:00:51,109 --> 00:00:53,199
+It's there for the hottest afternoon of
+the year,
+
+20
+00:00:53,219 --> 00:00:55,530
+when everybody's air conditioning is on.
+
+21
+00:00:56,225 --> 00:00:57,960
+So where is it on your bill?
+
+22
+00:00:58,552 --> 00:01:00,230
+Go and get it, if it's close.
+
+23
+00:01:00,517 --> 00:01:01,417
+I'll wait.
+
+24
+00:01:02,270 --> 00:01:05,579
+Look for a line that says supply, or
+generation.
+
+25
+00:01:05,949 --> 00:01:08,834
+If you have one, capacity can be tucked
+inside it.
+
+26
+00:01:09,153 --> 00:01:10,712
+That's how it works in New Jersey.
+
+27
+00:01:11,041 --> 00:01:14,273
+The utility's own guide says so, in the
+small print.
+
+28
+00:01:14,677 --> 00:01:17,957
+And the utility makes no profit on it, the
+state says.
+
+29
+00:01:18,213 --> 00:01:19,513
+It just passes it on.
+
+30
+00:01:20,196 --> 00:01:21,291
+No line like that?
+
+31
+00:01:21,829 --> 00:01:23,775
+Then you may be somewhere like Georgia.
+
+32
+00:01:24,153 --> 00:01:26,081
+The utility owns power plants,
+
+33
+00:01:26,111 --> 00:01:29,223
+the state approves the cost, and it goes
+in your rates.
+
+34
+00:01:29,495 --> 00:01:32,771
+In Georgia, the last big share of two new
+nuclear reactors
+
+35
+00:01:32,791 --> 00:01:36,202
+was set to add about nine dollars a month
+to a typical home.
+
+36
+00:01:36,874 --> 00:01:40,182
+And in Great Britain, it's tucked inside
+the energy price cap.
+
+37
+00:01:40,902 --> 00:01:43,443
+So most of us are paying for the fire
+station.
+
+38
+00:01:43,889 --> 00:01:44,872
+Fair enough, right?
+
+39
+00:01:45,422 --> 00:01:48,149
+But what happens when somebody big moves
+in next door,
+
+40
+00:01:48,169 --> 00:01:49,893
+and the town needs more of them?
+
+41
+00:01:50,615 --> 00:01:52,890
+That's the fight behind those two bills.
+
+42
+00:01:53,822 --> 00:01:57,232
+In New Jersey, the price of capacity is
+set at an auction.
+
+43
+00:01:57,613 --> 00:02:00,562
+So it is in Ohio, and all the way to
+Chicago.
+
+44
+00:02:00,899 --> 00:02:03,561
+Take enough power to run hundreds of
+homes.
+
+45
+00:02:03,825 --> 00:02:08,763
+In that part of New Jersey, keeping it
+ready for one day cost fifty-four dollars.
+
+46
+00:02:09,316 --> 00:02:11,801
+A year later, two hundred and seventy.
+
+47
+00:02:13,000 --> 00:02:14,563
+Five times as much.
+
+48
+00:02:15,433 --> 00:02:16,959
+It has jumped around before.
+
+49
+00:02:17,223 --> 00:02:21,194
+But every one of those yearly auctions
+since has come in above that.
+
+50
+00:02:21,859 --> 00:02:22,759
+So tell me.
+
+51
+00:02:22,986 --> 00:02:23,886
+Who moved in?
+
+52
+00:02:25,193 --> 00:02:28,851
+There's an independent office whose whole
+job is to watch this market.
+
+53
+00:02:29,112 --> 00:02:32,940
+It ran the auctions again on paper, with
+one thing taken out.
+
+54
+00:02:33,291 --> 00:02:34,343
+Data centers.
+
+55
+00:02:35,334 --> 00:02:40,083
+The difference, over four auctions, was
+twenty-nine billion dollars.
+
+56
+00:02:41,269 --> 00:02:42,531
+That's its estimate.
+
+57
+00:02:42,799 --> 00:02:44,987
+It's the auction's bill, not yours.
+
+58
+00:02:45,203 --> 00:02:47,805
+But it's spread across the people who buy
+power there.
+
+59
+00:02:48,088 --> 00:02:49,863
+Not just the data centers.
+
+60
+00:02:50,441 --> 00:02:51,721
+And it's still happening.
+
+61
+00:02:52,000 --> 00:02:54,936
+The newest price came out on December
+twenty-second.
+
+62
+00:02:55,298 --> 00:02:58,861
+It's as high as the rules allow, for the
+fourth time in a row.
+
+63
+00:02:59,533 --> 00:03:01,767
+And here's the part I had to read twice.
+
+64
+00:03:02,701 --> 00:03:04,957
+That auction is for twenty twenty-nine.
+
+65
+00:03:05,385 --> 00:03:09,105
+So it runs on a forecast, and there are a
+lot of data centers in it.
+
+66
+00:03:09,544 --> 00:03:11,986
+How much of that was already there, in
+July?
+
+67
+00:03:12,986 --> 00:03:14,638
+About four parts in ten.
+
+68
+00:03:15,906 --> 00:03:19,055
+By the watchdog's count, the other six
+were still to come.
+
+69
+00:03:19,535 --> 00:03:20,715
+Will it all get built?
+
+70
+00:03:21,326 --> 00:03:22,380
+Nobody knows.
+
+71
+00:03:23,050 --> 00:03:25,144
+The grid operator says it checks those
+plans,
+
+72
+00:03:25,164 --> 00:03:27,685
+and so far, the demand is showing up.
+
+73
+00:03:28,189 --> 00:03:30,844
+The watchdog says the forecast is too
+high.
+
+74
+00:03:31,181 --> 00:03:34,941
+It wants the auction run again, without
+the data centers still to come.
+
+75
+00:03:35,357 --> 00:03:37,199
+The grid operator says no.
+
+76
+00:03:37,602 --> 00:03:39,895
+As we finished this, there was no ruling.
+
+77
+00:03:41,029 --> 00:03:44,322
+Now, the data centers have an answer, and
+it's a fair one.
+
+78
+00:03:44,733 --> 00:03:47,565
+A big new customer can make your bill
+smaller.
+
+79
+00:03:47,908 --> 00:03:50,225
+If the poles and the wires are already
+there,
+
+80
+00:03:50,245 --> 00:03:51,920
+there's one more to split them with.
+
+81
+00:03:52,374 --> 00:03:55,145
+And a study the industry paid for found no
+evidence
+
+82
+00:03:55,165 --> 00:03:57,562
+that other customers have been subsidizing
+them.
+
+83
+00:03:58,347 --> 00:04:01,255
+But on that first big jump, to two hundred
+and seventy,
+
+84
+00:04:01,365 --> 00:04:05,400
+even the industry's own summary puts about
+half down to data centers.
+
+85
+00:04:06,087 --> 00:04:08,987
+The other half, it says, is old plants
+closing,
+
+86
+00:04:09,137 --> 00:04:11,890
+not enough supply, and changes to the
+rules.
+
+87
+00:04:12,595 --> 00:04:14,130
+So where does the money go?
+
+88
+00:04:14,940 --> 00:04:16,483
+Not to the data centers.
+
+89
+00:04:16,787 --> 00:04:20,172
+Mostly, it goes to power plants, for the
+promise to be ready.
+
+90
+00:04:20,564 --> 00:04:23,510
+Some of that keeps old plants open, and we
+need them.
+
+91
+00:04:23,917 --> 00:04:28,536
+But in that newest auction, brand new
+plants were less than one percent.
+
+92
+00:04:28,862 --> 00:04:33,423
+The grid operator says demand is coming
+twice as fast as anyone can build for it.
+
+93
+00:04:34,075 --> 00:04:37,951
+So mostly, we're paying more for the fire
+stations we already had.
+
+94
+00:04:39,198 --> 00:04:41,349
+And you don't need an auction to have this
+fight.
+
+95
+00:04:41,761 --> 00:04:43,355
+Arizona just had it.
+
+96
+00:04:43,761 --> 00:04:46,256
+In December, the state voted, three to
+two,
+
+97
+00:04:46,276 --> 00:04:48,781
+to raise rates at its biggest utility.
+
+98
+00:04:49,167 --> 00:04:52,843
+For homes, it was expected to be between
+ten and eleven percent.
+
+99
+00:04:53,275 --> 00:04:56,287
+Days later, one of the yes votes asked to
+reopen it.
+
+100
+00:04:56,655 --> 00:04:58,848
+That raise isn't all data centers.
+
+101
+00:04:59,097 --> 00:05:00,607
+But the argument was the same.
+
+102
+00:05:01,003 --> 00:05:03,409
+The utility says they'll pay what they
+cost.
+
+103
+00:05:03,638 --> 00:05:07,238
+A conservation group says homes are still
+picking up part of their tab.
+
+104
+00:05:07,952 --> 00:05:09,629
+So is anybody stopping it?
+
+105
+00:05:10,510 --> 00:05:12,121
+Washington took a first step.
+
+106
+00:05:12,573 --> 00:05:14,832
+In December, there was a new federal law.
+
+107
+00:05:15,199 --> 00:05:16,816
+When a new data center connects,
+
+108
+00:05:16,886 --> 00:05:20,096
+the extra cost of serving it can't be
+passed on to you.
+
+109
+00:05:20,468 --> 00:05:23,008
+That covers the wires, and the power
+plants.
+
+110
+00:05:23,237 --> 00:05:27,020
+In Georgia, in Arizona, and in New Jersey
+and Ohio too.
+
+111
+00:05:27,700 --> 00:05:31,948
+But it's only for new ones, and deals a
+state already approved can stand.
+
+112
+00:05:32,375 --> 00:05:36,064
+And we found nothing in it that changes
+how the auction sets its price.
+
+113
+00:05:36,772 --> 00:05:38,706
+So here's what to do with that bill.
+
+114
+00:05:39,081 --> 00:05:42,338
+If you're in the U.S., find the price per
+kilowatt-hour.
+
+115
+00:05:42,677 --> 00:05:45,204
+Then find the same month last year.
+
+116
+00:05:45,897 --> 00:05:49,663
+If you used the same, and that number went
+up, the price changed.
+
+117
+00:05:50,254 --> 00:05:51,154
+Not you.
+
+118
+00:05:51,725 --> 00:05:55,931
+Then ask your utility one question, or
+your supplier, if you picked one.
+
+119
+00:05:56,324 --> 00:05:59,697
+How much of this is for power plants, and
+who are they for?
+
+120
+00:06:00,819 --> 00:06:02,203
+Those New Jersey bills?
+
+121
+00:06:02,797 --> 00:06:07,567
+A year later, the state expected that same
+home to pay about three dollars less.
+
+122
+00:06:07,877 --> 00:06:10,817
+Capacity is one part of a bill, not all of
+it.
+
+123
+00:06:11,162 --> 00:06:14,525
+But that's still about twenty-four dollars
+more than where we started.
+
+124
+00:06:14,902 --> 00:06:16,521
+For the same electricity.
+
+125
+00:06:17,606 --> 00:06:20,667
+Most of us think of that bill as the power
+we used.
+
+126
+00:06:20,996 --> 00:06:23,547
+Part of it is for the power somebody might
+need.
+
+127
+00:06:24,542 --> 00:06:27,315
+Sometimes that's you, on the hottest day
+of the year.
+
+128
+00:06:27,701 --> 00:06:29,636
+It's fair to ask who else.
+
+129
+00:06:31,165 --> 00:06:33,224
+Next time, your home insurance.
+
+130
+00:06:33,527 --> 00:06:35,883
+And a photo of your roof that you never
+saw.

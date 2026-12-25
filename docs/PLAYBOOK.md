@@ -190,8 +190,26 @@ In this order: **the real place** (the street, the office, the courthouse), **th
 budget page, pushed in on the one line that matters, off again within about 6 seconds), **the 3D object**, then charts. A chart
 is an object too: shares are cut from the bill itself or stacked as things, never a default pie.
 
+**We make clear explainers, not cinema** (owner, 24 DEC 2026: "we are not going to make films"). The viewer should think "that's my bill, that's a real place, now I get it".
+Choose each shot in this order, and take the next only when the one before can't show the idea:
+1. **The bill itself**, big, a line lighting, tearing or changing. It comes back every time the story returns to the viewer's money (about once a minute).
+2. **The real thing:** a photo, a clip or a place in 3D (§8.5). Everyday life too: a kitchen, a meter, a fire station at night. This was film 2's biggest gap.
+3. **The real record**, one line marked. 4. **One simple moving chart**, true to scale.
+5. **A 3D model, only for an idea nothing real can show.** Never a toy town, never grey boxes for buildings that exist. Real materials (brick, road, glass), soft
+shadows and warm light, in three.js; no Blender. A share is shown as small squares with one turning, not as rows of models.
+**Plan it in the beat sheet:** each beat names its rung above; at most a fifth of the running time on rung 5; the real photos and clips are found before any 3D is built.
+**Grade it:** every new kind of shot is set beside a real photo or the best rival's frame, scored for beauty as well as for faults, and redone until it wins. "Correct" is not "good".
+*Why:* a blind review of film 2 praised the real places, documents and typography and marked the model town down as toy-like; the owner saw the same.
+
 ### 8.4 Charts
 True to scale, zero-based bars, one message, place and year on screen. Counters land on the word, not before.
+
+### 8.5 Real places in 3D (owner, 24 DEC 2026)
+`RealMap.tsx` lays a government aerial photo (USDA NAIP, 30 cm) over laser-scanned heights (USGS 3DEP): a real fly-over, public domain, any US place.
+`tools/maps/dsm.py` and `tex.py` fetch the patch; heights go in as a PNG (metres × 100 in red and green). Check the scan's date against the photo's:
+a new building looks flat, a crane becomes a spike, and an unfinished plant has the wrong shape (Vogtle: use the photo from above instead). Steam from a cooling tower scans as a jagged column: use a flat photo for a running plant. Older, thinner scans make houses
+lumpy, so look down steeply. Put the place, the photo's month and the source on screen; never a private home as the subject. About 2.7 s a frame at 720p.
+Google Earth clips are allowed in monetised YouTube films with its attribution left on, but need a desktop browser and a login.
 
 ## 9. Facts and fairness
 
@@ -264,8 +282,12 @@ never queue it twice. This channel's route is in the worker's private list (adde
 `~/.studio_worker/routes.tsv`; a restart does not refresh it from Drive, only the installer does. "REJECTED: unknown repo" means the phone's copy lacks the line.
 
 ## 12. Sound
-- −14 LUFS, −1 dBTP in the final file, measured. Music at least 14 dB under the voice; effects never cover a word.
+- −14 LUFS, −1 dBTP in the final file, measured. Music about 20 dB under the voice in speech and in the pauses alike; effects 7–13 dB under it.
 - The channel's sounds are small and real: paper, a printer, a stamp, a pen, coins sparingly. No whoosh on every cut.
+- **No room tone and no big duck** (24 DEC 2026). The owner heard "some noise": a made-up room rumble, and music that jumped 11 dB in every pause, left the
+  pauses only 6 dB under the voice. Now one quiet bed runs without a stop: 6.5 dB of duck, slow ramps, pauses under 1.3 s stay ducked, tracks cross over 2 s,
+  and it leans back (`dips`) for a reveal. The library's tracks arrive clipped: `music_filter` repairs them and clears the voice's range. Measure the pauses, not only the total.
+- **Effects are real recordings** (`assets/sfx/`, CC0), set by measure under the voice. The synthesized ones are shaped static and sound like it.
 - `scripts/score_mix.py` mixes; give it the same `--tail-frames` as the render, or the picture is cut to the sound.
 
 ### 12.1 Music
@@ -334,6 +356,9 @@ Keep `GEMINI.md` and its Drive copy in step.
 **Gemini opens Drive files under 10 MB only** (23 DEC 2026: it couldn't open a 262 MB cut, and a round was lost). Send a cut as pieces of about 75 s,
 720p30 at about 720 kb/s, split where the film cuts, with each piece's start time; audio as MP3.
 
+**The blind review** (`blind-review`, owner 24 DEC 2026): after the cut audit, a fresh Gemini gets only the film and what it wants to say: no brief, rules, earlier
+notes or list of fixes. Four viewers, then the ear alone, the eye alone, then the filmmaker with a free hand. A checklist finds errors; this finds what it feels like.
+
 ## 15. Tools
 `claims_check.py` facts and fairness · `spoken_english_check.py` script · `eleven_tts.py`, `vo_review.py`, `vo_timing.py`, `vo_sync.py`
 voice · `stills.mjs`, `render_shards.mjs`, `cut_check.py`, `glitch_scan.py`, `contact_sheet.py` picture · `export_cues.mjs`, `score_mix.py`, `music_pull.sh` sound ·
@@ -341,6 +366,14 @@ voice · `stills.mjs`, `render_shards.mjs`, `cut_check.py`, `glitch_scan.py`, `c
 YouTube · `upload_gdrive.sh`, `gdrive_pull.sh`, `termux_fetch_to_drive.sh` files · `radar.sh` leads · `gemini_handoff.sh`, `bridge_inbox.sh`, `studio_job.sh` Gemini and the phone · `brand/build_art.py` art.
 
 ## 16. Lessons (newest first)
+**24 DEC 2026, film 2**
+- *"Why is some noise there?"* Loudness passed; nobody had measured the pauses. **Rule:** §12, and Gemini hears every mix alone, without the picture.
+- *Scenes were clear and still looked like toys.* I moved on when a shot was correct. **Rule:** §8.3's order and grading, from film 3 on.
+- *Six lines read again, three won.* A new take isn't better because it's new. **Rule:** old and new go to Gemini shuffled, in place between their neighbours;
+  `vo_patch.py` puts in only the winners. One recording with all the lines in it works.
+- *A music track opened with 2 s of nothing* and left a hole at a cut. **Rule:** look at a track's first seconds before giving it an offset.
+- *A runner hung 40 minutes in the join.* The shards are kept: download them and join here with `render_shards.mjs --join-only`.
+
 **23 DEC 2026, first cuts of film 1**
 - *One bad frame in the 4K.* At one camera angle the renderer stretched a photo over its whole triangle for a frame; the brightness test barely saw
   it. **Rule:** `glitch_scan.py` on every master and Short; big textured planes are tiled. A single bad frame is patched (its shard only), not a new render.

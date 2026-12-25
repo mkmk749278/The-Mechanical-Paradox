@@ -34,7 +34,7 @@ for comp, p in plan["shorts"].items():
     at, edge = 0, SR // 100
     for a, b in cuts:
         i, j = a * SR // FPS, b * SR // FPS
-        seg = (stem["voice"][i:j] + stem["sfx"][i:j]).astype(np.float32)
+        seg = (stem["voice"][i:j] + stem["sfx"][i:j] * p.get("sfx", 1)).astype(np.float32)  # "sfx": 0 when the Short has its own picture
         seg[:edge] *= np.linspace(0, 1, edge)[:, None]
         seg[-edge:] *= np.linspace(1, 0, edge)[:, None]
         out[at:at + len(seg)] += seg

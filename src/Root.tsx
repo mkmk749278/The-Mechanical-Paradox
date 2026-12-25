@@ -1,3 +1,4 @@
+import {SHORT_FORECAST_FRAMES, SHORT_STATION_FRAMES, ShortForecast, ShortStation} from '../films/electric-bill/remotion/Shorts';
 import React from 'react';
 import {Composition, Folder, Still} from 'remotion';
 import {video} from '../lib/remotion/brand';
@@ -17,7 +18,11 @@ import {States, STATES_FRAMES} from '../films/hoa-fees/remotion/States';
 import {SHORT_CHAIR_FRAMES, SHORT_SPLIT_FRAMES, ShortChair, ShortSplit} from '../films/hoa-fees/remotion/Shorts';
 import {WHY_BIG_FRAMES, WhyBig} from '../films/hoa-fees/remotion/WhyBig';
 import {LOT_COUNT_FRAMES, LotCount} from '../films/hoa-fees/remotion/LotCount';
+import {Film as BillFilm, FILM_FRAMES as BILL_FRAMES, SCENES as BILL_SCENES} from '../films/electric-bill/remotion/Film';
+import {MapAshburn, MapJersey} from '../films/electric-bill/remotion/Places3D';
+import {ThumbBills, ThumbPylons, ThumbTown} from '../films/electric-bill/remotion/Thumbs';
 import {ThumbCap, ThumbHouse, ThumbJump} from '../films/hoa-fees/remotion/Thumbs';
+
 
 loadBrandFonts();
 
@@ -48,6 +53,19 @@ export const Root: React.FC = () => (
 			<Still id="HoaThumbHouse" component={ThumbHouse} width={1920} height={1080} />
 			<Still id="HoaThumbCap" component={ThumbCap} width={1920} height={1080} />
 			<Still id="HoaThumbJump" component={ThumbJump} width={1920} height={1080} />
+		</Folder>
+		<Folder name="ElectricBill">
+			<Still id="BillThumbBills" component={ThumbBills} width={1920} height={1080} />
+			<Still id="BillThumbTown" component={ThumbTown} width={1920} height={1080} />
+			<Still id="BillThumbPylons" component={ThumbPylons} width={1920} height={1080} />
+			<Composition id="BillMapAshburn" component={MapAshburn} durationInFrames={240} fps={60} width={1920} height={1080} />
+			<Composition id="BillMapJersey" component={MapJersey} durationInFrames={240} fps={60} width={1920} height={1080} />
+			<Composition id="BillShortStation" component={ShortStation} durationInFrames={SHORT_STATION_FRAMES} fps={60} width={1080} height={1920} />
+			<Composition id="BillShortForecast" component={ShortForecast} durationInFrames={SHORT_FORECAST_FRAMES} fps={60} width={1080} height={1920} />
+			<Composition id="BillFilm" component={BillFilm} durationInFrames={BILL_FRAMES} {...size} />
+			{BILL_SCENES.map(({name, frames, Scene}) => (
+				<Composition key={name} id={`Bill${name}`} component={Scene} durationInFrames={frames} {...size} />
+			))}
 		</Folder>
 		<Folder name="Dev">
 			<Composition id="EngineCheck" component={EngineCheck} durationInFrames={240} {...size} />

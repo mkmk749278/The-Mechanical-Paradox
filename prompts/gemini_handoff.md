@@ -59,6 +59,7 @@ Whole videos with URL, publisher, licence, length, what you saw and the credit l
 News footage only as a lead to the original. Check that the picture cannot mislead: right state, right kind of building, right event.
 
 ## task: cut-audit
+<!-- Claude: Gemini can't open a file over 10 MB (24 DEC 2026). Attach a whole 360p copy, 720p parts and the sound as MP3, each under 9 MB. -->
 Cut: <fill>. Narration with timecodes: <fill>. Title and thumbnail: <fill>
 Watch it all as Denise on a TV, then as Marcus on a phone. 1. Where does each leave, and why? 2. Does each picture land on its word?
 3. Anything that looks like slides, or holds still over 2 seconds. 4. Text too small; figures that differ from the voice; missing
@@ -77,6 +78,31 @@ on screen there, what comments ask for. Three changes for this film today, and t
 ## task: second-opinion
 Files: <fill>
 Question: <fill>
+
+## task: blind-review
+<!-- Claude: put "blind: yes" in the front matter so the brief is not linked. Give the film and what it wants to say, never our rules, notes, earlier findings or what we fixed (owner, 24 DEC 2026). -->
+You are not a checker today. You are people at home, and then a filmmaker with taste. There is no checklist, and nothing you may not say.
+Come to it cold: don't open our brief, rules, scripts, earlier reviews or any other file. Watch and listen first, start to finish, no pausing.
+
+**What the film wants to leave you with:** <fill>
+**The film:** <fill>
+
+**1. Four people, one at a time, each in their own voice (separate agents if you have them).** For each: what I felt, second by second where it
+changed; where I leaned in; where my hand went to the remote or my thumb moved; what I'd tell someone tonight, in my own words, without looking back;
+what stayed fuzzy; whether I trust it; whether I'd watch another. Quote or time-stamp what caused each feeling.
+- Denise, 52, Phoenix, TV across the room, her husband half listening · Marcus, 38, Atlanta, phone, earbuds, on a train
+- Alan, 63, Leeds, TV, good speakers, hates noise and hype · Priya, 29, Columbus, laptop, after a night shift
+
+**2. The ear alone.** Play the sound without the picture. Is it a pleasure? Voice, music, effects, silence, how they sit together, how one moment
+passes into the next. Anything that hisses, rumbles, pumps, clicks, jumps, tires or feels cheap: the exact second and what it sounds like.
+**3. The eye alone.** Mute it. Is it beautiful? Does it move well? Colour, light, faces of things, rhythm of shots, the joins between them. Which
+frame would you hang on a wall, and which would you be embarrassed by?
+**4. Together.** Clarity, flow, smoothness, pace, surprise, feeling. Does it carry you, or do you carry it? Where does it breathe, where does it choke?
+**5. Did it say what it wanted to say?** Compare what the four remembered with the first line above.
+**6. Now be the filmmaker.** If this were yours and you had two more days: what would you throw away, what would you build, what would you risk? Go as
+far as you like: another opening, another order, a sound nobody expects, one image people will talk about. Real places and true numbers only.
+**7. Scores out of 10**, without kindness, with one line each: eye, ear, clarity, flow, smoothness, feeling, trust, would-share. Compare it with the best
+three films of this kind you know, by name. Then the five changes that would lift it most, biggest first.
 
 ## How to answer (every task)
 Save the answer as `from_gemini.md`, or a Google Doc named `from_gemini`, at the `return_path` above. Start with:

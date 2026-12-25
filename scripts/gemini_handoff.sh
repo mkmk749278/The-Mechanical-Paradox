@@ -14,9 +14,10 @@
 #                                                              lint, upload attachments + request (no email: the dispatcher wakes Gemini)
 #   scripts/gemini_handoff.sh reply  <slug> <task> MSG.md [--pr N]   answer Gemini's QUESTION or PROPOSAL (round 1-4)
 #   scripts/gemini_handoff.sh pull   <slug> [DEST.md]          newest reply newer than the request -> films/<slug>/review/gemini_<task>.md
+#   scripts/gemini_handoff.sh link   <slug> renders/CUT.mp4    the Drive link of a file in the film's folder
 #   scripts/gemini_handoff.sh status <slug>                    what is in the film's Drive handoff/ folder
 #
-# Tasks: topic-pick | research | package-pick | thumbnail | fact-check | script-review | audio-pick | media-scout | cut-audit | fresh-facts | analytics | second-opinion
+# Tasks: topic-pick | research | package-pick | thumbnail | fact-check | script-review | audio-pick | media-scout | cut-audit | fresh-facts | analytics | second-opinion | blind-review (put "blind: yes" in the front matter)
 # Drive: <channel folder>/<slug>/handoff/. Needs GDRIVE_RCLONE_TOKEN (as the other Drive scripts). Exit 4 = no reply yet.
 set -euo pipefail
 source "$(cd "$(dirname "$0")/.." && pwd)/config/studio.env"
@@ -24,7 +25,7 @@ FOLDER_ID=${GDRIVE_FOLDER_ID:-$CHANNEL_FOLDER_ID}
 DRIVE_PREFIX=""     # path of a film's folder inside the channel root, before <slug>
 LOCAL_PREFIX="films/"            # the film's folder in this repo, before <slug>
 BAN_SHA='0a962987762ad656 895068efba2c78cc 8cd4276cf696fc6f f69e488b03a90da6 86b77f2817b251dd 14fca2af32d8861e 9f483025039db444'   # sha256[:16] of 1–3-word phrases a request must never carry (channel isolation)
-TASKS="topic-pick research package-pick thumbnail fact-check script-review audio-pick media-scout cut-audit fresh-facts analytics second-opinion"
+TASKS="topic-pick research package-pick thumbnail fact-check script-review audio-pick media-scout cut-audit fresh-facts analytics second-opinion blind-review"
 RCLONE_VER=v1.71.1
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
 CACHE="$ROOT/.cache/rclone"
@@ -114,6 +115,7 @@ link() {  # a just-created Drive folder can take a few seconds to list
   python3 -c 'import json,sys; print("https://drive.google.com/file/d/"+json.loads(sys.argv[1])["ID"]+"/view")' "$j"; }
 
 case "$cmd" in
+  link) link "${DRIVE_PREFIX}${slug}/${2:?path in the film folder}" ;;
   push)
     task=${2:?task}; check_task "$task"; shift 2
     req="$LOCAL/handoff/to_gemini.md"
@@ -158,8 +160,10 @@ PY
       done
     fi
     # Every request stands alone (22 DEC 2026): the brief any Gemini must read first, linked in the request itself
+    if ! grep -q "^blind: yes" "$tmp/to_gemini.md"; then   # a blind review must not see our rules first
     brief=$(link "GEMINI.md") || { echo "cannot find GEMINI.md in the channel's Drive folder: copy the repo's GEMINI.md there first" >&2; exit 3; }
     printf '\n## Read first\nThe project brief, every rule for this channel: GEMINI.md in the channel folder, %s\nThe film'"'"'s folder in the channel folder: %s/ (this request is %s/to_gemini.md). Nothing from an earlier job is assumed: everything you need is linked here.\n' "$brief" "${DRIVE_PREFIX}${slug}" "$HAND" >> "$tmp/to_gemini.md"
+    fi
     python3 - "$tmp/to_gemini.md" "$REPO" "$slug" "$task" "$pr" <<'WAKE'
 import json, sys
 f, repo, slug, task, pr = sys.argv[1:]
