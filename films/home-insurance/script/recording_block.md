@@ -11,7 +11,7 @@ So how does a new roof get called poor? In that case, the insurer had to answer.
 
 People say it's a drone. Sometimes it is. But one of the big companies that takes these pictures uses planes. It flies over each big city up to three times a year. It says its pictures cover the places where eighty-eight percent of Americans live. It does this in Australia and New Zealand too. And in the U.K., pictures from the air are sold to home insurers as well.
 
-Then it sells what it sees. Insurance companies buy it.
+And then the pictures get sold. Insurance companies buy them.
 
 Next, software reads your roof. One company gives it a score, on a scale of five, and a list of reasons. These programs can flag mold, missing shingles, or a branch that's too close.
 
