@@ -375,6 +375,8 @@ YouTube · `upload_gdrive.sh`, `gdrive_pull.sh`, `termux_fetch_to_drive.sh` file
 - *The winners' method is not ours to copy.* They cut together strangers' social clips around a narrator; viewers complain, and YouTube has a reused-content rule. We tell
   reported cases from the record, without private names, each with its ending.
 - *The ending of a story can be in a second report.* The Santa Ana case was reversed three weeks later; many sites still tell the first half. **Rule:** search every case for its update.
+- *Gemini's review of our films* (`films/channel-review/review/`). **Rules:** a news hook is in the first 30 seconds and the title, never minute five; an open question isn't interrupted
+  by another country (those lines go together near the end); no still picture over 2 seconds, even for "I'll wait"; one contrast between two states, not a tour; cautions one at a time.
 - *Private names hide in source quotes.* `claims.csv` is public. **Rule:** quotes say [the owner].
 
 **24 DEC 2026, film 2**
@@ -420,6 +422,8 @@ Earlier and still standing: renders on GitHub's runners (18 at most); no fixed l
 - **After three films:** compare impressions, click-through and minutes watched, then keep, adjust or stop.
 
 ### 17.3 The first three films
+**Films 4 to 6 (26 DEC 2026, admin decision with Gemini):** mortgage escrow; property tax on paid-off homes; hospital bills (demand checked again first).
+
 **Order now (23 DEC 2026, admin decision with Gemini):** 1. HOA fees. 2. Electric bills and data centers. 3. Home insurance dropped after a
 roof photo. The other two below stay on the list. *Why:* checked view counts, `films/next-films/review/gemini_topic-pick_check.md`.
 

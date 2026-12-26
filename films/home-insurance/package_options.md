@@ -13,3 +13,6 @@ B. A zoom of a real aerial: sharp neighbourhood on the left, one blurred roof bo
 C. A letter pulled from a mailbox, the roof photo clipped to it, "We saw your roof"
 
 **Rivals:** 448K views in three weeks for "I Paid Them for 52 Years and Got Dropped Sight Unseen" (12 min); most others on the drone angle have under 100 views. They tell of the drop; none follows the photo to the insurer's own answer.
+
+## 26 DEC 2026, after the channel review
+First choice: **Homeowners Got Dropped Over Roof Photos. Then Someone Asked**. Challenger: Dropped Over a Photo of Their Roof. The Roof Was a Year Old. Thumbnail A stays: roof from above, POOR, tag "1 year old".

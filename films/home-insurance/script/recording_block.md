@@ -7,9 +7,9 @@ So the insurance was gone. And the homeowner says they found out from a bill. A 
 
 Now, there's probably a picture like that of your roof too. You've probably never seen it. But somebody could be using it to decide on your insurance.
 
-So how does a new roof get called poor? In that case, the insurer had to answer. And the answer is simpler than a bad photo. And worse.
+So how does a new roof get called poor? The insurer had to answer that. And the answer is simpler than a bad photo. And worse.
 
-We followed six homeowners who got news like that. Some kept their insurance. Some didn't. So was the difference the roof? Not always.
+We followed six homeowners who got news like that. Three kept their insurance. Three didn't. So was it the roof that decided? Not always.
 
 Start in Santa Ana, California. A woman has lived in her house since it was new. She gets a letter from State Farm. Replace the roof, or lose the policy.
 
@@ -23,9 +23,9 @@ Now she had an expert on her side. Was that enough? We'll come back to her. Firs
 
 People say it's a drone. She thought so too. But State Farm says it may use pictures from planes or satellites, and sometimes it sends a person.
 
-And one of the big companies that takes these pictures uses planes. It flies over each big city up to three times a year. It says its pictures cover the places where eighty-eight percent of Americans live. It does this in Australia and New Zealand too.
+And one of the big companies that takes these pictures uses planes. It flies over each big city up to three times a year. It says its pictures cover the places where eighty-eight percent of Americans live.
 
-Then the pictures get sold. Insurance companies buy them. In the U.K., home insurers are offered pictures like these too.
+Then the pictures get sold. Insurance companies buy them.
 
 Next, software reads your roof. One company gives it a score, on a scale of five, and a list of reasons. These programs can flag mold, missing shingles, or a branch that's too close.
 
@@ -65,7 +65,7 @@ So they did the smart thing too. They hired a roofer, to prove the roof was soun
 
 Did it work? No. Liberty Mutual said it doesn't discuss its decisions about a customer in public. And the couple bought insurance somewhere else. It cost more.
 
-So were those roofs fine? I can't see them, and I can't tell you. But the states have looked at some of these pictures.
+So was that roof fine? I can't climb up there and check. But some states have looked at pictures like that. And here's what they found.
 
 In North Carolina, one insurer had bought drone pictures, and they weren't clear. The state got complaints. Neat, tidy flower beds had been marked as yard waste.
 
@@ -117,7 +117,7 @@ The insurers' own trade group says most companies will show you. So ask.
 
 And in some places, they'll have to. In Georgia, there's a new law, from January first, twenty twenty-seven. If a photo like that is why they drop you, they have to show it to you, or tell you how to get it. With the date on it. It can't be more than a year old. You get sixty days to fix the problem. And if you fix it, they have to offer your policy back.
 
-There's one catch. The rule names drones and satellites. Planes only come up in the definitions. So we'll see how that one works.
+One catch. The rule names drones and satellites. Planes only come up in the definitions.
 
 Indiana has a law like it. And about a dozen other states have written to insurers with their own warnings. Some of those are only guidance.
 
@@ -131,11 +131,15 @@ Then check that it's your house. I mean it.
 
 Then send them something better. State Farm itself says new photos, a roofer's bill, or an inspection report can help.
 
-And if they won't answer, complain to your state's insurance department. In North Carolina and Tennessee, the state says that once you do, you can see what the insurer used. Outside the U.S., look for your insurance regulator, or the ombudsman. And start looking for another policy while you wait. Don't let the old one run out.
+And if they won't answer, complain to your state's insurance department. In North Carolina and Tennessee, the state says that once you do, you can see what the insurer used.
+
+And this isn't only American. Pictures like these are offered to home insurers in the U.K., and the planes fly over Australia and New Zealand too. There, look for your insurance regulator, or the ombudsman.
+
+Wherever you are, start looking for another policy while you wait. Don't let the old one run out.
 
 And if the photo is right? Then fix the roof. Better to hear it from a letter than from the rain.
 
-By the company's own answer, that roof in Austin gave them nothing to act on. It took a complaint, a state office, and two months for somebody to look at the right page.
+By the company's own answer, that roof in Austin gave them nothing to act on. It took a complaint, and two months, for somebody to look at the right page.
 
 If you rent, send this to somebody with a roof. And if you own one, don't wait for the letter. Take that picture today.
 ```
