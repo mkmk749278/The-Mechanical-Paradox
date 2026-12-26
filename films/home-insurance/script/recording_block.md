@@ -65,7 +65,7 @@ So they did the smart thing too. They hired a roofer, to prove the roof was soun
 
 Did it work? No. Liberty Mutual said it doesn't discuss its decisions about a customer in public. And the couple bought insurance somewhere else. It cost more.
 
-So was that roof fine? I can't climb up there and check. But some states have looked at pictures like that. And here's what they found.
+So was that roof fine? We can't climb up there and check. But some states have looked at pictures like that. And here's what they found.
 
 In North Carolina, one insurer had bought drone pictures, and they weren't clear. The state got complaints. Neat, tidy flower beds had been marked as yard waste.
 
@@ -121,23 +121,23 @@ One catch. The rule names drones and satellites. Planes only come up in the defi
 
 Indiana has a law like it. And about a dozen other states have written to insurers with their own warnings. Some of those are only guidance.
 
-So here's what I'd do, and the first one takes a minute. Go outside today and take a picture of your roof. Your phone keeps the date. Put it with the receipt, if you ever paid for a new one.
+So what helped? Look at the three who kept their insurance. Every one of them had something to show. New pictures. A roofer's word.
 
-Then find the day your policy renews. It's usually on the first page. And watch your mail in the two months before it.
+A picture takes a minute. Go outside today and take one of your roof. Your phone keeps the date.
 
-If a letter does come, ask three things. Can I see the photo? What day was it taken? And what exactly is wrong?
+Then find the day your policy renews. It's usually on the first page. The letters come before that.
 
-Then check that it's your house. I mean it.
+And if one does come, a group that speaks for policyholders says to write back right away. Was it a photo from the air? Can I see it? And can I have a chance to fix it, or explain it?
 
-Then send them something better. State Farm itself says new photos, a roofer's bill, or an inspection report can help.
+And is it even your house? It sounds silly. So did the wrong report.
 
-And if they won't answer, complain to your state's insurance department. In North Carolina and Tennessee, the state says that once you do, you can see what the insurer used.
+State Farm itself says new photos, a roofer's bill, or an inspection report can help.
 
-And this isn't only American. Pictures like these are offered to home insurers in the U.K., and the planes fly over Australia and New Zealand too. There, look for your insurance regulator, or the ombudsman.
+And if they won't answer, every state has an insurance department that takes complaints. In North Carolina and Tennessee, the state says that once you complain, you can see what the insurer used.
 
-Wherever you are, start looking for another policy while you wait. Don't let the old one run out.
+And this isn't only American. Pictures like these are offered to home insurers in the U.K., and the planes fly over Australia and New Zealand too. There, it's the insurance regulator, or the ombudsman.
 
-And if the photo is right? Then fix the roof. Better to hear it from a letter than from the rain.
+And if the photo is right? Then it did you a favor. Better to hear it from a letter than from the rain.
 
 By the company's own answer, that roof in Austin gave them nothing to act on. It took a complaint, and two months, for somebody to look at the right page.
 

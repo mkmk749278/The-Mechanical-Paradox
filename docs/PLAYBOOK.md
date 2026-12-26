@@ -338,6 +338,14 @@ one playlist. 6. The owner sends a Studio Reach and Retention screenshot 7 days 
 early exits: change the opening of the next film. Little shown at all: change the topic.
 **The turning point.** After 8 films, if none has passed 1,000 views, we stop and change the subject range or the form, not the thumbnails.
 
+**The rule that could stop us earning** (Help 1311392, opened 26 DEC 2026, found by Gemini): channels that use "AI-generated personas" on health, legal issues or finances can't monetize; examples are
+hosts "offering financial guidance" and personas "giving legal advice or interpreting laws". **So:** the voice is a narrator of reported cases and records, never an adviser. No "here's what I'd
+do", no "you should". What to do is said as what a named record, regulator or consumer group says, or as what worked in the cases. A law is quoted, not interpreted. `spoken_english_check.py`
+does not catch this: read the last quarter of every script for it. Whether a reviewer would apply the rule to a narrator like ours isn't stated anywhere; this lowers the risk, it doesn't remove it.
+**Gemini's research, checked** (`films/growth-plan/review/`): same direction as our plan. Taken: 10 to 14 minutes as the usual length; keep this channel; judge 0:30 retention against 55%; one playlist
+per bill type; a full reset if 8 films together are under 1,500 views. Not taken: Sunday 9:30 a.m. as a rule (YouTube says the hour isn't known to matter long term; harmless, so we use it when free).
+Fan funding opens at 500 subscribers and 3,000 hours.
+
 ## 14. Gates before the owner sees a cut
 - [ ] `claims_check.py --vo` passes; every on-screen figure matches the voice and its row.
 - [ ] Frames read beside the **audio**, two a second; each shows what is being said.
