@@ -324,6 +324,20 @@ lists the sentences; `scripts/short_mix.py` cuts the sound from it; render with 
 Facts stay inside x 60-940, y 200-1550. Saved in `films/<slug>/youtube/`. Upload with `scripts/yt_upload.py` as private first;
 making it public is the owner's word.
 
+### 13.6 The growth plan (26 DEC 2026, admin decision)
+**What YouTube itself says** (Help 16533387, 11914225, 16559651, 12340300, 72851; opened 26 DEC 2026): it asks whether viewers offered a video choose it, stay (minutes and share
+watched) and enjoyed it (likes, surveys). No ideal length; don't stretch. Publish time isn't known to affect long-term views. A viewer moving from Shorts to long films is "not
+common". Expect swings at major holidays. Watch time in the Shorts feed doesn't count toward the watch hours.
+**The size of the job.** 8,000 hours (applications from 1 FEB 2027) is 480,000 minutes: about 96,000 long-film views at 5 minutes each. A steady shelf plus one or two films
+that break out, not a trick. 4,000 hours before 1 FEB isn't realistic from here, so we plan for 8,000.
+**First 30 days (to 25 JAN 2027).** 1. Films 2 to 5 out, about one a week. 2. Every topic passes §4.3 plus one small channel (under 10,000 subscribers) over 10,000 views on it in
+90 days. 3. News hook in the title and the first 30 s. 4. Two Shorts a film to find strangers, never instead of a film. 5. Each film ends pointing to the next one worth watching;
+one playlist. 6. The owner sends a Studio Reach and Retention screenshot 7 days after each film.
+**Days 31 to 90 (to 26 MAR 2027).** Films 6 to 12. Double the topic and form that hold viewers best; drop the weakest.
+**What we read, only after 500 impressions on a film:** click rate against our own films; share still watching at 0:30; average minutes. Few clicks: change title and picture. Clicks but
+early exits: change the opening of the next film. Little shown at all: change the topic.
+**The turning point.** After 8 films, if none has passed 1,000 views, we stop and change the subject range or the form, not the thumbnails.
+
 ## 14. Gates before the owner sees a cut
 - [ ] `claims_check.py --vo` passes; every on-screen figure matches the voice and its row.
 - [ ] Frames read beside the **audio**, two a second; each shows what is being said.
