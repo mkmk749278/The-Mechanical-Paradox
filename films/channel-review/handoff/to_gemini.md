@@ -17,7 +17,7 @@ The Itemized Bill: household bills, followed charge by charge, for the US first,
 **Our films (watch and listen to all of it):**
 - Film 1: https://youtu.be/pmm7vNlF0BI · Shorts https://youtu.be/yciq2gxXzCw and https://youtu.be/AKzo_eg0wZU
 - Film 2: attached as six pieces of 75 s (each name gives its start time), and its narration `electric_vo.txt`
-- Film 3 so far: `home-insurance_vo.txt` (7:45 when read)
+- Film 3, two versions of the narration: `home-insurance_vo.txt` (short, about 7:45) and `home-insurance_long.txt` (about 12 minutes: six homeowners, and what turned three of them around)
 
 **Small channels that broke out on the same bills since October (watch at least four, fully or most of the way, and read their comments):**
 - https://youtu.be/pHfRxrqsyfs · 242,893 views, 1,390 subscribers, 20 min · Homeowners' Mortgage Payments JUMPED - And Loan Officers Explain Why
@@ -29,7 +29,7 @@ The Itemized Bill: household bills, followed charge by charge, for the US first,
 
 **What we measured** (YouTube search by relevance, long videos 1 OCT to 20 DEC, channels under 10,000 subscribers, 314 videos; a sample, not proof): over 10,000 views: 4–8 min 0% of 78, 8–12 min 3% of 127, 12–17 min 0% of 50, 17–25 min 27% of 37 (8 different channels), over 25 min 18% of 22. The median is under 300 everywhere.
 
-**A. Film 3, today.** Is 7:45 a mistake? Is it length that wins there, or the kind of story (ordinary people's own words, one after another), the title form, or luck? Choose: record as it is, or extend, and to about how many minutes. If extend: which new parts, in order, each with a real person's story, a record or a turn that a viewer would stay for, with links. No padding. Name what in the present script to cut.
+**A. Film 3, today. The owner records as soon as you answer.** Read both versions aloud, cold. Which one would you watch to the end? Is it length that wins in the numbers above, or ordinary people's stories, the title form, or luck? Choose the short, the long, or longer still. Then the exact lines you'd cut, move or rewrite in your choice, with your wording, and where a viewer would leave. If it needs one more person or turn, name it with a link. No padding. Give the best title and thumbnail for that version.
 **B. Why them, not us?** Per winning video: first 30 seconds, who speaks, where the tension comes from, picture, pace, title and thumbnail. What do they do that ours don't? What do we do better? Are any made in a way YouTube may refuse to monetise (its page on "inauthentic content")? We won't copy those parts.
 **C. Our own films, honestly.** Voice, writing, sound, picture: where would you have left? Time-stamp it. The three changes that matter most from here.
 **D. Title and thumbnail** for films 1, 2 and 3: your best pair for each, true to the record, as the winners' viewers would tap it.

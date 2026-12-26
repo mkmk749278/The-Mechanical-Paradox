@@ -103,7 +103,8 @@ office that sends the bill** · **the same bill in two countries** · **the bill
 poured out until it is empty**. Vary the cold open, the hero shot, the chapter count and the thumbnail composition as well.
 
 ### 5.5 Length
-As long as the story needs. Start at 8–12 minutes; cut any minute with no new fact, turn or picture.
+As long as the story needs. Look for enough real cases to carry 12 minutes or more (§16, 26 DEC 2026); cut any minute with no new fact, turn or picture, even if that
+makes it shorter.
 
 ## 6. The look
 Tokens in `config/brand.yaml` → `python3 scripts/brand_ts.py` → `lib/remotion/brand.ts`. Never type a colour.
@@ -366,6 +367,16 @@ voice · `stills.mjs`, `render_shards.mjs`, `cut_check.py`, `glitch_scan.py`, `c
 YouTube · `upload_gdrive.sh`, `gdrive_pull.sh`, `termux_fetch_to_drive.sh` files · `radar.sh` leads · `gemini_handoff.sh`, `bridge_inbox.sh`, `studio_job.sh` Gemini and the phone · `brand/build_art.py` art.
 
 ## 16. Lessons (newest first)
+**26 DEC 2026, 48 hours after film 1, and what small channels show us**
+- *Our numbers.* Film 1: 3 views at 48 hours. Shorts: 167 and 8 (the second only hours old). Too few people saw them to judge a title or a picture, so nothing was changed.
+- *What the field does.* 314 long videos on household bills, 1 OCT to 20 DEC 2026, channels under 10,000 subscribers, YouTube search by relevance. Median under 300 views at
+  every length. Over 10,000 views: 4-8 min 0 of 78; 8-12 min 3%; 12-17 min 0 of 50; 17-25 min 27% of 37, from 8 channels; over 25 min 18% of 22. A sample, and length may not be
+  the cause: the winners carry many ordinary people's stories. **Rule:** a film follows several people with different endings, and what made the difference, before it explains a system.
+- *The winners' method is not ours to copy.* They cut together strangers' social clips around a narrator; viewers complain, and YouTube has a reused-content rule. We tell
+  reported cases from the record, without private names, each with its ending.
+- *The ending of a story can be in a second report.* The Santa Ana case was reversed three weeks later; many sites still tell the first half. **Rule:** search every case for its update.
+- *Private names hide in source quotes.* `claims.csv` is public. **Rule:** quotes say [the owner].
+
 **24 DEC 2026, film 2**
 - *"Why is some noise there?"* Loudness passed; nobody had measured the pauses. **Rule:** §12, and Gemini hears every mix alone, without the picture.
 - *Scenes were clear and still looked like toys.* I moved on when a shot was correct. **Rule:** §8.3's order and grading, from film 3 on.
