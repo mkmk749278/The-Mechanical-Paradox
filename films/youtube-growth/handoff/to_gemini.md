@@ -8,7 +8,7 @@ return_path: youtube-growth/handoff/from_gemini.md
 
 # Request for Gemini: second-opinion, youtube-growth
 
-**Use Deep Research, not a general search or memory.** You and Claude run this channel together. Say how many pages you opened.
+**Use Deep Research if you have it; if not, a careful search with every page opened, and say so. Never memory. An answer within 40 minutes beats a perfect one.** You and Claude run this channel together. Say how many pages you opened.
 
 The Itemized Bill: a faceless, narrated channel about household bills, US first, then UK, Canada, Australia. 2 subscribers, one public long film (7:33, 3 views after two days), two Shorts (167 and 8 views). Goal: monetisation, soon and safely.
 
